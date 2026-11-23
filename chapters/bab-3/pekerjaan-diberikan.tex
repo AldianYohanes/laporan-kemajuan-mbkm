@@ -315,8 +315,8 @@ kronologis tanggal pengerjaan.
           Setelah perbaikan, fungsi sort kini berfungsi dengan benar untuk semua tipe
           data yang didukung.
 
-    \item Adjustment font size tabel --- widget tambahan (\#14127 --- poin belum
-          tercatat) \\ Sebagai kelanjutan dari sistem \textit{TableFontUtils} yang
+    \item Adjustment font size tabel --- widget tambahan (\#14127 --- 3
+          poin) \\ Sebagai kelanjutan dari sistem \textit{TableFontUtils} yang
           dibangun pada Task \#11091, ditemukan beberapa widget di dalam \textit{editable
               table} yang masih belum mengikuti perubahan ukuran font secara konsisten.
           Widget-widget ini tidak terdaftar dalam sistem pengontrol ukuran font yang
@@ -368,7 +368,7 @@ kronologis tanggal pengerjaan.
           \textit{required} di widget \textit{text-form}.
 
     \item Dropdown tidak lengkap menampilkan data di Riwayat Pengobatan (\#14858 --- 2
-          hari, poin belum tercatat) \\ Widget \textit{search-chip} pada layar Riwayat
+          hari, 1 poin) \\ Widget \textit{search-chip} pada layar Riwayat
           Pengobatan tidak menampilkan semua data yang tersedia. Ketika daftar item cukup
           panjang, bagian bawah \textit{dropdown} terpotong dan tidak bisa
           di-\textit{scroll}. Penyebabnya adalah properti \textit{prototypeItem} yang
@@ -379,8 +379,8 @@ kronologis tanggal pengerjaan.
           tinggi komponen \textit{search-chip} bisa menyesuaikan diri secara dinamis
           sesuai jumlah item yang ditampilkan.
 
-    \item Diagnosis Sekunder hilang setelah interaksi AI Scribe (\#14374 --- poin belum
-          tercatat) \\ Pada layar konsultasi, data Diagnosis Sekunder yang sudah diisi
+    \item Diagnosis Sekunder hilang setelah interaksi AI Scribe (\#14374 --- 5
+          poin) \\ Pada layar konsultasi, data Diagnosis Sekunder yang sudah diisi
           oleh dokter menghilang setelah pengguna berinteraksi dengan fitur AI Scribe.
           Penyebabnya adalah \textit{items provider} pada widget \textit{search\_chip}
           tidak menangani kondisi di mana AI Scribe melakukan \textit{update state} pada
@@ -663,7 +663,7 @@ dikembangkan pada \textit{repository} \texttt{healthy-one-stock-management-fe}.
           \end{figure}
 
     \item Dashboard Inventaris --- Laporan Stok Opname dan Laporan Pembelian (\#13286,
-          \#13592, \#13999, \#14234 --- total 18 poin, akhir April--Mei 2026) \\
+          \#13592, \#13999, \#14234 --- total 26 poin, akhir April--Mei 2026) \\
           Dashboard Inventaris merupakan modul baru yang menjadi pusat pelaporan untuk
           pengelolaan inventaris klinik. Modul ini terdiri dari dua sub-modul utama yang
           dapat ditampilkan secara berdampingan melalui panel \textit{resizable split
@@ -848,32 +848,101 @@ yang digunakan oleh React untuk mengambil data dari database.
           sama, memanfaatkan \textit{InfiniteSelect} dan \textit{Create Distributor Modal}
           yang telah dibangun sebelumnya.
 
-    \item \textbf{Perpindahan Stok / \textit{Transfer Stock}} (Task \#15410 --- 6 hari, 5 poin, mulai 25 Juni 2026, masih berjalan) \\
+    \item \textbf{Perpindahan Stok / \textit{Transfer Stock}} (Task \#15410 --- 5 poin, mulai 25 Juni 2026, selesai 5 Agustus 2026 --- status QA Pass Production) \\
           Sebagai kelanjutan dari rangkaian \textit{alignment}, halaman Perpindahan Stok
           (\textit{Transfer Stock}) mulai dihubungkan ke \textit{back-end} pada akhir Juni
-          2026 dan masih berlangsung hingga saat laporan ini ditulis. Pola \textit{alignment}
-          yang diterapkan tetap mengikuti pendekatan yang sama dengan modul-modul
-          sebelumnya.
+          2026. Pola \textit{alignment} yang diterapkan tetap mengikuti pendekatan yang sama
+          dengan modul-modul sebelumnya.
+
+          \textit{[ISI: narasi proses penyelesaian task ini pada Juli--Agustus 2026 ---
+          lihat template pengisian yang diberikan di luar dokumen ini]}
 
 \end{enumerate}
 
+\subsection{Pekerjaan Juli--September 2026 (Lanjutan)}
+
+Subbagian ini merangkum aktivitas Juli--16 September 2026 berdasarkan data Git \textit{commit} dan OpenProject yang tersedia. Berbeda dengan subbagian sebelumnya, narasi detail (apa yang dikerjakan, mengapa, dan bagaimana) pada bagian ini belum diisi dan ditandai \textit{[ISI: ...]} --- hanya data yang dapat diverifikasi langsung dari OpenProject (ID task, subjek, status, poin) yang dicantumkan sebagai acuan.
+
+\subsubsection*{Modul DataView (lanjutan)}
+\begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
+    \item \textbf{[ISI deskripsi]} React DataView editable table (\#15321 --- IT Completed - Not Deployed, 5 poin, selesai 15 Jul 2026)
+    \item \textbf{[ISI deskripsi]} DataView render Image inside Table \& Card View (\#16145 --- IT Completed - Not Deployed, 2 poin, selesai 17 Jul 2026)
+    \item \textbf{[ISI deskripsi]} DataView tambah disabled row untuk kondisi tertentu (\#16159 --- IT Completed - Not Deployed, 1 poin, selesai 17 Jul 2026)
+    \item \textbf{[ISI deskripsi]} DataView performance refactor (\#16226 --- IT Completed - Not Deployed, 1 poin, selesai 22 Jul 2026)
+    \item \textbf{[ISI deskripsi]} Data view (component dari AG Grid) (\#14855 --- Staging Deployed, 0 poin, selesai 27 Jul 2026) --- catatan: task ini juga dirujuk pada Bab 3.4.4 (React) sebagai komponen DataView yang mulai dibangun 30 April--1 Juni 2026
+    \item \textbf{[ISI deskripsi]} DataView pakai lazy loader, default tetap pagination (\#16212 --- IT Completed - Not Deployed, 7 poin, selesai 27 Jul 2026)
+    \item \textbf{[ISI deskripsi]} DataView Improvements: Custom Buttons for Control Bar, Custom Stylings (\#16943 --- QA Pass Production, 5 poin, selesai 19 Agu 2026)
+    \item \textbf{[ISI deskripsi]} Fix Checkbox DataView di header beda sendiri stylingnya (\#17189 --- QA Pass Production, 1 poin, selesai 20 Agu 2026)
+    \item \textbf{[ISI deskripsi]} Handle columns, checkbox, sort, details (\#17192 --- QA Pass Production, 1 poin, selesai 20 Agu 2026)
+\end{itemize}
+
+\subsubsection*{Modul Marketplace B2B (lanjutan)}
+\begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
+    \item \textbf{[ISI deskripsi]} [FE] Align Homepage Marketplace B2B (\#16737 --- IT Completed - Not Deployed, 5 poin, selesai 21 Jul 2026)
+    \item \textbf{[ISI deskripsi]} [FE] Align Page Products/Pemesanan Marketplace B2B (\#16740 --- IT Completed - Not Deployed, 3 poin, selesai 27 Jul 2026)
+    \item \textbf{[ISI deskripsi]} Align Marketplace B2B (\#16100 --- IT On Progress, poin belum tercatat, per 7 Sep 2026 masih berjalan)
+\end{itemize}
+
+\subsubsection*{Modul Stock Management (Stok, Riwayat, Penerimaan --- lanjutan)}
+\begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
+    \item \textbf{[ISI deskripsi]} Handle checked columns (\#15152 --- QA Pass Production, poin belum tercatat, selesai 3 Jul 2026)
+    \item \textbf{[ISI deskripsi]} Keluarin modal editable table pilih produk (\#15805 --- QA Pass Production, 8 poin, selesai 17 Jul 2026)
+    \item \textbf{[ISI deskripsi]} Tambah summary total harga di bawah editable table pada Riwayat Belanja (\#16264 --- QA Pass Production, 6 poin, selesai 29 Jul 2026)
+    \item \textbf{[ISI deskripsi]} Tidak bisa unduh dokumen (\#16421 --- QA Pass Production, 1 poin, selesai 29 Jul 2026)
+    \item \textbf{[ISI deskripsi]} Riwayat Stok: stok masuk dan stok keluar dijadikan satu kolom Pergerakan (\#16429 --- QA In Testing Staging, 1 poin, selesai 3 Agu 2026)
+    \item \textbf{[ISI deskripsi]} Quantity Picker: improve min/max handling, tambah onMinReached untuk delete row (\#16432 --- QA In Testing Staging, 3 poin, selesai 3 Agu 2026)
+    \item \textbf{[ISI deskripsi]} Tambah satuan terkecil di Stok Terkini/Stok Opname, dikerjakan di staging (\#16428 --- QA Pass Production, 1 poin, selesai 4 Agu 2026)
+    \item \textbf{[ISI deskripsi]} Revisi FE Stock Management (\#16359 --- QA In Testing Staging, 8 poin, selesai 5 Agu 2026)
+    \item \textbf{[ISI deskripsi]} [FE] Tambah fitur menambahkan item ke Distributor (\#16683 --- QA Pass Production, 8 poin, selesai 5 Agu 2026)
+    \item \textbf{[ISI deskripsi]} Bugfix penerimaan, pesanan, perpindahan (\#17106 --- QA Pass Production, 1 poin, selesai 19 Agu 2026)
+    \item \textbf{[ISI deskripsi]} Buat penerimaan baru dari penerimaan sebagian (\#17137 --- QA Pass Production, 1 poin, selesai 20 Agu 2026)
+    \item \textbf{[ISI deskripsi]} Filter untuk riwayat belanja, penerimaan stok, stok opname, dan riwayat stok (\#17180 --- QA Pass Production, 1 poin, selesai 20 Agu 2026)
+    \item \textbf{[ISI deskripsi]} Refactor Stock Management V2 (\#15406 --- IT Completed - Not Deployed, poin belum tercatat, selesai 21 Agu 2026)
+    \item \textbf{[ISI deskripsi]} Revisi 10/08/2026 (\#16907 --- QA Pass Production, 5 poin, selesai 21 Agu 2026)
+    \item \textbf{[ISI deskripsi]} Penyesuaian Stock Opname dari req management (\#17216 --- QA Pass Production, 2 poin, selesai 21 Agu 2026)
+    \item \textbf{[ISI deskripsi]} Handle terima produk di luar PO (\#17268 --- Staging Deployed, 1 poin, selesai 21 Agu 2026)
+    \item \textbf{[ISI deskripsi]} Handle disabled PPN untuk receiving sebagian \& error penerimaan 0 (\#17269 --- Staging Deployed, 0 poin, selesai 21 Agu 2026)
+    \item \textbf{[ISI deskripsi]} Tambah label 3 penerimaan terakhir di Laporan Pembelian/Dashboard Inventaris (\#17405 --- Staging Deployed, 1 poin, selesai 28 Agu 2026)
+    \item \textbf{[ISI deskripsi]} Modify regex input nomor telepon di Add New Distributor Modal (\#17437 --- Staging Deployed, 1 poin, selesai 31 Agu 2026)
+    \item \textbf{[ISI deskripsi]} Menu Frekuensi Opname \& Rekomendasi Belanja (Defecta) di React (\#17616 --- Staging Deployed, 2 poin, selesai 4 Sep 2026)
+    \item \textbf{[ISI deskripsi]} Handle data Riwayat Stok (\#17581 --- QA Pass Production, poin belum tercatat, selesai 8 Sep 2026)
+    \item \textbf{[ISI deskripsi]} Improve products readability (\#18036 --- IT Completed - Not Deployed, 1 poin, selesai 15 Sep 2026)
+\end{itemize}
+
+\subsubsection*{Item Faskes / Routing}
+\begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
+    \item \textbf{[ISI deskripsi]} Pecah layar Item Faskes agar bisa hybrid Toraja dengan React (\#16122 --- QA Pass Production, 1 poin, selesai 15 Jul 2026)
+    \item \textbf{[ISI deskripsi]} Routing React (\#15807 --- QA Pass Production, 6 poin, selesai 20 Jul 2026)
+\end{itemize}
+
+\subsubsection*{Alignment Back-End (lanjutan)}
+\begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
+    \item \textbf{[ISI deskripsi]} Align BE Endpoint ke Perpindahan Stok/Transfer Stock (\#15410 --- QA Pass Production, 5 poin, mulai 25 Juni 2026, selesai 5 Agustus 2026) --- lanjutan dari Bab 3.4.5
+    \item \textbf{[ISI deskripsi]} Align BE Endpoint ke Riwayat Stok (V2) (\#15177 --- QA Pass Production, 5 poin, selesai 17 Agustus 2026)
+\end{itemize}
+
+\subsubsection*{Lain-lain}
+\begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
+    \item \textbf{[ISI deskripsi]} Bug PanelList/Button Widget --- Redirect Link (\#16251 --- QA To do, 1 poin, per 21 Jul 2026 masih menunggu QA)
+    \item \textbf{[ISI deskripsi]} Button Catat Kunjungan Utama pada Outlet Mitra tidak bisa diklik (\#16288 --- QA Promoted, 1 poin, selesai 22 Jul 2026)
+\end{itemize}
+
+\textit{[ISI: paragraf narasi ringkasan/analisis untuk keseluruhan periode Juli--September, menghubungkan kelompok task di atas dengan konteks pekerjaan --- lihat pola penulisan pada subbagian-subbagian sebelumnya]}
+
+
 \subsection{Perkiraan Pekerjaan yang Akan Dilanjutkan}
 
-Ke depan, pekerjaan utama masih berpusat pada migrasi dan \textit{alignment}
-HealthyOne serta Canvasser ke React. \textit{Alignment} Perpindahan Stok
-(\textit{Transfer Stock}, Task \#15410) yang telah dimulai pada akhir Juni akan
-menjadi prioritas untuk diselesaikan segera setelah laporan ini disusun,
-disusul beberapa \textit{task} lanjutan yang telah dicatat namun belum
-dikerjakan, antara lain penanganan kolom yang dicentang (\textit{checked
-    columns}) dan baris total penjualan pada \textit{DataView}, penyempurnaan
-\textit{modal editable table} pemilihan produk, serta penataan ulang
-(\textit{routing}) React yang lebih lanjut. Proses \textit{alignment} ini
-dikerjakan secara \textit{full-stack}, artinya pengerjaan tidak terbatas pada
-sisi tampilan React saja, tetapi juga mencakup pembuatan dan penyesuaian
-endpoint di Toraja.
+Perkiraan pekerjaan yang ditulis pada laporan interim (per awal Juli 2026) --- yaitu penyelesaian \textit{alignment} Perpindahan Stok (\textit{Transfer Stock}, Task \#15410) beserta penanganan kolom yang dicentang (\textit{checked columns}) dan baris total penjualan pada \textit{DataView}, penyempurnaan \textit{modal editable table} pemilihan produk, serta penataan ulang (\textit{routing}) React --- telah dikerjakan pada periode Juli--Agustus 2026 (lihat Subbab 3.4.7 di atas untuk daftar task terkait, sebagian besar narasinya masih perlu diisi).
 
 Di sisi Flutter, masih ada potensi perbaikan lanjutan terkait konsistensi
 sistem SDUI menggunakan Toraja.
+
+\textit{[ISI: berdasarkan konfirmasi, meskipun sempat mengerjakan banyak proyek
+mendadak (di luar rencana awal) pada periode Juli--September, proyek Principal
+Suite masih berupa perkiraan pekerjaan ke depan (belum dimulai). Ke depannya
+diperkirakan akan tetap ada pekerjaan bug fixing serta penambahan beberapa
+fitur di HealthyOne (kemungkinan pada modul Medic, Stock, B2B, atau modul
+lain) --- mohon dilengkapi dengan detail spesifik apabila sudah ada.]}
 
 Project Manager juga telah menyampaikan rencana pengembangan proyek baru
 bernama \textbf{Principal Suite}. Informasi terkait proyek ini masih bersifat
