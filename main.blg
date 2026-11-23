@@ -1,0 +1,88 @@
+This is BibTeX, Version 0.99e
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: main.aux
+Reallocating 'name_of_file' (item size: 1) to 19 items.
+A level-1 auxiliary file: template/cover.aux
+Reallocating 'name_of_file' (item size: 1) to 25 items.
+A level-1 auxiliary file: chapters/frontmatter.aux
+Reallocating 'name_of_file' (item size: 1) to 19 items.
+A level-1 auxiliary file: chapters/bab-1.aux
+Reallocating 'name_of_file' (item size: 1) to 19 items.
+A level-1 auxiliary file: chapters/bab-2.aux
+Reallocating 'name_of_file' (item size: 1) to 19 items.
+A level-1 auxiliary file: chapters/bab-3.aux
+Reallocating 'name_of_file' (item size: 1) to 19 items.
+A level-1 auxiliary file: chapters/bab-4.aux
+Reallocating 'name_of_file' (item size: 1) to 19 items.
+A level-1 auxiliary file: chapters/bab-5.aux
+Reallocating 'name_of_file' (item size: 1) to 25 items.
+A level-1 auxiliary file: lists/daftar-pustaka.aux
+Reallocating 'name_of_file' (item size: 1) to 9 items.
+The style file: IEEEtran.bst
+Reallocating 'name_of_file' (item size: 1) to 11 items.
+Reallocating 'name_of_file' (item size: 1) to 32 items.
+A level-1 auxiliary file: lists/lampiran/lampiran-ETC.aux
+Reallocating 'name_of_file' (item size: 1) to 38 items.
+A level-1 auxiliary file: lists/lampiran/lampiran-SK-magang.aux
+Reallocating 'name_of_file' (item size: 1) to 32 items.
+A level-1 auxiliary file: lists/lampiran/lampiran-SPM.aux
+Reallocating 'name_of_file' (item size: 1) to 32 items.
+A level-1 auxiliary file: lists/lampiran/lampiran-KHS.aux
+Reallocating 'name_of_file' (item size: 1) to 33 items.
+A level-1 auxiliary file: lists/lampiran/lampiran-FPDM.aux
+Reallocating 'name_of_file' (item size: 1) to 31 items.
+A level-1 auxiliary file: lists/lampiran/lampiran-LB.aux
+Reallocating 'name_of_file' (item size: 1) to 32 items.
+A level-1 auxiliary file: lists/lampiran/lampiran-DHB.aux
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'wiz_functions' (item size: 4) to 6000 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Database file #1: references.bib
+-- IEEEtran.bst version 1.14 (2015/08/26) by Michael Shell.
+-- http://www.michaelshell.org/tex/ieeetran/bibtex/
+-- See the "IEEEtran_bst_HOWTO.pdf" manual for usage information.
+
+Done.
+You've used 12 entries,
+            4087 wiz_defined-function locations,
+            908 strings with 9581 characters,
+and the built_in function-call counts, 5822 in all, are:
+= -- 527
+> -- 70
+< -- 11
++ -- 36
+- -- 15
+* -- 265
+:= -- 1128
+add.period$ -- 23
+call.type$ -- 12
+change.case$ -- 22
+chr.to.int$ -- 24
+cite$ -- 12
+duplicate$ -- 435
+empty$ -- 474
+format.name$ -- 17
+if$ -- 1258
+int.to.chr$ -- 0
+int.to.str$ -- 12
+missing$ -- 99
+newline$ -- 83
+num.names$ -- 12
+pop$ -- 241
+preamble$ -- 1
+purify$ -- 0
+quote$ -- 2
+skip$ -- 450
+stack$ -- 0
+substring$ -- 89
+swap$ -- 290
+text.length$ -- 3
+text.prefix$ -- 0
+top$ -- 5
+type$ -- 12
+warning$ -- 0
+while$ -- 16
+width$ -- 14
+write$ -- 164
