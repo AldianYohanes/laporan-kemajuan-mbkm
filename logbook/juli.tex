@@ -1,8 +1,12 @@
 \renewcommand{\semester}{GENAP}\renewcommand{\academicperiod}{2025-2026}
 \renewcommand{\reportmonth}{Juli}
-\renewcommand{\signaturedate}{[ISI: tanggal tanda tangan mentor]}
+\renewcommand{\signaturedate}{3 Agustus 2026}
 \input{logbook/top.tex}
 \begin{logtable}
+
+    % =============================================================
+    % Minggu Ke-25 (1 Juli -- 3 Juli 2026)
+    % =============================================================
 
     \logentry{1.}
     {
@@ -11,19 +15,13 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #14855 Data view (component dari ag grid) [Staging Deployed, 0 poin]
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
+            \item Menggabungkan \textit{branch} Task \#14857 (Riwayat Belanja) ke \textit{branch} \texttt{refactor-stock-management}
+            \item Melanjutkan \textit{alignment} halaman Tambah Transfer Stock (Task \#15410)
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [StockManagement 08:44] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
-            %   [StockManagement 13:24] build-align(add-transfer-stock page)
+            \item (\#14857) Melakukan \textit{merge} \textit{branch} \texttt{14857-riwayat-belanja} ke \texttt{refactor-stock-management} agar hasil \textit{alignment} Riwayat Belanja masuk ke \textit{branch} utama refactor
+            \item (\#15410) Membangun halaman Tambah Transfer Stock (\textit{build-align}) dan menyesuaikannya dengan \textit{endpoint} \textit{backend} yang baru
         \end{logwork}
     }
 
@@ -34,30 +32,18 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #14855 Data view (component dari ag grid) [Staging Deployed, 0 poin]
-            %   #15152 handle checked columns [QA - Pass Production, - poin]
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
+            \item Mendapat Task \#15152 (\textit{BUG}): \textit{handle checked columns} pada \textit{DataView}
+            \item Melanjutkan \textit{alignment} halaman Tambah Receiving List, Tambah Transfer Stock, dan Transfer Stock
+            \item Menyempurnakan komponen generik (\textit{ErrorModal}, \textit{InfiniteSelect}) dan fitur \textit{DataView}
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [Packages 09:22] Update widgets.py
-            %   [StockManagement 10:42] improve(error-modal): added more error.detail structure handler
-            %   [StockManagement 10:43] improve(infinite-select): insideTable & minor styling
-            %   [StockManagement 10:50] feat(data-view): added required (styling only) for column headers
-            %   [StockManagement 10:57] chore: add footerlayoutprovider
-            %   [StockManagement 11:06] align(add-receiving-list page)
-            %   [StockManagement 11:16] align(add-transfer-stock page)
-            %   [StockManagement 11:18] align(transfer-stock page)
-            %   [StockManagement 11:37] improve(custom components): minor fixes & stylings
-            %   [StockManagement 13:46] feat(data-view visible columns): sync AG Grid's hide columns with custom visible columns hook
-            %   [StockManagement 14:27] feat(data-view filter menu): added single sort
-            %   [StockManagement 14:38] feat(stock management pages): added single sort filter
+            \item (\#15152) Menyinkronkan fitur \textit{hide columns} bawaan AG Grid dengan \textit{hook} \textit{visible columns} buatan sendiri agar kolom yang dicentang pengguna konsisten
+            \item Menambahkan fitur \textit{single sort} pada menu filter \textit{DataView} dan menerapkannya di halaman-halaman Stock Management
+            \item Menambahkan penanda \textit{required} (tampilan saja) pada \textit{header} kolom \textit{DataView}
+            \item Menambah penanganan struktur \texttt{error.detail} pada \textit{ErrorModal}, serta opsi \texttt{insideTable} dan penyesuaian \textit{styling} pada \textit{InfiniteSelect}
+            \item Melakukan \textit{alignment} halaman Add Receiving List, Add Transfer Stock, dan Transfer Stock ke \textit{endpoint} baru, serta menambahkan \textit{footer layout provider}
+            \item Memperbarui \texttt{widgets.py} pada repositori \textit{Packages}
         \end{logwork}
     }
 
@@ -68,23 +54,20 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #14855 Data view (component dari ag grid) [Staging Deployed, 0 poin]
-            %   #15152 handle checked columns [QA - Pass Production, - poin]
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
+            \item Menyelesaikan Task \#15152 (\textit{BUG}): \textit{handle checked columns}
+            \item Melanjutkan penyempurnaan \textit{DataView} dan \textit{alignment} halaman Pilih Nomor Lot
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [StockManagement 09:55] cleanups/minor fixes
-            %   [StockManagement 09:57] feat(data-view): added extraFullWidth for card item buttons; refactor single sort
-            %   [StockManagement 09:57] align(pilih-nomor-lot): align frekuensi opname
+            \item (\#15152) Merapikan kode, memperbaiki \textit{bug} kecil, dan menyelesaikan penyesuaian fitur \textit{single sort} serta kolom terpilih pada \textit{DataView}
+            \item Menambahkan opsi \texttt{extraFullWidth} untuk tombol pada \textit{card item} \textit{DataView}
+            \item Menyesuaikan halaman Pilih Nomor Lot dengan frekuensi opname (\textit{align}) pada Stock Management
         \end{logwork}
     }
+
+    % =============================================================
+    % Minggu Ke-26 (6 Juli -- 10 Juli 2026)
+    % =============================================================
 
     \logentry{4.}
     {
@@ -93,19 +76,13 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #14855 Data view (component dari ag grid) [Staging Deployed, 0 poin]
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #15807 routing react [QA - Pass Production, 6 poin]
+            \item Mendapat Task \#15807 (\textit{NEW}): \textit{routing} React
+            \item Melanjutkan Task \#15177 (\textit{USER STORY}) dan \#15406 (\textit{NEW}) terkait refactor Stock Management V2
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   (Tidak ada commit tercatat pada tanggal ini)
+            \item (\#15807) Mempelajari struktur \textit{routing} yang berjalan saat ini dan menyiapkan rencana penyesuaiannya untuk React
+            \item (\#15177 \& \#15406) Melanjutkan pengecekan hasil \textit{alignment} Riwayat Stok dan refactor Stock Management V2
         \end{logwork}
     }
 
@@ -116,19 +93,13 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #14855 Data view (component dari ag grid) [Staging Deployed, 0 poin]
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #15807 routing react [QA - Pass Production, 6 poin]
+            \item Melanjutkan Task \#15807 (\textit{NEW}): \textit{routing} React
+            \item Melanjutkan Task \#14855 (\textit{NEW}): komponen \textit{DataView} berbasis AG Grid
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   (Tidak ada commit tercatat pada tanggal ini)
+            \item (\#15807) Mengerjakan penyesuaian \textit{routing} React untuk halaman-halaman yang akan ditampilkan bersama aplikasi Flutter/Toraja
+            \item (\#14855, \#15177, \#15406) Menguji ulang hasil kerja sebelumnya dan mencatat perbaikan kecil yang perlu dilakukan
         \end{logwork}
     }
 
@@ -139,20 +110,15 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #14855 Data view (component dari ag grid) [Staging Deployed, 0 poin]
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #15805 keluarin modal editable table pilih produk [QA - Pass Production, 8 poin]
-            %   #15807 routing react [QA - Pass Production, 6 poin]
+            \item Mendapat Task \#15805 (\textit{USER STORY}): mengeluarkan \textit{modal} \textit{editable table} untuk memilih produk
+            \item Melanjutkan Task \#15807 (\textit{NEW}): \textit{routing} React
+            \item Menyempurnakan fitur paginasi pada \textit{DataView}
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [StockManagement 11:07] refactor(data-view pagination): change page size input to 10, 25, 50; can use custom (number) input if needed
+            \item (\#15805) Mempelajari alur pemilihan produk pada \textit{editable table} sebagai dasar pembuatan \textit{modal} terpisah
+            \item (\#15807) Melanjutkan pengerjaan \textit{routing} React
+            \item Mengubah pilihan ukuran halaman (\textit{page size}) paginasi \textit{DataView} menjadi 10, 25, dan 50, dengan opsi memasukkan angka sendiri bila dibutuhkan
         \end{logwork}
     }
 
@@ -168,22 +134,18 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #14855 Data view (component dari ag grid) [Staging Deployed, 0 poin]
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #15805 keluarin modal editable table pilih produk [QA - Pass Production, 8 poin]
-            %   #15807 routing react [QA - Pass Production, 6 poin]
+            \item Melanjutkan Task \#15805 (\textit{USER STORY}) dan \#15807 (\textit{NEW})
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   (Tidak ada commit tercatat pada tanggal ini)
+            \item (\#15805) Menyusun rancangan komponen \textit{modal} pemilihan produk dan varian
+            \item (\#15807) Melanjutkan penyesuaian \textit{routing} React dan mengujinya pada \textit{environment} lokal
         \end{logwork}
     }
+
+    % =============================================================
+    % Minggu Ke-27 (13 Juli -- 17 Juli 2026)
+    % =============================================================
 
     \logentry{9.}
     {
@@ -192,32 +154,18 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #14855 Data view (component dari ag grid) [Staging Deployed, 0 poin]
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #15805 keluarin modal editable table pilih produk [QA - Pass Production, 8 poin]
-            %   #15807 routing react [QA - Pass Production, 6 poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #16737 [FE] Align Homepage Marketplace B2B [IT - Completed - Not Deployed, 5 poin]
+            \item Mendapat Task \#16100 (\textit{NEW}): \textit{Align} Marketplace B2B dan Task \#16737 (\textit{USER STORY}): \textit{Align} Homepage Marketplace B2B
+            \item Melanjutkan Task \#15805 (\textit{USER STORY}) dan \#15807 (\textit{NEW})
+            \item Menyempurnakan komponen \textit{InfiniteSelect} dan \textit{DataView}
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [StockManagement 09:26] feat(infinite-select component): fix data missing if selecting item from pagination > 1, added renderOption to display custom dropdown item
-            %   [StockManagement 09:27] build(form-cancel-modal)
-            %   [StockManagement 09:27] feat(footer-button): added button background
-            %   [StockManagement 09:29] improve(data-view card): added popover if text overflows, minor styling adjustments
-            %   [StockManagement 14:54] refactor(toraja routings); minor adjustments
-            %   [StockManagement 14:56] feat(add-product modal): onClick -> show Modal to select product & variant
-            %   [StockManagement 14:56] build(error page)
-            %   [HealthcareIntelligence 15:17] refactor(API views): changed some pages into iframes
-            %   [StockManagement 15:25] build(marketplace-b2b subproject)
-            %   [StockManagement 15:59] chore: hide status pembayaran (reserved for future use)
-            %   [StockManagement 16:31] update env
+            \item (\#16100 \& \#16737) Membuat \textit{subproject} \texttt{marketplace-b2b} di dalam repositori Stock Management sebagai awal \textit{alignment} Marketplace B2B
+            \item (\#15807) Merapikan \textit{routing} Toraja dan menambahkan halaman \textit{error}; pada repositori Healthcare Intelligence, beberapa halaman API \textit{views} diubah menjadi \textit{iframe}
+            \item (\#15805) Menambahkan aksi pada tombol Tambah Produk untuk menampilkan \textit{modal} pemilihan produk dan varian
+            \item Memperbaiki \textit{InfiniteSelect} agar data tidak hilang saat memilih item dari halaman paginasi di atas 1, serta menambah \texttt{renderOption} untuk item \textit{dropdown} kustom
+            \item Menambahkan \textit{popover} pada \textit{card} \textit{DataView} bila teks terpotong, tombol \textit{form cancel modal}, dan \textit{background} pada \textit{footer button}
+            \item Menyembunyikan kolom status pembayaran (disiapkan untuk kebutuhan mendatang) dan memperbarui \textit{environment}
         \end{logwork}
     }
 
@@ -233,30 +181,15 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #14855 Data view (component dari ag grid) [Staging Deployed, 0 poin]
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15321 React DataView editable table [IT - Completed - Not Deployed, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #15805 keluarin modal editable table pilih produk [QA - Pass Production, 8 poin]
-            %   #15807 routing react [QA - Pass Production, 6 poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #16122 Pecah layar Item Faskes agar bisa hybrid Toraja dengan React [QA - Pass Production, 1 poin]
-            %   #16145 DataView render Image inside Table & Card View [IT - Completed - Not Deployed, 2 poin]
-            %   #16737 [FE] Align Homepage Marketplace B2B [IT - Completed - Not Deployed, 5 poin]
+            \item Menyelesaikan Task \#16122 (\textit{NEW}): memecah layar Item Faskes agar dapat \textit{hybrid} Toraja dengan React
+            \item Menyelesaikan Task \#15321 (\textit{IMPROVEMENT}): \textit{DataView} \textit{editable table}
+            \item Mendapat Task \#16145 (\textit{IMPROVEMENT}): \textit{DataView} menampilkan gambar pada \textit{table} dan \textit{card view}
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [StockManagement 11:28] Merge branch 'userStory-15806' into refactor-stock-management
-            %   [StockManagement 11:37] Revert "userStory-15806: create transaction list b2b"
-            %   [StockManagement 11:59] minor fix
-            %   [StockManagement 15:42] feat(data-view component \#16145): able to render images inside table/card view
-            %   [StockManagement 18:02] feat(data-view component): added vertical divider; fix colSpan (allowing cols to take up more than 1 space); added filters for image render; added baseFont, verticalSpacing, imageFallback param
-            %   [StockManagement 18:03] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
+            \item (\#16122 \& \#15321) Menyelesaikan pemecahan layar Item Faskes untuk \textit{hybrid} Toraja--React dan fitur \textit{editable table} pada \textit{DataView}
+            \item Menggabungkan \textit{branch} \texttt{userStory-15806} dan \texttt{14857-riwayat-belanja} ke \texttt{refactor-stock-management}; \textit{commit} pembuatan daftar transaksi B2B dibatalkan (\textit{revert})
+            \item (\#16145) Menambahkan kemampuan \textit{DataView} menampilkan gambar pada \textit{table} dan \textit{card view}, lengkap dengan \textit{vertical divider}, perbaikan \textit{colSpan} (kolom dapat mengambil lebih dari satu ruang), filter untuk gambar, serta parameter \texttt{baseFont}, \texttt{verticalSpacing}, dan \texttt{imageFallback}
         \end{logwork}
     }
 
@@ -267,24 +200,13 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #14855 Data view (component dari ag grid) [Staging Deployed, 0 poin]
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #15805 keluarin modal editable table pilih produk [QA - Pass Production, 8 poin]
-            %   #15807 routing react [QA - Pass Production, 6 poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #16145 DataView render Image inside Table & Card View [IT - Completed - Not Deployed, 2 poin]
-            %   #16159 DataView tambahin disabled row untuk kondisi tertentu untuk prevent user interak... [IT - Completed - Not Deployed, 1 poin]
-            %   #16737 [FE] Align Homepage Marketplace B2B [IT - Completed - Not Deployed, 5 poin]
+            \item Mendapat Task \#16159 (\textit{IMPROVEMENT}): \textit{DataView} \textit{disabled row} untuk kondisi tertentu
+            \item Melanjutkan Task \#16145 (\textit{IMPROVEMENT}) dan \#16737 (\textit{USER STORY})
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [StockManagement 10:26] feat(data-view \#16159): added disabled row context for disabling interactivity with specific row
+            \item (\#16159) Menambahkan konteks \textit{disabled row} pada \textit{DataView} sehingga baris tertentu tidak dapat diinteraksi pengguna
+            \item (\#16145 \& \#16737) Melanjutkan pengujian tampilan gambar pada \textit{DataView} dan \textit{alignment} Homepage Marketplace B2B
         \end{logwork}
     }
 
@@ -295,27 +217,19 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #14855 Data view (component dari ag grid) [Staging Deployed, 0 poin]
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #15805 keluarin modal editable table pilih produk [QA - Pass Production, 8 poin]
-            %   #15807 routing react [QA - Pass Production, 6 poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #16145 DataView render Image inside Table & Card View [IT - Completed - Not Deployed, 2 poin]
-            %   #16159 DataView tambahin disabled row untuk kondisi tertentu untuk prevent user interak... [IT - Completed - Not Deployed, 1 poin]
-            %   #16212 DataView use lazy loader -> defaultnya tetap pagination [IT - Completed - Not Deployed, 7 poin]
-            %   #16737 [FE] Align Homepage Marketplace B2B [IT - Completed - Not Deployed, 5 poin]
+            \item Menyelesaikan Task \#15805 (\textit{USER STORY}), \#16145 (\textit{IMPROVEMENT}), dan \#16159 (\textit{IMPROVEMENT})
+            \item Mendapat Task \#16212 (\textit{IMPROVEMENT}): \textit{DataView} memakai \textit{lazy loader}, \textit{default} tetap paginasi
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [StockManagement 15:42] feat(data-view component): added horizontal scroll for card view
+            \item (\#15805, \#16145, \#16159) Merapikan dan menyelesaikan \textit{modal} pemilihan produk, tampilan gambar, serta \textit{disabled row} pada \textit{DataView}
+            \item (\#16212) Menambahkan \textit{scroll} horizontal pada \textit{card view} \textit{DataView} sebagai persiapan \textit{lazy loader}
         \end{logwork}
     }
+
+    % =============================================================
+    % Minggu Ke-28 (20 Juli -- 24 Juli 2026)
+    % =============================================================
 
     \logentry{14.}
     {
@@ -324,30 +238,17 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #14855 Data view (component dari ag grid) [Staging Deployed, 0 poin]
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #15807 routing react [QA - Pass Production, 6 poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #16212 DataView use lazy loader -> defaultnya tetap pagination [IT - Completed - Not Deployed, 7 poin]
-            %   #16226 DataView performance refactor [IT - Completed - Not Deployed, 1 poin]
-            %   #16737 [FE] Align Homepage Marketplace B2B [IT - Completed - Not Deployed, 5 poin]
+            \item Menyelesaikan Task \#15807 (\textit{NEW}): \textit{routing} React
+            \item Mendapat Task \#16226 (\textit{IMPROVEMENT}): \textit{refactor} performa \textit{DataView}
+            \item Melanjutkan Task \#16212 (\textit{IMPROVEMENT}): \textit{lazy loader} \textit{DataView}
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [StockManagement 09:15] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
-            %   [StockManagement 10:47] update(globals.css): added mantine carousel css
-            %   [StockManagement 10:55] feat(data-view \#16212): added lazy loader for pagination
-            %   [StockManagement 11:25] refactor(data-view \#16226): refactor helpers into multiple files
-            %   [StockManagement 11:59] refactor(data-view \#16226): improve performance with useThrottle; minor UX adjustments
-            %   [StockManagement 12:00] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
-            %   [StockManagement 12:01] update public assets
-            %   [StockManagement 14:06] feat(data-view \#1226): UX adjustments: disable select page size if data less than selection; improve loading state and number of data shown
+            \item (\#15807) Menyelesaikan pengerjaan \textit{routing} React
+            \item (\#16212) Menambahkan \textit{lazy loader} pada paginasi \textit{DataView} dan menambahkan CSS \textit{carousel} Mantine pada \texttt{globals.css}
+            \item (\#16226) Memecah \textit{helper} \textit{DataView} menjadi beberapa file dan memperbaiki performa dengan \texttt{useThrottle}
+            \item Menyesuaikan UX: pilihan \textit{page size} dinonaktifkan bila jumlah data lebih sedikit dari pilihan, serta memperbaiki \textit{loading state} dan jumlah data yang ditampilkan
+            \item Menggabungkan \textit{branch} Task \#14857 ke \texttt{refactor-stock-management} dan memperbarui \textit{public assets}
         \end{logwork}
     }
 
@@ -358,26 +259,15 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #14855 Data view (component dari ag grid) [Staging Deployed, 0 poin]
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #16212 DataView use lazy loader -> defaultnya tetap pagination [IT - Completed - Not Deployed, 7 poin]
-            %   #16226 DataView performance refactor [IT - Completed - Not Deployed, 1 poin]
-            %   #16251 Bug PanelList / Button Widget - Redirect Link [QA - To do, 1 poin]
-            %   #16737 [FE] Align Homepage Marketplace B2B [IT - Completed - Not Deployed, 5 poin]
-            %   #16740 [FE] Align Page Products/Pemesanan Marketplace B2B [IT - Completed - Not Deployed, 3 poin]
+            \item Menyelesaikan Task \#16251 (\textit{BUG}): \textit{redirect} pada \textit{PanelList}/\textit{Button Widget}
+            \item Menyelesaikan Task \#16737 (\textit{USER STORY}): \textit{Align} Homepage Marketplace B2B
+            \item Mendapat Task \#16740 (\textit{USER STORY}): \textit{Align} halaman Products/Pemesanan Marketplace B2B
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [HeatlhcareIntelligenceApp 13:48] fix(button callback \#16251): change launchUrlHandler to VoidCallback to redirect when button clicked
-            %   [StockManagement 16:17] chore(stok-opname): added redirect button from Stok Opname to Dashboard Inventaris
-            %   [StockManagement 17:04] build-align(b2b-order page)
+            \item (\#16251) Memperbaiki \textit{callback} tombol pada aplikasi Flutter dengan mengubah \texttt{launchUrlHandler} menjadi \texttt{VoidCallback} agar \textit{redirect} berjalan saat tombol ditekan
+            \item (\#16740) Membangun dan menyelaraskan halaman Pesanan B2B (\textit{build-align})
+            \item Menambahkan tombol \textit{redirect} dari Stok Opname ke Dashboard Inventaris
         \end{logwork}
     }
 
@@ -388,27 +278,16 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #14855 Data view (component dari ag grid) [Staging Deployed, 0 poin]
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #16212 DataView use lazy loader -> defaultnya tetap pagination [IT - Completed - Not Deployed, 7 poin]
-            %   #16226 DataView performance refactor [IT - Completed - Not Deployed, 1 poin]
-            %   #16264 Tambahkan summary total harga di bawah editable table pada riwayat belanja [QA - Pass Production, 6 poin]
-            %   #16288 Button Catat Kunjungan Utama pada Outlet Mitra tidak bisa diklik [QA - Promoted, 1 poin]
-            %   #16740 [FE] Align Page Products/Pemesanan Marketplace B2B [IT - Completed - Not Deployed, 3 poin]
+            \item Menyelesaikan Task \#16288 (\textit{BUG}): tombol Catat Kunjungan Utama pada Outlet Mitra tidak dapat diklik
+            \item Menyelesaikan Task \#16226 (\textit{IMPROVEMENT}): \textit{refactor} performa \textit{DataView}
+            \item Mendapat Task \#16264 (\textit{IMPROVEMENT}): ringkasan total harga di bawah \textit{editable table} Riwayat Belanja
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [StockManagement 15:00] guard(service routes): added abort if timeout for every API; added special error handling for B2B
-            %   [HeatlhcareIntelligenceApp 15:22] fix(button widget \#16288): removed unnecessary redirectlink check for getRaisedButton (causing button unclickable)
-            %   [StockManagement 16:29] optimize(data-view): replace mantine's image with next's image for better performance
-            %   [StockManagement 16:29] update packages
+            \item (\#16288) Menghapus pengecekan \textit{redirect link} yang tidak diperlukan pada \texttt{getRaisedButton} yang menyebabkan tombol tidak dapat diklik
+            \item (\#16226) Mengganti komponen gambar Mantine dengan \texttt{Image} milik Next.js agar performa \textit{DataView} lebih baik
+            \item Menambahkan \textit{abort} bila \textit{timeout} pada setiap pemanggilan API di \textit{service routes}, beserta penanganan \textit{error} khusus untuk B2B
+            \item Memperbarui \textit{package}
         \end{logwork}
     }
 
@@ -419,27 +298,14 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #14855 Data view (component dari ag grid) [Staging Deployed, 0 poin]
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #16212 DataView use lazy loader -> defaultnya tetap pagination [IT - Completed - Not Deployed, 7 poin]
-            %   #16264 Tambahkan summary total harga di bawah editable table pada riwayat belanja [QA - Pass Production, 6 poin]
-            %   #16740 [FE] Align Page Products/Pemesanan Marketplace B2B [IT - Completed - Not Deployed, 3 poin]
+            \item Melanjutkan Task \#16264 (\textit{IMPROVEMENT}): \textit{summary row} pada \textit{DataView}
+            \item Melanjutkan Task \#16740 (\textit{USER STORY}) dan \#16100 (\textit{NEW}): \textit{alignment} Marketplace B2B
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [StockManagement 09:32] build(daftar-produk-item-cabang/produk page)
-            %   [MarketplaceB2B 11:50] Initial Commit
-            %   [StockManagement 16:22] feat(data-view \#16264): added summary row to show sum/avg/min/max/count from several columns
-            %   [StockManagement 16:23] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
-            %   [MarketplaceB2B 16:43] import components
-            %   [MarketplaceB2B 16:44] build(marketplace-b2b)
+            \item (\#16264) Menambahkan \textit{summary row} pada \textit{DataView} untuk menampilkan jumlah, rata-rata, nilai minimum, nilai maksimum, dan banyaknya data dari beberapa kolom
+            \item (\#16100) Membuat repositori \textit{Marketplace B2B} (\textit{initial commit}), mengimpor komponen yang dibutuhkan, dan membangun halaman awalnya
+            \item Membangun halaman Daftar Produk pada Item Faskes (\textit{build})
         \end{logwork}
     }
 
@@ -450,26 +316,18 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #14855 Data view (component dari ag grid) [Staging Deployed, 0 poin]
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #16212 DataView use lazy loader -> defaultnya tetap pagination [IT - Completed - Not Deployed, 7 poin]
-            %   #16264 Tambahkan summary total harga di bawah editable table pada riwayat belanja [QA - Pass Production, 6 poin]
-            %   #16740 [FE] Align Page Products/Pemesanan Marketplace B2B [IT - Completed - Not Deployed, 3 poin]
+            \item Melanjutkan Task \#16264 (\textit{IMPROVEMENT}): \textit{summary row} lebih dari satu dan beberapa \textit{label}
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [StockManagement 10:19] feat(dataa-view \#16264): able to use multiple labels
-            %   [StockManagement 11:03] refactor(data-view \#16264): able to use multiple summary rows
-            %   [StockManagement 11:12] chore(\#16264): add summary rows to Daftar Pesanan list
+            \item (\#16264) Mengembangkan \textit{DataView} agar dapat memakai beberapa \textit{label} dan beberapa \textit{summary row} sekaligus
+            \item (\#16264) Menerapkan \textit{summary row} pada daftar Pesanan
         \end{logwork}
     }
+
+    % =============================================================
+    % Minggu Ke-29 (27 Juli -- 31 Juli 2026)
+    % =============================================================
 
     \logentry{19.}
     {
@@ -478,23 +336,14 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #14855 Data view (component dari ag grid) [Staging Deployed, 0 poin]
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #16212 DataView use lazy loader -> defaultnya tetap pagination [IT - Completed - Not Deployed, 7 poin]
-            %   #16264 Tambahkan summary total harga di bawah editable table pada riwayat belanja [QA - Pass Production, 6 poin]
-            %   #16359 Revisi FE Stock Manaagement [QA - In Testing Staging, 8 poin]
-            %   #16740 [FE] Align Page Products/Pemesanan Marketplace B2B [IT - Completed - Not Deployed, 3 poin]
+            \item Menyelesaikan Task \#14855 (\textit{NEW}), \#16212 (\textit{IMPROVEMENT}), dan \#16740 (\textit{USER STORY})
+            \item Mendapat Task \#16359 (\textit{CHORES}): revisi FE Stock Management
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   (Tidak ada commit tercatat pada tanggal ini)
+            \item (\#14855 \& \#16212) Menyelesaikan komponen \textit{DataView} berbasis AG Grid beserta \textit{lazy loader}-nya
+            \item (\#16740) Menyelesaikan \textit{alignment} halaman Products/Pemesanan Marketplace B2B
+            \item (\#16359) Mulai mengerjakan revisi FE Stock Management
         \end{logwork}
     }
 
@@ -505,21 +354,13 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #16264 Tambahkan summary total harga di bawah editable table pada riwayat belanja [QA - Pass Production, 6 poin]
-            %   #16359 Revisi FE Stock Manaagement [QA - In Testing Staging, 8 poin]
-            %   #16683 [FE] Tambah Fitur Menambahkan Item ke Distributor [QA - Pass Production, 8 poin]
+            \item Mendapat Task \#16683 (\textit{USER STORY}): fitur menambahkan item ke Distributor
+            \item Melanjutkan Task \#16359 (\textit{CHORES}) dan \#16264 (\textit{IMPROVEMENT})
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [StockManagement 11:56] fix(data-view): fix intersection observer bug on cardview
+            \item (\#16683) Mempelajari kebutuhan fitur penambahan item ke Distributor dan menyiapkan rancangan alurnya
+            \item Memperbaiki \textit{bug} \textit{intersection observer} pada \textit{card view} \textit{DataView}
         \end{logwork}
     }
 
@@ -530,29 +371,16 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #16264 Tambahkan summary total harga di bawah editable table pada riwayat belanja [QA - Pass Production, 6 poin]
-            %   #16359 Revisi FE Stock Manaagement [QA - In Testing Staging, 8 poin]
-            %   #16421 Tidak bisa unduh dokumen [QA - Pass Production, 1 poin]
-            %   #16432 Quantity Picker: Improve min/max handling, add onMinReached -> delete row [QA - In Testing Staging, 3 poin]
-            %   #16683 [FE] Tambah Fitur Menambahkan Item ke Distributor [QA - Pass Production, 8 poin]
+            \item Menyelesaikan Task \#16264 (\textit{IMPROVEMENT}) dan Task \#16421 (\textit{BUG}): tidak bisa mengunduh dokumen
+            \item Mendapat Task \#16432 (\textit{IMPROVEMENT}): \textit{Quantity Picker}
+            \item Menangani Task \#16437 (\textit{BUG}): pencarian di tab Konsultasi Rekam Medis
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [StockManagement 11:16] feat(data-view): update interface
-            %   [StockManagement 11:44] feat(data-view): add customAddRow button, optimize mobile view
-            %   [StockManagement 14:45] feat(quantity-picker \#16432): Improve min/max handling, add onMinReached -> delete row
-            %   [StockManagement 14:49] feat(data-view): added rowHeight to control rowHeight (table only, card nyusul); added targetField for summary rows
-            %   [HeatlhcareIntelligenceApp 15:32] fix(button \#16421): change DownloadButton callback to launchUrl
-            %   [HealthcareIntelligence 17:49] fix(consultation \#16437): added backend\_pagination to all ListBased to handle search and pagination
-            %   [HeatlhcareIntelligenceApp 18:08] fix(button \#16421): change DownloadButton callback to launchUrl
+            \item (\#16264) Menambahkan \textit{targetField} pada \textit{summary row}, tombol \texttt{customAddRow}, pengaturan \texttt{rowHeight} (khusus \textit{table}), dan menyesuaikan tampilan \textit{mobile}
+            \item (\#16432) Memperbaiki penanganan batas minimum dan maksimum pada \textit{Quantity Picker} dan menambahkan \texttt{onMinReached} untuk menghapus baris
+            \item (\#16421) Mengubah \textit{callback} \textit{DownloadButton} pada aplikasi Flutter menjadi \texttt{launchUrl}
+            \item (\#16437) Menambahkan \texttt{backend\_pagination} pada semua \textit{ListBased} agar pencarian dan paginasi ditangani \textit{backend}
         \end{logwork}
     }
 
@@ -563,24 +391,14 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #16359 Revisi FE Stock Manaagement [QA - In Testing Staging, 8 poin]
-            %   #16432 Quantity Picker: Improve min/max handling, add onMinReached -> delete row [QA - In Testing Staging, 3 poin]
-            %   #16683 [FE] Tambah Fitur Menambahkan Item ke Distributor [QA - Pass Production, 8 poin]
+            \item Melanjutkan Task \#16359 (\textit{CHORES}): revisi FE Stock Management, khususnya halaman Tambah Pesanan
+            \item Melanjutkan Task \#16683 (\textit{USER STORY}) dan \#16432 (\textit{IMPROVEMENT})
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [StockManagement 11:13] feat(data-view): optimize data view skeleton inside modal/drawer
-            %   [StockManagement 11:24] feat(data-view): add title render
-            %   [StockManagement 11:24] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
-            %   [StockManagement 14:56] feat(tambah-pesanan \#16359): change layout, select product flow, isReceiving states
+            \item (\#16359) Mengubah tata letak halaman Tambah Pesanan, alur pemilihan produk, dan \textit{state} \texttt{isReceiving}
+            \item Mengoptimalkan \textit{skeleton} \textit{DataView} di dalam \textit{modal}/\textit{drawer} dan menambahkan fitur \textit{title render}
+            \item Menggabungkan \textit{branch} Task \#14857 ke \texttt{refactor-stock-management}
         \end{logwork}
     }
 
@@ -591,69 +409,91 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #16359 Revisi FE Stock Manaagement [QA - In Testing Staging, 8 poin]
-            %   #16428 (kerjain d staging) tambahin satuan terkecil di stok terkini stok opname (pas b... [QA - Pass Production, 1 poin]
-            %   #16432 Quantity Picker: Improve min/max handling, add onMinReached -> delete row [QA - In Testing Staging, 3 poin]
-            %   #16683 [FE] Tambah Fitur Menambahkan Item ke Distributor [QA - Pass Production, 8 poin]
+            \item Mendapat Task \#16428 (\textit{IMPROVEMENT}): satuan terkecil pada Stok Terkini dan Stok Opname
+            \item Melanjutkan Task \#16683 (\textit{USER STORY}), \#16432 (\textit{IMPROVEMENT}), dan \#16359 (\textit{CHORES})
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [StockManagement 09:14] add add-product-modal-coldef
+            \item (\#16683) Menambahkan definisi kolom (\textit{coldef}) untuk \textit{modal} Tambah Produk
+            \item (\#16428) Mulai mengerjakan penambahan satuan terkecil pada Stok Terkini dan Stok Opname di \textit{environment} \textit{staging}
         \end{logwork}
     }
 
+    % =============================================================
     \logevaluate{Analisis dan Pembahasan}{
-        [ISI: narasi analisis & pembahasan kegiatan bulan ini]
+        Pada awal bulan, pekerjaan masih melanjutkan \textit{alignment} Stock Management
+        ke \textit{endpoint} \textit{backend} yang baru: halaman Tambah Receiving List,
+        Tambah Transfer Stock, dan Transfer Stock diselesaikan, lalu \textit{branch} Task
+        \#14857 digabungkan ke \textit{branch} \texttt{refactor-stock-management}. Task
+        \#15152 (\textit{handle checked columns}) juga diselesaikan pada 3 Juli.
+
+        Pada pertengahan bulan, fokus bergeser ke penyempurnaan komponen \textit{DataView}
+        (Task \#14855) yang menjadi dasar banyak halaman. Fitur yang ditambahkan meliputi
+        \textit{editable table} (\#15321), tampilan gambar pada \textit{table} dan
+        \textit{card view} (\#16145), \textit{disabled row} (\#16159), \textit{lazy loader}
+        (\#16212), \textit{refactor} performa (\#16226), dan \textit{summary row} (\#16264).
+        Bersamaan dengan itu, \textit{routing} React (\#15807) dan pemecahan layar Item
+        Faskes (\#16122) diselesaikan agar halaman React dapat berjalan berdampingan dengan
+        aplikasi Flutter/Toraja, serta \textit{modal} pemilihan produk (\#15805).
+
+        Mulai 13 Juli, pekerjaan Marketplace B2B dimulai (Task \#16100, \#16737, dan
+        \#16740) dengan membuat \textit{subproject} dan repositori baru. Pada minggu
+        terakhir, dimulai Task \#16359 (revisi FE Stock Management), \#16683 (menambahkan
+        item ke Distributor), \#16432 (\textit{Quantity Picker}), dan \#16428 (satuan
+        terkecil), yang akan dilanjutkan hingga awal Agustus. Di sisi Flutter, dua
+        \textit{bug} \textit{button widget} (\#16251 dan \#16288) serta masalah unduh dokumen
+        (\#16421) diselesaikan.
     }
 
     \logevaluate{Capaian yang Telah Diselesaikan}{
         \begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
-            \item [ISI narasi] Menyelesaikan Task \#15321: React DataView editable table (5 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#16122: Pecah layar Item Faskes agar bisa hybrid Toraja dengan React (1 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#15805: keluarin modal editable table pilih produk (8 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#16145: DataView render Image inside Table & Card View (2 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#16159: DataView tambahin disabled row untuk kondisi tertentu untuk prevent user interak... (1 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#15807: routing react (6 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#16251: Bug PanelList / Button Widget - Redirect Link (1 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#16737: [FE] Align Homepage Marketplace B2B (5 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#16226: DataView performance refactor (1 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#16288: Button Catat Kunjungan Utama pada Outlet Mitra tidak bisa diklik (1 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#14855: Data view (component dari ag grid) (0 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#16212: DataView use lazy loader -> defaultnya tetap pagination (7 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#16740: [FE] Align Page Products/Pemesanan Marketplace B2B (3 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#16264: Tambahkan summary total harga di bawah editable table pada riwayat belanja (6 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#16421: Tidak bisa unduh dokumen (1 poin). % anchor OpenProject
+            \item Menyelesaikan Task \#15152: \textit{handle checked columns} pada
+                  \textit{DataView}.
+            \item Menyelesaikan Task \#15321, \#16145, \#16159, \#16212, \#16226, dan
+                  \#16264: penambahan fitur dan optimasi \textit{DataView} (\textit{editable
+                      table}, gambar, \textit{disabled row}, \textit{lazy loader}, performa,
+                  \textit{summary row}).
+            \item Menyelesaikan Task \#14855: komponen \textit{DataView} berbasis AG Grid.
+            \item Menyelesaikan Task \#15805: \textit{modal} \textit{editable table} untuk
+                  memilih produk.
+            \item Menyelesaikan Task \#15807 dan \#16122: \textit{routing} React dan pemecahan
+                  layar Item Faskes agar dapat \textit{hybrid} dengan Toraja.
+            \item Menyelesaikan Task \#16737 dan \#16740: \textit{alignment} Homepage dan halaman
+                  Products/Pemesanan Marketplace B2B.
+            \item Menyelesaikan Task \#16251, \#16288, dan \#16421: perbaikan \textit{bug}
+                  \textit{button widget} dan unduh dokumen pada aplikasi Flutter.
         \end{itemize}
     }
 
     \logevaluate{Capaian yang Belum Diselesaikan}{
         \begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
-            \item [ISI narasi] Task \#14855 (Data view (component dari ag grid)) --- status OpenProject: Staging Deployed. % anchor OpenProject
-            \item [ISI narasi] Task \#15321 (React DataView editable table) --- status OpenProject: IT - Completed - Not Deployed. % anchor OpenProject
-            \item [ISI narasi] Task \#16145 (DataView render Image inside Table & Card View) --- status OpenProject: IT - Completed - Not Deployed. % anchor OpenProject
-            \item [ISI narasi] Task \#16159 (DataView tambahin disabled row untuk kondisi tertentu untuk prevent user interak...) --- status OpenProject: IT - Completed - Not Deployed. % anchor OpenProject
-            \item [ISI narasi] Task \#16212 (DataView use lazy loader -> defaultnya tetap pagination) --- status OpenProject: IT - Completed - Not Deployed. % anchor OpenProject
-            \item [ISI narasi] Task \#16226 (DataView performance refactor) --- status OpenProject: IT - Completed - Not Deployed. % anchor OpenProject
-            \item [ISI narasi] Task \#16251 (Bug PanelList / Button Widget - Redirect Link) --- status OpenProject: QA - To do. % anchor OpenProject
-            \item [ISI narasi] Task \#16737 ([FE] Align Homepage Marketplace B2B) --- status OpenProject: IT - Completed - Not Deployed. % anchor OpenProject
-            \item [ISI narasi] Task \#16740 ([FE] Align Page Products/Pemesanan Marketplace B2B) --- status OpenProject: IT - Completed - Not Deployed. % anchor OpenProject
+            \item Task \#16100 (\textit{Align} Marketplace B2B) masih berjalan dan akan
+                  dilanjutkan hingga September.
+            \item Task \#16359 (revisi FE Stock Management), \#16683 (menambahkan item ke
+                  Distributor), \#16432 (\textit{Quantity Picker}), dan \#16428 (satuan
+                  terkecil) baru dimulai pada akhir Juli dan dilanjutkan di Agustus.
+            \item Task \#15177 (\textit{alignment} Riwayat Stok V2) dan \#15406 (refactor Stock
+                  Management V2) masih berjalan hingga Agustus.
         \end{itemize}
     }
 
     \logevaluate{Kendala}{
-        [ISI: kendala yang dihadapi bulan ini]
+        Seiring bertambahnya fitur pada \textit{DataView} (gambar, \textit{lazy loader},
+        \textit{summary row}), performa \textit{render} menurun dan sempat muncul \textit{bug}
+        \textit{intersection observer} pada \textit{card view}. Pada \textit{InfiniteSelect},
+        data juga sempat hilang ketika pengguna memilih item dari halaman paginasi di atas
+        1. Selain itu, pemanggilan API pada \textit{alignment} Marketplace B2B memerlukan
+        penanganan \textit{timeout} dan \textit{error} yang berbeda dari modul lain.
     }
 
     \logevaluate{Solusi}{
-        [ISI: solusi yang diterapkan bulan ini]
+        Performa \textit{DataView} diperbaiki dengan memecah \textit{helper} menjadi beberapa
+        file, memakai \texttt{useThrottle}, mengganti komponen gambar dengan \texttt{Image}
+        milik Next.js, serta menerapkan \textit{lazy loader} dengan paginasi sebagai
+        \textit{default}. \textit{Bug} \textit{InfiniteSelect} dan \textit{intersection
+        observer} diperbaiki langsung pada komponennya. Untuk Marketplace B2B, ditambahkan
+        \textit{abort} bila \textit{timeout} pada setiap pemanggilan API disertai penanganan
+        \textit{error} khusus.
     }
 
 \end{logtable}
