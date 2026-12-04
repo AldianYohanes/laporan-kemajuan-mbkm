@@ -1,35 +1,72 @@
 \section{Pekerjaan yang Diberikan oleh Perusahaan}
-\subsection{Latihan Membuat \textit{Widget} menggunakan Prinsip SDUI}
+
+Pekerjaan pada subbab ini dikelompokkan per proyek, dan di dalam tiap proyek
+diurutkan secara kronologis dari Januari sampai Desember 2026. Setiap
+\textit{task} dicantumkan dengan ID OpenProject, status, bobot poin KPI, dan
+periode pengerjaannya. Status dan poin sesuai catatan OpenProject per 4
+Desember 2026.
+
+\subsection{Gambaran Pekerjaan per Proyek}
+\label{sec:pekerjaan-gambaran}
+
+Tabel~\ref{tab:pekerjaan-gambaran} merangkum delapan kelompok proyek yang
+dikerjakan selama magang. Pekerjaan dimulai dari sisi Flutter pada Januari 2026,
+bergeser ke pembuatan layar dan komponen di React, lalu ke penyelarasan dengan
+\textit{back-end}, dan sejak Oktober 2026 berpusat pada aplikasi SIM Badan Usaha
+dan aplikasi \textit{core}. Rincian tiap proyek ada pada subbab-subbab berikut.
+
+\begin{table}[H]
+    \centering
+    \small
+    \caption{Ringkasan pekerjaan per proyek}
+    \label{tab:pekerjaan-gambaran}
+    \begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.1cm} >{\raggedright\arraybackslash}p{2.5cm} >{\raggedright\arraybackslash}p{2.6cm} X}
+        \hline
+        \textbf{Proyek} & \textbf{Periode} & \textbf{Teknologi} & \textbf{Isi pekerjaan utama} \\
+        \hline
+        Flutter dan SDUI (Subbab~\ref{sec:flutter-sdui}) & Januari--Juli 2026 & Flutter, JSON SDUI & Latihan \textit{widget} SDUI, migrasi \textit{widget} ke \textit{repository} terbaru (\#11858), perbaikan dan peningkatan \textit{widget} \\
+        Komponen Bersama React dan DataView (Subbab~\ref{sec:komponen-react}) & April--Agustus 2026 & React, AG Grid, Mantine, React Query & Komponen generik (\textit{PdfViewer}, \textit{ErrorModal}, \textit{InfiniteSelect}) dan komponen DataView (\#14855) \\
+        Layar HealthyOne di React (Subbab~\ref{sec:layar-react}) & Februari--Juli 2026 & React & Layar Data Pasien, Item Cabang, Detail Klinik Canvasser, Sidebar, Item Faskes dan \textit{routing} \\
+        Stock Management dan Alignment Back-End (Subbab~\ref{sec:stock-management}) & Maret--November 2026 & React, Toraja, \textit{iframe} & Layar manajemen stok, \textit{alignment} ke \textit{back-end} Toraja, perbaikan dan refactor modul \\
+        Marketplace B2B dan POS (Subbab~\ref{sec:marketplace}) & Maret--Oktober 2026 & React & Riwayat Belanja B2B, Marketplace B2B (\#12798, \#16100), kirim struk lewat WhatsApp (\#18275) \\
+        SIM Badan Usaha (Subbab~\ref{sec:sim-bu}) & Oktober--Desember 2026 & React/Next.js, Mantine, Leaflet, \textit{zod} & Cabang dan alamat bisnis, integrasi SATUSEHAT dan BPJS, autentikasi, unggah logo dan stempel \\
+        Aplikasi Core dan Kerangka Aplikasi (Subbab~\ref{sec:core-fe}) & 24 November--Desember 2026 & Next.js 16, Mantine, \textit{Multi-Zones}, esbuild & Login, \textit{landing page}, beranda berbasis izin, kerangka aplikasi (\#20372) \\
+        \hline
+    \end{tabularx}
+\end{table}
+
+\subsection{Flutter dan SDUI}
+\label{sec:flutter-sdui}
+
+\subsubsection{Latihan Membuat \textit{Widget} menggunakan Prinsip SDUI}
 
 Tugas pertama diberikan oleh mentor sebagai latihan pengembangan
-\textit{widget} berbasis JSON, dikerjakan pada 12--13 Januari 2026 sebagai
-bagian dari minggu pertama pelaksanaan magang. Proses pengerjaan dilakukan
-secara \textit{local} dengan membuat halaman baru khusus untuk latihan (tidak
-\textit{push} ke \textit{repository} agar kode tetap bersih). Tersedia
-dokumentasi khusus \textit{front-end} yang dipelajari untuk memahami struktur
-dan implementasi pembuatan \textit{widget}.
+\textit{widget} berbasis JSON, dikerjakan pada 12--13 Januari 2026 pada minggu
+pertama magang. Pengerjaan dilakukan secara \textit{local} pada halaman baru
+khusus latihan (tidak di-\textit{push} ke \textit{repository} agar kode tetap
+bersih), dengan mempelajari dokumentasi \textit{front-end} untuk memahami
+struktur dan implementasi pembuatan \textit{widget}.
 
 \begin{lstlisting}[caption=Contoh JSON untuk Membuat \textit{Widget TabView}, captionpos=b, xleftmargin=2cm, xrightmargin=2cm]
 {
-  "section_class": 3, 
+  "section_class": 3,
   "section_orientation": 1,
   "section_main_alignment": 3,
   "section_cross_alignment": 3,
   "section_extra" : {
      "with_navigation_button": true,
-     "type" : 1,     
+     "type" : 1,
   },
   "value": [
-     <List of SECTIONS>    
+     <List of SECTIONS>
   ]
 };
 \end{lstlisting}
 
-\newpage
-Pada tahap awal terdapat kesulitan dalam memahami struktur tersebut, namun
-pemahaman meningkat seiring waktu. Melalui proses tersebut, berhasil
-dikembangkan beberapa jenis \textit{widget} seperti \textit{Text, TextField,
-    Image, Radio, Button, Checkbox, TabView, Dropdown,} dan komponen lainnya.
+Pada tahap awal ada kesulitan memahami struktur tersebut, namun pemahaman
+meningkat seiring waktu. Hasilnya, dikembangkan beberapa jenis \textit{widget}
+seperti \textit{Text, TextField, Image, Radio, Button, Checkbox, TabView,
+Dropdown,} dan komponen lainnya.
 
 \begin{figure}[H]
     \centering
@@ -37,19 +74,16 @@ dikembangkan beberapa jenis \textit{widget} seperti \textit{Text, TextField,
     \caption{Layar Latihan yang Berhasil Dibuat}
 \end{figure}
 
-\subsection{Migrasi Beberapa \textit{Widget} ke Repository FE Terbaru}
+\subsubsection{Migrasi Beberapa \textit{Widget} ke Repository FE Terbaru}
 
 Setelah memahami penggunaan JSON untuk membangun UI dengan Flutter, diberikan
-tugas \#11858 untuk migrasi beberapa \textit{widget} dari \textit{repository}
-sebelumnya (Flutter v3.16.9) ke repository terbaru (Flutter v3.38.5). Selain
-itu, diterapkan struktur \textit{Model-View-Controller} (MVC) untuk
-meningkatkan keterbacaan (\textit{readability}) serta skalabilitas
-(\textit{scalability}) kode pada \textit{widget} yang dikembangkan.
-
-\newpage
-Migrasi dilakukan terhadap berbagai \textit{widget}, antara lain
-\textit{AntrianTV, TextField, AddImageCamera, Map, Card, CodeSnippet, Calendar,
-    PieChart, ProgressChart, ProgressBar, BarChart}, dan komponen lainnya.
+tugas \#11858 untuk memigrasikan beberapa \textit{widget} dari
+\textit{repository} sebelumnya (Flutter v3.16.9) ke \textit{repository} terbaru
+(Flutter v3.38.5). Selain itu, diterapkan struktur \textit{Model-View-Controller}
+(MVC) untuk meningkatkan keterbacaan (\textit{readability}) dan skalabilitas
+(\textit{scalability}) kode. Migrasi mencakup \textit{AntrianTV, TextField,
+AddImageCamera, Map, Card, CodeSnippet, Calendar, PieChart, ProgressChart,
+ProgressBar, BarChart}, dan komponen lainnya.
 
 \begin{figure}[H]
     \centering
@@ -59,20 +93,17 @@ Migrasi dilakukan terhadap berbagai \textit{widget}, antara lain
     \caption{Perbandingan Isi dari Misc Widgets pada HealthyOne v1 dan v2}
 \end{figure}
 
-\subsection{\textit{Widget Improvements and Bug Fix} di Flutter}
+\subsubsection{\textit{Widget Improvements and Bug Fix} di Flutter}
 
 Sebagian besar pekerjaan di sisi Flutter berupa perbaikan dan peningkatan
-fungsionalitas \textit{widget} yang sudah ada. Setiap pekerjaan disertai
-informasi ID \textit{task} pada OpenProject beserta durasi pengerjaan dan bobot
-poin KPI yang diperoleh. Pengelompokan pada subbab ini disusun berdasarkan tema
-pekerjaan (Flutter), sehingga urutannya tidak selalu mencerminkan urutan
-kronologis tanggal pengerjaan.
+fungsionalitas \textit{widget} yang sudah ada. Daftar berikut disusun menurut
+tema pekerjaan, sehingga urutannya tidak selalu mengikuti kronologi tanggal
+pengerjaan.
 
-\newpage
 \begin{enumerate}
     \item \textit{MultipleChoice/Checkbox} bisa diklik di area teks (\#10074
           --- 1 hari, 1 poin) \\ Sebelumnya, \textit{widget
-              MultipleChoice} hanya bisa dipilih dengan mengklik kotaknya saja. Berbeda
+              MultipleChoice} hanya bisa dipilih dengan mengklik kotaknya, berbeda
           dengan \textit{SingleChoice} yang area teksnya sudah bisa diklik. Perbaikan
           dilakukan dengan menambahkan komponen \textit{InkWell} di area teks agar
           perilakunya konsisten dengan \textit{SingleChoice}.
@@ -83,7 +114,7 @@ kronologis tanggal pengerjaan.
           \end{figure}
 
     \item \textit{Accordion} bisa diimplementasikan di \textit{TemplateForm} (\#10120 --- 3 hari, 8 poin) \\
-          \textit{Widget Accordion} sebenarnya sudah berjalan di beberapa layar, namun belum bisa digunakan pada layar yang menggunakan \textit{TemplateForm}. Solusinya adalah menambahkan \textit{parser} khusus untuk \textit{Accordion} beserta modelnya di dalam \texttt{template\_form}.dart.
+          \textit{Widget Accordion} sudah berjalan di beberapa layar, namun belum bisa dipakai pada layar yang menggunakan \textit{TemplateForm}. Solusinya adalah menambahkan \textit{parser} khusus untuk \textit{Accordion} beserta modelnya di dalam \texttt{template\_form}.dart.
           \begin{figure}[H]
               \centering
               \includegraphics[width=8cm]{3.4-accordion-opened.png}
@@ -91,7 +122,7 @@ kronologis tanggal pengerjaan.
           \end{figure}
 
     \item \textit{MultiDropdown} bisa \textit{flexible} (\textit{searchable}) (\#10319 --- 3 hari, 3 poin) \\
-          Tugas ini awalnya ditugaskan ke \textit{Front-End Supervisor}, namun kemudian dialihkan. Modifikasi dilakukan pada mekanisme \textit{text handling} agar \textit{FlexibleDropdown} bisa menerima lebih dari satu pilihan sekaligus dan memperbarui \textit{state}-nya dengan benar.
+          Tugas ini awalnya ditugaskan ke \textit{Front-End Supervisor}, lalu dialihkan. Modifikasi dilakukan pada mekanisme \textit{text handling} agar \textit{FlexibleDropdown} bisa menerima lebih dari satu pilihan sekaligus dan memperbarui \textit{state}-nya dengan benar.
           \begin{figure}[H]
               \centering
               \includegraphics[width=8cm]{3.4-multidropdown-flexible.png}
@@ -99,7 +130,7 @@ kronologis tanggal pengerjaan.
           \end{figure}
 
     \item \textit{Line spacing popup AI Scribe} diperbesar 1.5x (\#10735 --- 3 hari, 1 poin) \\
-          Juga dialihkan dari \textit{supervisor}. Perubahannya cukup mudah, dengan mengubah \textit{textStyle} dengan ukuran 1.5x pada teks hasil \textit{output} di \textit{popup AI Scribe}.
+          Juga dialihkan dari \textit{supervisor}. Perubahannya dilakukan dengan mengubah \textit{textStyle} menjadi 1.5x pada teks hasil \textit{output} di \textit{popup AI Scribe}.
           \begin{figure}[H]
               \centering
               \includegraphics[width=8cm]{3.4-aiscribe.png}
@@ -107,15 +138,15 @@ kronologis tanggal pengerjaan.
           \end{figure}
 
     \item \textit{Bug} teks terpotong di layar Antrean Layanan (HealthyOne) dan Master Distributor (Canvasser) (\#11050 \& \#11059 --- masing-masing 1 hari, 1 poin) \\
-          Dua \textit{bug} ini saling berkaitan. Nama distributor dan teks \textit{Subjective}/Keluhan pada layar Antrean Layanan terpotong karena kurangnya ruang vertikal pada \textit{TabView}. Keduanya diselesaikan dengan menambahkan \textit{padding top} pada komponen tersebut.
+          Dua \textit{bug} ini saling berkaitan. Nama distributor dan teks \textit{Subjective}/Keluhan pada layar Antrean Layanan terpotong karena ruang vertikal pada \textit{TabView} kurang. Keduanya diselesaikan dengan menambahkan \textit{padding top} pada komponen tersebut.
           \begin{figure}[H]
               \centering
               \includegraphics[width=8cm]{3.4-textfield-terpotong.png}
               \caption{\textit{Widget TextField} yang sudah ditambahkan \textit{padding TabView}}
           \end{figure}
 
-    \item \textit{Font size} tabel bisa dikustomisasi (\#11091 --- 8 poin) \\
-          Ini adalah tugas dengan cakupan paling luas di antara semua pekerjaan Flutter. Permintaannya adalah agar ukuran \textit{font} di dalam tabel, termasuk \textit{editable table} dan seluruh \textit{widget} di dalamnya bisa disesuaikan antara dua ukuran: kecil (ukuran \textit{default}) dan besar. Penyelesaiannya dimulai dengan membuat \texttt{TableFontUtils.dart} sebagai pusat \textit{utils} pengontrol ukuran \textit{font}, yang kemudian diintegrasikan satu per satu ke seluruh widget di dalam tabel: \textit{TextField, IconButton, RaisedButton, SingleDropdown, MultiDropdown, QuantityPicker,} hingga \textit{SingleChoice}. Total pengerjaan memakan waktu delapan hari (4--13 Februari 2026), dan menjadi dasar bagi sejumlah \textit{task} lanjutan (\#12809, \#13563, \#13597, \#14127, \#14263) yang dijabarkan pada item-item berikutnya.
+    \item \textit{Font size} tabel bisa dikustomisasi (\#11091 --- 8 hari, 8 poin, 4--13 Februari 2026) \\
+          Ini adalah tugas dengan cakupan paling luas di antara pekerjaan Flutter. Ukuran \textit{font} di dalam tabel, termasuk \textit{editable table} dan seluruh \textit{widget} di dalamnya, harus bisa disesuaikan antara dua ukuran: kecil (\textit{default}) dan besar. Penyelesaiannya dimulai dengan membuat \texttt{TableFontUtils.dart} sebagai pusat \textit{utils} pengontrol ukuran \textit{font}, yang lalu diintegrasikan satu per satu ke \textit{widget} di dalam tabel: \textit{TextField, IconButton, RaisedButton, SingleDropdown, MultiDropdown, QuantityPicker,} hingga \textit{SingleChoice}. Task ini menjadi dasar bagi \textit{task} lanjutan (\#12809, \#13563, \#13597, \#14127, \#14263) yang dijabarkan pada item-item berikutnya.
           \begin{figure}[H]
               \centering
               \includegraphics[width=8cm]{3.4-fontsizetable-small.png}
@@ -123,18 +154,17 @@ kronologis tanggal pengerjaan.
           \end{figure}
 
     \item Halaman lebih panjang agar tidak tertutup FAB (\#11708 --- 2 hari, 3 poin) \\
-          Beberapa konten di halaman tertutup oleh \textit{Floating Action Button} (FAB).
+          Beberapa konten halaman tertutup oleh \textit{Floating Action Button} (FAB).
           Solusinya adalah menambahkan detektor pada \texttt{section\_parser.dart} yang
-          secara otomatis menambahkan \textit{extra bottom padding} jika halaman tersebut
-          memiliki FAB Button.
+          otomatis menambahkan \textit{extra bottom padding} jika halaman memiliki FAB.
           \begin{figure}[H]
               \centering
               \includegraphics[width=8cm]{3.4-fab-bottompadding.png}
               \caption{Layar yang memiliki \textit{FAB} dengan \textit{extra bottom padding}}
           \end{figure}
-          \newpage
+
     \item \textit{Bug dropdown} tidak bisa dipilih setelah \textit{search} di Canvasser (\#11797 --- 1 hari, 3 poin) \\
-          Setelah \textit{user} melakukan \textit{search} di \textit{dropdown}, opsi tidak bisa dipilih. Penyebabnya adalah \textit{indexing} yang tidak terlindungi sebelum digunakan, sehingga bisa \textit{out of bound}. Perbaikan dilakukan dengan menambahkan validasi \textit{index} di \texttt{table.dart}.
+          Setelah \textit{user} melakukan \textit{search} di \textit{dropdown}, opsi tidak bisa dipilih. Penyebabnya adalah \textit{indexing} yang tidak dilindungi sebelum digunakan sehingga bisa \textit{out of bound}. Perbaikan dilakukan dengan menambahkan validasi \textit{index} di \texttt{table.dart}.
           \begin{figure}[H]
               \centering
               \includegraphics[width=8cm]{3.4-bugdropdown-cannotselect.png}
@@ -142,36 +172,29 @@ kronologis tanggal pengerjaan.
           \end{figure}
 
     \item \textit{Button} Tolak Outlet tidak rapi di Canvasser (\#12071 --- 3 hari, poin belum tercatat) \\
-          Dari tiga tombol yang ditampilkan dalam satu \textit{card}, satu di antaranya tidak sejajar dengan dua lainnya. Perbaikan dilakukan melalui modifikasi \texttt{raised\_button.dart} dan \texttt{card\_generator\_ext.dart} untuk merapikan \textit{alignment} tombol.
+          Dari tiga tombol dalam satu \textit{card}, satu tidak sejajar dengan dua lainnya. Perbaikan dilakukan melalui modifikasi \texttt{raised\_button.dart} dan \texttt{card\_generator\_ext.dart} untuk merapikan \textit{alignment} tombol.
           \begin{figure}[H]
               \centering
               \includegraphics[width=8cm]{3.4-button-alignment.png}
               \caption{Tombol-tombol yang berantakan}
           \end{figure}
 
-          \newpage
     \item \textit{Dropdown} di \textit{editable table} tidak langsung \textit{update height} (\#12108 --- 2 hari, 2 poin) \\
-          Ketika \textit{user} mengetik di \textit{dropdown} dan hasil pencarian dari \textit{back-end} sudah muncul, tinggi \textit{dropdown} tidak ikut menyesuaikan dan tetap pendek seperti saat data kosong. Perbaikan dilakukan pada \texttt{single\_dropdown.dart} agar \textit{state height} diperbarui secara instan begitu data berhasil diambil, tanpa perlu menutup dan membuka dropdown kembali.
+          Ketika \textit{user} mengetik di \textit{dropdown} dan hasil pencarian dari \textit{back-end} sudah muncul, tinggi \textit{dropdown} tidak menyesuaikan dan tetap pendek seperti saat data kosong. Perbaikan dilakukan pada \texttt{single\_dropdown.dart} agar \textit{state height} diperbarui langsung setelah data berhasil diambil, tanpa menutup dan membuka \textit{dropdown} lagi.
 
     \item \textit{Icon Button} terlalu kecil (\#12160 --- 1 hari, 1 poin) \\
-          Tugas ini dibuat secara mandiri setelah ditemukan masalah saat mengerjakan tugas lain. Widget \textit{IconButton} tidak memiliki ukuran \textit{default}, sehingga ukurannya mengikuti ukuran \textit{child}-nya dan terlihat terlalu kecil. Solusinya adalah menambahkan nilai \textit{default} 48px untuk \textit{height} dan \textit{width} di \texttt{icon\_button.dart}.
+          Tugas ini dibuat sendiri setelah ditemukan masalah saat mengerjakan tugas lain. \textit{IconButton} tidak memiliki ukuran \textit{default}, sehingga ukurannya mengikuti \textit{child} dan terlihat terlalu kecil. Solusinya adalah menambahkan nilai \textit{default} 48px untuk \textit{height} dan \textit{width} di \texttt{icon\_button.dart}.
 
     \item \textit{Bug overflow} saat data tidak ditemukan di \textit{dropdown} (\#12284 --- 2 hari, 1 poin) \\
-          Saat pencarian di \textit{dropdown} tidak menghasilkan data, \textit{widget} mengalami \textit{box overflow}. Penyebabnya adalah penggunaan komponen \textit{Flexible} di dalam \texttt{single\_dropdown.dart} yang tidak kompatibel dengan konteks \textit{layout}-nya. Solusinya adalah menghapus komponen \textit{Flexible} tersebut.
+          Saat pencarian di \textit{dropdown} tidak menghasilkan data, \textit{widget} mengalami \textit{box overflow}. Penyebabnya adalah komponen \textit{Flexible} di dalam \texttt{single\_dropdown.dart} yang tidak kompatibel dengan konteks \textit{layout}-nya. Solusinya adalah menghapus komponen \textit{Flexible} tersebut.
           \begin{figure}[H]
               \centering
               \includegraphics[width=8cm]{3.4-erroroverflow-dropdown.png}
               \caption{\textit{Dropdown} yang \textit{error overflow}}
           \end{figure}
 
-          \newpage
-    \item Beberapa \textit{widget} tidak mengikuti perubahan \textit{font size} tabel
-          (\#12809 --- 2 hari, 2 poin) \\ Ditemukan bahwa beberapa \textit{widget} di
-          dalam \textit{editable table} masih belum mengikuti perubahan ukuran
-          \textit{font}. Perbaikan dilakukan pada \texttt{table.dart,
-              blank\_widget.dart,} dan \texttt{text.dart} dengan menambahkan parameter
-          \textit{isForEditTable} agar \textit{font} bisa mendeteksi ukuran yang
-          diperlukan.
+    \item Beberapa \textit{widget} tidak mengikuti perubahan \textit{font size} tabel (\#12809 --- 2 hari, 2 poin) \\
+          Beberapa \textit{widget} di dalam \textit{editable table} belum mengikuti perubahan ukuran \textit{font}. Perbaikan dilakukan pada \texttt{table.dart, blank\_widget.dart,} dan \texttt{text.dart} dengan menambahkan parameter \textit{isForEditTable} agar \textit{font} bisa mendeteksi ukuran yang diperlukan.
           \begin{figure}[H]
               \centering
               \includegraphics[width=8cm]{3.4-widgetfont-tertinggal-1.png}
@@ -179,7 +202,7 @@ kronologis tanggal pengerjaan.
           \end{figure}
 
     \item \textit{Prefix} `Rp' tidak mengikuti perubahan \textit{font size} (\#12928 --- 2 hari, 1 poin) \\
-          \textit{Prefix} `Rp' pada input nominal memiliki \textit{styling} tersendiri yang terpisah dari teks pada umumnya, sehingga tidak ter-\textit{update} saat ukuran \textit{font} tabel diubah. Penyelesaiannya adalah menambahkan \textit{dynamic styling} pada \textit{prefix} agar mengikuti \textit{state font size} yang aktif.
+          \textit{Prefix} `Rp' pada input nominal memiliki \textit{styling} tersendiri yang terpisah dari teks lain, sehingga tidak ter-\textit{update} saat ukuran \textit{font} tabel diubah. Penyelesaiannya adalah menambahkan \textit{dynamic styling} pada \textit{prefix} agar mengikuti \textit{state font size} yang aktif.
           \begin{figure}[H]
               \centering
               \includegraphics[width=8cm]{3.4-widgetfont-tertinggal-2.png}
@@ -203,677 +226,159 @@ kronologis tanggal pengerjaan.
           \end{figure}
 
     \item \textit{MultiDropdown} mentok saat di perangkat \textit{mobile} di Canvasser (\#13228 --- 2 hari, 2 poin) \\
-          Beberapa \textit{dropdown} di Canvasser tidak bisa di-\textit{scroll} sampai bawah ketika dibuka di perangkat \textit{mobile}. Setelah dianalisis, ditemukan adanya beberapa \textit{scrollbar} yang bertumpuk di dalam \textit{widget MultiDropdown}, sehingga saling menghalangi. Solusinya adalah menghapus \textit{SingleChildScrollView} dan \textit{Column} yang bermasalah, menggantinya dengan \textit{Container} biasa karena \textit{ListView.builder} di dalamnya sudah memiliki \textit{scrollbar} sendiri.
+          Beberapa \textit{dropdown} di Canvasser tidak bisa di-\textit{scroll} sampai bawah di perangkat \textit{mobile}. Setelah dianalisis, ditemukan beberapa \textit{scrollbar} yang bertumpuk di dalam \textit{widget MultiDropdown} sehingga saling menghalangi. Solusinya adalah menghapus \textit{SingleChildScrollView} dan \textit{Column} yang bermasalah, lalu menggantinya dengan \textit{Container} biasa karena \textit{ListView.builder} di dalamnya sudah memiliki \textit{scrollbar} sendiri.
 
     \item \textit{Widget ImageField} (\textit{upload} gambar) bisa mengambil foto dari kamera (\#13240 --- 4 hari, 5 poin) \\
-          Sebelumnya, \textit{widget} ini hanya mendukung \textit{upload} dari \textit{file}. \textit{Improvement} ini menambahkan opsi untuk mengambil foto langsung dari kamera perangkat.
-          \newpage
-          Implementasinya dengan membuat \textit{widget} baru \textit{`CapturePhotoScreen'} yang mengakses kamera (\textit{webcam}, kamera depan, maupun belakang), kemudian mengintegrasikannya ke dalam \textit{widget ImageField} sehingga \textit{user} bisa memilih antara \textit{upload} dari \textit{file} atau ambil foto langsung. Kamera akan menyesuaikan defaultnya ke kamera
+          Sebelumnya, \textit{widget} ini hanya mendukung \textit{upload} dari \textit{file}. \textit{Improvement} ini menambahkan opsi mengambil foto langsung dari kamera perangkat. Implementasinya dengan membuat \textit{widget} baru \textit{`CapturePhotoScreen'} yang mengakses kamera (\textit{webcam}, kamera depan, maupun belakang), lalu mengintegrasikannya ke \textit{ImageField} sehingga \textit{user} bisa memilih antara \textit{upload} dari \textit{file} atau ambil foto langsung. Kamera akan menyesuaikan defaultnya ke kamera
           \begin{figure}[H]
               \centering
               \includegraphics[width=8cm]{3.4-capturephotoscreen.png}
               \caption{\textit{Widget CapturePhotoScreen} yang baru dibuat}
           \end{figure}
 
-    \item Bug fix urutan kolom tanggal (\#13508 --- 3 hari, 3 poin) \\ Kolom bertipe
-          tanggal pada tabel tidak bisa diurutkan secara ascending maupun descending.
-          Ketika tombol sort ditekankan, data tidak berubah urutan sama sekali.
-          Penyebabnya adalah logika perbandingan pada fungsi sort belum menangani tipe
-          data \textit{date}, \textit{date-range}, dan \textit{date-time} --- hanya tipe
-          angka dan string yang sudah ditangani.
+    \item Bug fix urutan kolom tanggal (\#13508 --- 3 hari, 3 poin) \\
+          Kolom bertipe tanggal pada tabel tidak bisa diurutkan secara \textit{ascending} maupun \textit{descending}; saat tombol \textit{sort} ditekan, urutan data tidak berubah. Penyebabnya, logika perbandingan pada fungsi \textit{sort} belum menangani tipe data \textit{date}, \textit{date-range}, dan \textit{date-time}, hanya angka dan \textit{string}. Perbaikan dilakukan dengan menambahkan \textit{sort handler} khusus untuk ketiga tipe tanggal tersebut berbasis perbandingan \textit{DateTime}, ditambah \textit{null handling} agar baris dengan tanggal kosong tidak menyebabkan \textit{error} saat pengurutan.
 
-          Perbaikan dilakukan dengan menambahkan \textit{sort handler} khusus untuk
-          ketiga tipe tanggal tersebut, menggunakan perbandingan berbasis
-          \textit{DateTime} untuk menghasilkan urutan yang akurat. Selain itu,
-          ditambahkan pula \textit{null handling} agar baris dengan nilai tanggal kosong
-          tidak menyebabkan error saat proses pengurutan berjalan.
+    \item Text widget custom margin dan padding dari \textit{back-end} (\#13549 --- 4 hari, 8 poin, 17--22 April 2026) \\
+          Sebelumnya, konfigurasi \textit{margin} dan \textit{padding} pada \textit{widget Text} dan \textit{Section} hanya bisa diatur statis di sisi \textit{front-end}; tidak ada parameter dari \textit{back-end} melalui JSON SDUI untuk mengatur jarak antar elemen. \textit{Improvement} ini menambahkan dukungan parameter \textit{margin} dan \textit{padding} pada model SDUI \textit{widget Text}, \textit{TextField}, dan \textit{Section}, sehingga Tim \textit{Back-End} bisa mengatur tata letak lewat konfigurasi JSON tanpa mengubah kode \textit{front-end}. Nilai \textit{default} dipertahankan agar layar yang tidak mengirim parameter ini tidak berubah tampilannya. Pengerjaan memakan empat hari karena setiap tipe \textit{widget} perlu ditangani terpisah sesuai struktur modelnya. Task ini termasuk yang berbobot poin tertinggi (8 poin) selama periode magang.
 
-    \item Text widget custom margin dan padding dari \textit{back-end} (\#13549 --- 8
-          poin) \\ Sebelumnya, konfigurasi \textit{margin} dan \textit{padding} pada
-          widget \textit{Text} dan \textit{Section} hanya bisa dilakukan secara statis di
-          sisi \textit{front-end}. Tidak ada parameter yang bisa dikirim dari
-          \textit{back-end} melalui JSON SDUI untuk mengatur jarak antar elemen secara
-          dinamis.
+    \item Icon Konsultasi tidak mengikuti ukuran font (\#13563 --- 1 hari, 1 poin) \\
+          Ikon fitur Konsultasi di beberapa layar tidak menyesuaikan ukurannya saat \textit{font size} diubah melalui \textit{TableFontUtils}, padahal teks dan elemen di sekitarnya sudah responsif. Perbaikan dilakukan dengan menghubungkan ukuran ikon ke \textit{state} \textit{TableFontUtils} yang sama dengan komponen lain.
 
-          Improvement ini menambahkan dukungan parameter \textit{margin} dan
-          \textit{padding} pada model SDUI dari widget \textit{Text}, \textit{TextField},
-          dan \textit{Section}, sehingga Tim \textit{Back-End} bisa mengatur tata letak
-          komponen langsung dari konfigurasi JSON tanpa perlu mengubah kode
-          \textit{front-end}. Nilai default tetap dipertahankan agar layar yang tidak
-          mengirim parameter ini tidak mengalami perubahan tampilan.
-
-          Pengerjaan task ini memakan waktu empat hari (17--22 April 2026) karena cakupan
-          widget yang terdampak cukup luas --- setiap tipe widget perlu ditangani secara
-          terpisah sesuai dengan struktur model yang dimilikinya. Task ini merupakan
-          salah satu task dengan bobot poin tertinggi (8 poin) selama periode magang.
-
-    \item Icon Konsultasi tidak mengikuti ukuran font (\#13563 --- 1 poin) \\ Ikon yang
-          mewakili fitur Konsultasi di beberapa layar tidak menyesuaikan ukurannya ketika
-          nilai \textit{font size} aktif diubah melalui kontrol \textit{TableFontUtils}.
-          Sementara teks dan elemen lain di sekitarnya sudah responsif, ikon tersebut
-          tetap berukuran tetap.
-
-          Perbaikan dilakukan dengan menghubungkan ukuran ikon ke \textit{state}
-          \textit{TableFontUtils} yang sama dengan komponen lainnya, sehingga ikon ikut
-          berubah ukuran secara konsisten ketika nilai \textit{font size} diperbarui.
-          Task ini diselesaikan dalam satu hari karena lokasi perbaikan sudah dapat
-          diidentifikasi dengan cepat.
-
-    \item Improvement posisi simbol required (*) pada TextField (\#13597 --- 1 poin) \\
-          Pada widget \textit{TextField} yang memiliki komponen \textit{upload button},
-          simbol asterisk (*) sebagai penanda \textit{field required} tidak tampil di
-          posisi yang benar. Asterisk muncul terpisah dari label teks karena komponen
-          \textit{Expanded} di sekitar tombol upload menggeser posisinya.
-
-          Perbaikan dilakukan dengan menghapus komponen \textit{Expanded} tersebut,
-          sehingga asterisk kembali tampil tepat di sebelah label teks seperti yang
-          diharapkan. Task ini diselesaikan dalam satu hari karena perubahannya bersifat
-          \textit{local} pada satu komponen.
+    \item Improvement posisi simbol required (*) pada TextField (\#13597 --- 1 hari, 1 poin) \\
+          Pada \textit{TextField} yang memiliki \textit{upload button}, asterisk (*) penanda \textit{field required} muncul terpisah dari label karena komponen \textit{Expanded} di sekitar tombol \textit{upload} menggeser posisinya. Perbaikan dilakukan dengan menghapus komponen \textit{Expanded} tersebut, sehingga asterisk kembali tampil di sebelah label. Perubahannya bersifat \textit{local} pada satu komponen.
 
     \item Sorting kolom tanggal --- perbaikan lanjutan (\#13612 --- 3 hari, 2 poin) \\
-          Sebagai kelanjutan dari Task \#13508, ditemukan bahwa beberapa edge case pada
-          pengurutan kolom tanggal masih belum tertangani dengan benar. Ketika nilai
-          tanggal pada baris tertentu kosong (\textit{null}), proses sort menghasilkan
-          error karena tidak ada \textit{null handling} yang memadai di beberapa titik
-          logika.
+          Sebagai kelanjutan Task \#13508, beberapa \textit{edge case} pengurutan kolom tanggal belum tertangani: saat nilai tanggal pada baris tertentu kosong (\textit{null}), proses \textit{sort} menghasilkan \textit{error} karena \textit{null handling} belum memadai di beberapa titik logika. Perbaikan dilakukan dengan menambahkan validasi \textit{null} sebelum perbandingan tanggal, serta memastikan baris bernilai kosong selalu ditempatkan di posisi terakhir, baik saat \textit{ascending} maupun \textit{descending}.
 
-          Perbaikan dilakukan dengan menambahkan validasi \textit{null} sebelum proses
-          perbandingan tanggal dijalankan, serta memastikan baris dengan nilai kosong
-          selalu ditempatkan di posisi terakhir --- baik saat sort ascending maupun
-          descending.
+    \item Perbaikan posisi tampilan Alert widget (\#13635 --- 3 hari, 1 poin) \\
+          \textit{Alert} atau \textit{snackbar} sering tertutup oleh elemen lain di bagian bawah layar, seperti \textit{navigation bar} atau tombol aksi, karena posisinya terlalu rendah. Perbaikan dilakukan dengan mengangkat posisi \textit{snackbar} agar selalu muncul di atas elemen navigasi bawah, ditambah \textit{offset} vertikal yang memperhitungkan tinggi komponen di bawahnya secara dinamis.
 
-    \item Perbaikan posisi tampilan Alert widget (\#13635 --- 3 hari, 1 poin) \\ Widget
-          \textit{alert} atau \textit{snackbar} yang muncul sebagai notifikasi sering
-          kali tertutup oleh elemen lain di bagian bawah layar, seperti
-          \textit{navigation bar} atau tombol aksi. Posisi kemunculannya terlalu rendah
-          sehingga tidak selalu terlihat oleh pengguna.
+    \item Fix spacing TextField (\#13701 --- 1 hari, 1 poin) \\
+          \textit{Spacing} antar elemen pada \textit{TextField} di berbagai layar tidak konsisten (ada yang terlalu rapat, ada yang terlalu renggang dibandingkan desain), karena nilai \textit{padding} berbeda-beda di setiap instansi dan belum ada standar terpusat. Perbaikan dilakukan dengan menyeragamkan nilai \textit{spacing} menggunakan konstanta terpusat, sehingga semua instansi konsisten tanpa mengubah tiap layar satu per satu.
 
-          Perbaikan dilakukan dengan mengangkat posisi tampilan \textit{snackbar} agar
-          selalu muncul di atas elemen navigasi bawah. Selain itu, ditambahkan offset
-          vertikal yang memperhitungkan tinggi komponen di bawahnya secara dinamis.
+    \item Fitur sort tabel hanya berfungsi pada data angka dan tanggal (\#13816 --- 1 hari, 2 poin) \\
+          Ditemukan \textit{typo} pada logika perbandingan data di \texttt{table.dart} yang membuat fungsi \textit{sort} tidak bekerja untuk tipe \textit{string}: variabel yang dibandingkan memakai nama \textit{field} yang salah sehingga hasil perbandingan selalu sama dan urutan tidak berubah. Perbaikan dilakukan dengan memperbaiki nama variabel tersebut, sehingga \textit{sort} berfungsi untuk semua tipe data yang didukung.
 
-    \item Fix spacing TextField (\#13701 --- 1 hari, 1 poin) \\ Beberapa widget
-          \textit{TextField} di berbagai layar memiliki jarak (\textit{spacing}) antar
-          elemen yang tidak konsisten --- ada yang terlalu rapat dan ada yang terlalu
-          renggang dibandingkan desain. Penyebabnya adalah nilai \textit{padding} yang
-          berbeda-beda di setiap instansi widget karena belum ada standar yang diterapkan
-          secara terpusat.
+    \item Adjustment font size tabel --- widget tambahan (\#14127 --- 4 hari, 3 poin, 20--25 Mei 2026) \\
+          Sebagai kelanjutan \textit{TableFontUtils} (Task \#11091), beberapa \textit{widget} di dalam \textit{editable table} masih belum mengikuti perubahan ukuran \textit{font} karena tidak terdaftar dalam sistem pengontrol yang ada. Perbaikan dilakukan dengan mengidentifikasi semua \textit{widget} yang belum terintegrasi, lalu menghubungkannya ke \textit{TableFontUtils} dengan pola yang sama seperti \textit{widget} sebelumnya. Pengerjaan memakan empat hari karena jumlah \textit{widget} yang diperiksa cukup banyak.
 
-          Perbaikan dilakukan dengan menyeragamkan nilai \textit{spacing} pada widget
-          \textit{TextField} menggunakan konstanta terpusat, sehingga semua instansi
-          memiliki jarak yang konsisten tanpa perlu mengubah setiap layar secara
-          individual.
+    \item Handle ukuran field input saat edit tabel (\#14263 --- 4 hari, 3 poin, 18--21 Mei 2026) \\
+          Ditemukan ketidakkonsistenan tinggi \textit{widget} dan ukuran ikon pada komponen Flutter di dalam \textit{editable table} yang belum tertangani \textit{TableFontUtils}, yaitu \textit{TextForm, TimePicker, SingleDropdown,} dan \textit{MultiDropdown}, yang masing-masing memiliki logika \textit{sizing} sendiri. Penyelesaiannya dimulai dengan menganalisis pola ketidakkonsistenan tiap komponen, lalu menyesuaikan \textit{height, iconSize,} dan ukuran teks agar konsisten dengan \textit{TableFontUtils} yang aktif. Pengerjaan memakan empat hari karena tiap komponen ditangani independen sesuai strukturnya.
 
-    \item Fitur sort tabel hanya berfungsi pada data angka dan tanggal (\#13816 --- 1
-          hari, 2 poin) \\ Ditemukan adanya \textit{typo} pada logika perbandingan data
-          di dalam \texttt{table.dart} yang menyebabkan fungsi sort tidak bekerja untuk
-          tipe data string. Variabel yang dibandingkan menggunakan nama field yang salah
-          sehingga hasil perbandingan selalu bernilai sama, membuat urutan data tidak
-          berubah.
+    \item Data hilang setelah filter Group By di Pembuatan Konten AI (\#13670 --- 4 hari, 1 poin) \\
+          Pada layar Pembuatan Konten AI, data di \textit{ListBased} menghilang setelah pengguna mengaktifkan filter \textit{Group By}. Penyebabnya, \textit{group by} belum didukung tipe tampilan \textit{card-vertical} pada \textit{ListBased}, sehingga komponen mencoba me-\textit{render} struktur data yang tidak kompatibel. Perbaikan dilakukan dengan menonaktifkan opsi \textit{group by} secara otomatis ketika \textit{ListBased} berada dalam mode \textit{card-vertical}.
 
-          Perbaikan dilakukan dengan memperbaiki nama variabel yang salah ketik tersebut.
-          Setelah perbaikan, fungsi sort kini berfungsi dengan benar untuk semua tipe
-          data yang didukung.
+    \item Pesan validasi field birthdate Data Pasien tertimpa (\#14699 --- 1 hari, 1 poin) \\
+          Pada layar Data Pasien, pesan validasi \textit{birthdate} tertimpa widget lain karena komponen pesan \textit{error} tidak memiliki batas lebar memadai; simbol \textit{required} (*) pada \textit{text-form} juga berwarna tidak sesuai pada beberapa kondisi. Perbaikan dilakukan dengan membungkus komponen pesan \textit{error} dengan \textit{Flexible} agar menyesuaikan ruang yang tersedia, serta memperbaiki logika pewarnaan simbol \textit{required} di \textit{text-form}.
 
-    \item Adjustment font size tabel --- widget tambahan (\#14127 --- 3
-          poin) \\ Sebagai kelanjutan dari sistem \textit{TableFontUtils} yang
-          dibangun pada Task \#11091, ditemukan beberapa widget di dalam \textit{editable
-              table} yang masih belum mengikuti perubahan ukuran font secara konsisten.
-          Widget-widget ini tidak terdaftar dalam sistem pengontrol ukuran font yang
-          sudah ada.
+    \item Dropdown tidak lengkap menampilkan data di Riwayat Pengobatan (\#14858 --- 2 hari, 1 poin) \\
+          \textit{Search-chip} pada layar Riwayat Pengobatan tidak menampilkan semua data. Saat daftar item panjang, bagian bawah \textit{dropdown} terpotong dan tidak bisa di-\textit{scroll}, karena properti \textit{prototypeItem} mengunci tinggi komponen ke nilai tetap berdasarkan satu item contoh. Perbaikan dilakukan dengan menghapus \textit{prototypeItem}, sehingga tinggi komponen menyesuaikan jumlah item.
 
-          Perbaikan dilakukan dengan mengidentifikasi semua widget yang belum
-          terintegrasi, kemudian menghubungkannya ke \textit{TableFontUtils} menggunakan
-          pola yang sama dengan widget-widget yang sudah diimplementasikan sebelumnya.
-          Pengerjaan memakan waktu empat hari (20--25 Mei 2026) karena jumlah widget yang
-          perlu diperiksa cukup banyak.
-
-    \item Handle ukuran field input saat edit tabel (\#14263 --- 3 poin) \\ Ditemukan
-          ketidakkonsistenan tinggi widget dan ukuran ikon pada beberapa komponen Flutter
-          di dalam \textit{editable table} yang tidak tertangani oleh sistem
-          \textit{TableFontUtils} sebelumnya. Komponen yang terdampak antara lain
-          \textit{TextForm, TimePicker, SingleDropdown,} dan \textit{MultiDropdown} ---
-          yang masing-masing memiliki logika \textit{sizing} tersendiri yang tidak
-          terhubung ke sistem \textit{TableFontUtils}.
-
-          Penyelesaiannya dimulai dengan menganalisis pola ketidakkonsistenan pada setiap
-          komponen secara terpisah, kemudian mengimplementasikan penyesuaian
-          \textit{height, iconSize,} dan ukuran teks agar konsisten dengan
-          \textit{TableFontUtils} yang aktif. Pengerjaan memakan waktu empat hari (18--21
-          Mei 2026) karena setiap komponen perlu ditangani secara independen sesuai
-          strukturnya masing-masing.
-
-    \item Data hilang setelah filter Group By di Pembuatan Konten AI (\#13670 --- 4 hari,
-          1 poin) \\ Pada layar Pembuatan Konten AI, data yang tampil di
-          \textit{ListBased} menghilang setelah pengguna mengaktifkan filter
-          \textit{Group By}. Penyebabnya adalah fitur \textit{group by} belum didukung
-          oleh tipe tampilan \textit{card-vertical} pada \textit{ListBased}, sehingga
-          ketika \textit{group by} diaktifkan dalam mode tampilan tersebut, komponen
-          mencoba melakukan render dengan struktur data yang tidak kompatibel.
-
-          Perbaikan dilakukan dengan menonaktifkan opsi \textit{group by} secara otomatis
-          ketika \textit{ListBased} berada dalam mode tampilan \textit{card-vertical},
-          sehingga pengguna tidak dapat mengaktifkan kombinasi yang belum didukung.
-
-    \item Pesan validasi field birthdate Data Pasien tertimpa (\#14699 --- 1 hari, 1
-          poin) \\ Pada layar Data Pasien, pesan validasi untuk field tanggal lahir
-          (\textit{birthdate}) tertimpa oleh widget lain yang berada di sekitarnya karena
-          komponen pesan error tidak memiliki batasan lebar yang memadai. Selain itu,
-          simbol \textit{required} (*) pada \textit{text-form} ditampilkan dengan warna
-          yang tidak sesuai dalam beberapa kondisi.
-
-          Perbaikan dilakukan dengan membungkus komponen pesan error menggunakan
-          \textit{Flexible} agar ukurannya menyesuaikan ruang yang tersedia dan tidak
-          menimpa elemen lain, serta memperbaiki logika pewarnaan simbol
-          \textit{required} di widget \textit{text-form}.
-
-    \item Dropdown tidak lengkap menampilkan data di Riwayat Pengobatan (\#14858 --- 2
-          hari, 1 poin) \\ Widget \textit{search-chip} pada layar Riwayat
-          Pengobatan tidak menampilkan semua data yang tersedia. Ketika daftar item cukup
-          panjang, bagian bawah \textit{dropdown} terpotong dan tidak bisa
-          di-\textit{scroll}. Penyebabnya adalah properti \textit{prototypeItem} yang
-          mengunci tinggi komponen ke nilai tetap berdasarkan satu item contoh, sehingga
-          komponen tidak bisa melakukan ekspansi tinggi secara dinamis.
-
-          Perbaikan dilakukan dengan menghapus properti \textit{prototypeItem}, sehingga
-          tinggi komponen \textit{search-chip} bisa menyesuaikan diri secara dinamis
-          sesuai jumlah item yang ditampilkan.
-
-    \item Diagnosis Sekunder hilang setelah interaksi AI Scribe (\#14374 --- 5
-          poin) \\ Pada layar konsultasi, data Diagnosis Sekunder yang sudah diisi
-          oleh dokter menghilang setelah pengguna berinteraksi dengan fitur AI Scribe.
-          Penyebabnya adalah \textit{items provider} pada widget \textit{search\_chip}
-          tidak menangani kondisi di mana AI Scribe melakukan \textit{update state} pada
-          komponen secara bersamaan --- ketika AI Scribe memperbarui \textit{state},
-          nilai \textit{items provider} direset ke kondisi awal sehingga data yang sudah
-          ada ikut terhapus.
-
-          Perbaikan dilakukan dengan menambahkan mekanisme penjagaan pada \textit{items
-              provider} agar tidak direset saat AI Scribe melakukan \textit{update},
-          melainkan hanya diperbarui ketika ada perubahan eksplisit dari pengguna.
-          Pengerjaan memakan waktu tujuh hari (27 Mei -- 4 Juni 2026) karena reproduksi
-          bug ini memerlukan interaksi spesifik antara dua fitur yang berbeda.
-
+    \item Diagnosis Sekunder hilang setelah interaksi AI Scribe (\#14374 --- 7 hari, 5 poin, 27 Mei--4 Juni 2026) \\
+          Pada layar konsultasi, data Diagnosis Sekunder yang sudah diisi dokter menghilang setelah pengguna berinteraksi dengan AI Scribe. Penyebabnya, \textit{items provider} pada \textit{search\_chip} tidak menangani kondisi saat AI Scribe memperbarui \textit{state} bersamaan: nilai \textit{items provider} direset ke kondisi awal sehingga data yang ada ikut terhapus. Perbaikan dilakukan dengan menambahkan penjagaan pada \textit{items provider} agar tidak direset saat AI Scribe melakukan \textit{update}, dan hanya diperbarui bila ada perubahan eksplisit dari pengguna. Pengerjaan memakan tujuh hari karena reproduksi \textit{bug} memerlukan interaksi spesifik antara dua fitur.
 \end{enumerate}
 
-\subsection{Pembuatan Layar-layar HealthyOne di React}
-Berbeda dengan pekerjaan di Flutter yang didominasi oleh perbaikan dan
-peningkatan \textit{widget}, pengembangan di React lebih berfokus pada
-pembuatan layar baru untuk aplikasi HealthyOne. Pengembangan layar Data Pasien
-dan Item Cabang dilakukan pada \textit{repository}
-\texttt{healthyone-medic-fe}, sedangkan modul-modul manajemen stok (Penerimaan
-Stok, Stok Opname, Perpindahan Stok, Riwayat Stok, Pengemasan dan Pengeluaran,
-Riwayat Belanja, Dashboard Inventaris, dan DataView) serta Marketplace B2B
-dikembangkan pada \textit{repository} \texttt{healthy-one-stock-management-fe}.
+\subsubsection{Perbaikan \textit{Widget} Flutter pada Juli 2026}
 
+Pada Juli 2026 perbaikan kecil \textit{widget} Flutter tetap dikerjakan bila ada laporan dari QA.
+\begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
+    \item \textbf{Bug PanelList/Button Widget --- Redirect Link} (\#16251 --- QA Pass Production, 1 poin, selesai 21 Jul 2026) \\
+          \textit{Handler} peluncuran tautan diganti \texttt{VoidCallback} agar pengalihan berjalan saat tombol ditekan.
+    \item \textbf{Button Catat Kunjungan Utama pada Outlet Mitra tidak bisa diklik} (\#16288 --- QA Pass Production, 1 poin, selesai 22 Jul 2026) \\
+          Pemeriksaan \textit{redirect link} yang tidak perlu dihapus karena membuat tombol Catat Kunjungan Utama tidak dapat diklik.
+    \item \textbf{Tidak bisa unduh dokumen} (\#16421 --- QA Pass Production, 1 poin, selesai 29 Jul 2026) \\
+          Tombol unduh diperbaiki: \textit{callback} \texttt{DownloadButton} diganti memakai \texttt{launchUrl}.
+    \item \textbf{Task dibatalkan atau tanpa tindak lanjut} (\#15798, \#16732, \#17223 --- \textit{Cancelled}; \#16186, \#16437 --- \textit{Non Issue}) \\
+          Lima task pada periode Juli--September ditutup tanpa implementasi karena kebutuhan berubah atau tidak terbukti sebagai masalah, sehingga tidak dihitung sebagai hasil kerja.
+\end{itemize}
+
+\subsection{Komponen Bersama React dan DataView}
+\label{sec:komponen-react}
+
+Komponen yang dipakai lintas halaman React dibangun sebagai komponen generik
+agar bisa dipakai ulang. Subbab ini mencakup komponen bersama dan komponen
+DataView, yang dipakai oleh modul Stock Management
+(Subbab~\ref{sec:stock-management}) dan Marketplace B2B
+(Subbab~\ref{sec:marketplace}).
+
+\subsubsection{Komponen Generik}
+
+Komponen berikut dibangun pada Juni--Agustus 2026 untuk mendukung modul Riwayat
+Belanja dan Details Belanja (Task \#14857 dan \#15085).
+\begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
+    \item \textbf{\textit{PdfViewer} dan \textit{PdfModal}} \\
+          Menampilkan dokumen faktur/\textit{invoice} dalam bentuk PDF langsung di dalam \textit{modal}, dibangun dengan \textit{library} \texttt{react-pdf-viewer} dan \texttt{pdfjs-dist}.
+    \item \textbf{\textit{ErrorModal} dan \texttt{parseError}} (\#15229) \\
+          Menyeragamkan cara menampilkan pesan \textit{error} dari \textit{back-end} yang memiliki berbagai bentuk struktur (\texttt{code}, \texttt{message}, maupun \texttt{detail} berupa \textit{string}, \textit{array}, atau \textit{object}/\texttt{Record}).
+    \item \textbf{\textit{InfiniteSelect}} (\#15317) \\
+          Komponen \textit{dropdown select} dengan \textit{lazy loading} (\textit{infinite scroll}) menggunakan \textit{React Query}, dipakai pertama kali pada halaman Pilih Nomor Lot dan \textit{Create Distributor Modal} untuk menampilkan data dalam jumlah besar secara bertahap.
+    \item \textbf{Quantity Picker: improve min/max handling, tambah onMinReached untuk delete row} (\#16432 --- QA In Testing Staging, 3 poin, selesai 3 Agu 2026) \\
+          Penanganan nilai minimum dan maksimum \textit{Quantity Picker} diperbaiki, dan \texttt{onMinReached} ditambahkan sehingga baris terhapus saat jumlah mencapai minimum.
+\end{itemize}
+
+\subsubsection{Komponen DataView}
+
+\textbf{Komponen DataView} (\#14855 --- Staging Deployed, 0 poin, 23 hari,
+30 April--1 Juni 2026, ditutup di \textit{staging} pada 27 Juli 2026).
+DataView adalah komponen generik baru yang dibangun dari awal sebagai
+pengganti \textit{ListBased} yang sudah ada, dengan \textit{library}
+\textbf{AG Grid} sebagai basis implementasinya. Pembangunannya dipicu oleh
+meningkatnya kebutuhan akan tabel yang mendukung berbagai mode tampilan,
+interaksi tingkat lanjut, dan konfigurasi yang fleksibel dari setiap halaman
+pemakainya. Task ini memiliki durasi pengerjaan terlama selama periode magang
+yang dilaporkan.
+
+Fitur-fitur utama \textit{DataView}:
 \begin{enumerate}
-    \item Data Pasien (\#12200, \#12202, \#12203 --- 16--20 Februari 2026, total 10 poin)
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{screen-healthyone-flutter-datapasien.png}
-              \caption{Tampilan layar Data Pasien di Flutter}%
-          \end{figure}
-
-          Modul ini terdiri dari empat layar utama: layar daftar pasien yang menampilkan
-          data dalam format tabel, layar \textit{View} dengan dua \textit{tab} (Biodata
-          Pasien dan Rekam Medis), layar \textit{Edit} dengan form yang sudah terisi data
-          pasien, serta layar Tambah dengan form kosong untuk \textit{input} data baru.
-          Layar ini juga dilengkapi fitur \textit{split screen}, sehingga form tambah,
-          edit, atau lihat bisa ditampilkan berdampingan dengan tabel tanpa perlu
-          berpindah halaman.
-
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{screen-healthyone-react-datapasien.png}
-              \caption{Tampilan layar Data Pasien di React}%
-          \end{figure}
-
-    \item Item Cabang (\#12127, \#12116 --- awal Maret 2026, total 6 poin)
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{3.4-itemcabang-flutter.png}
-              \caption{Tampilan layar Item Cabang di Flutter}%
-          \end{figure}
-
-          Terdapat empat tab utama dengan isi masing-masing sebagai berikut:
-          \begin{enumerate}
-              \item Tab Produk menampilkan enam subtab: Semua, Obat Resep, Produk Kesehatan, Produk
-                    BMHP, Produk Lainnya, dan Obat Racik. Khusus untuk lima subtab pertama (kecuali
-                    Obat Racik), masing-masing memiliki lima mode tampilan: Daftar Produk,
-                    Rekomendasi Belanja (Defecta), Stok Opname, Penjualan Terbesar, dan Riwayat
-                    Kedaluwarsa. Subtab Obat Racik memiliki logika tersendiri karena tidak
-                    menggunakan mekanisme filtering yang sama. Setiap subtab juga mendukung operasi
-                    Tambah, View, dan Edit produk. Konfigurasi tampilan Stok Opname dan Rekomendasi
-                    Belanja pada tab ini masing-masing dikerjakan melalui Task \#12343 dan \#12344
-                    (1 hari, 2 poin masing-masing, 11 Maret 2026).
-                    \begin{figure}[H]
-                        \centering
-                        \includegraphics[width=10cm]{3.4-itemcabang-react-produk.png}
-                        \caption{Tampilan layar Item Cabang bagian Produk di React}%
-                    \end{figure}
-              \item Tab Layanan menampilkan empat subtab: Konsultasi, Gigi, Lainnya, dan Belum
-                    Aktif. Masing-masing subtab menampilkan daftar layanan yang tersedia di unit
-                    pelayanan, lengkap dengan operasi Tambah, Edit, dan View.
-                    \begin{figure}[H]
-                        \centering
-                        \includegraphics[width=10cm]{3.4-itemcabang-react-layanan.png}
-                        \caption{Tampilan layar Item Cabang bagian Layanan di React}%
-                    \end{figure}
-              \item Tab Tindakan menampilkan daftar tindakan yang tersedia di unit pelayanan,
-                    dengan fitur Tambah Tindakan.
-                    \begin{figure}[H]
-                        \centering
-                        \includegraphics[width=10cm]{3.4-itemcabang-react-tindakan.png}
-                        \caption{Tampilan layar Item Cabang bagian Tindakan di React}%
-                    \end{figure}
-              \item Tab Paket menampilkan daftar paket (bundle) yang tersedia, dengan dukungan
-                    operasi Tambah, Edit, dan Lihat Paket masing-masing dalam bentuk form
-                    tersendiri.
-                    \begin{figure}[H]
-                        \centering
-                        \includegraphics[width=10cm]{3.4-itemcabang-react-paket.png}
-                        \caption{Tampilan layar Item Cabang bagian Paket di React}%
-                    \end{figure}
-          \end{enumerate}
-
-          \newpage
-    \item Penerimaan Stok
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{3.4-penerimaanstok-flutter.png}
-              \caption{Tampilan layar Penerimaan Stok di Flutter}%
-          \end{figure}
-
-          Modul ini terdiri dari tiga layar: layar utama Penerimaan Stok, layar View
-          Penerimaan, dan layar Tambah Penerimaan. Selain ketiga layar tersebut, dibuat
-          pula komponen Jenis Penerimaan Stok yang digunakan sebagai bagian dari alur
-          input data penerimaan. Pengembangan modul ini tercakup dalam Task \#12576
-          (modifikasi FE manajemen inventaris, 10 hari, 8 poin, 18--31 Maret 2026)
-          bersama modul Stok Opname, Perpindahan Stok, Riwayat Stok, dan Riwayat Belanja
-          pada item-item berikutnya.
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{3.4-penerimaanstok-react.png}
-              \caption{Tampilan layar Penerimaan Stok di React}%
-          \end{figure}
-
-          \newpage
-    \item Stok Opname (\#12117 --- 6 hari, 8 poin)
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{3.4-stokopname-flutter.png}
-              \caption{Tampilan layar Stok Opname di Flutter}%
-          \end{figure}
-
-          Layar Stok Opname pada dasarnya merupakan layar Riwayat Stok yang dirender
-          ulang dengan parameter query \texttt{isForStokOpname=true}, disertai tambahan
-          tombol Buat Stok Opname di bagian antarmukanya.
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{3.4-stokopname-react.png}
-              \caption{Tampilan layar Stok Opname di React}%
-          \end{figure}
-
-          Pengembangan modul ini dilanjutkan dengan proses \textit{alignment} ke
-          \textit{back-end} Toraja (Task \#13410, 8 hari, 8 poin) yang menghubungkan
-          antarmuka React dengan API. Selama fase pengujian di \textit{environment
-              staging}, dilakukan serangkaian penyempurnaan dan perbaikan \textit{bug} yang
-          meliputi:
-          \begin{enumerate}
-              \item \textbf{Perbaikan Sistem Seleksi dan Pagination (\#14201 \& \#14281)}: Memperbaiki bug di mana seleksi produk hilang saat berpindah halaman (\textit{pagination}). Perbaikan dilakukan dengan menyimpan baris terpilih ke dalam \textit{state} \texttt{allLoadedRows} lintas halaman. Masalah konflik \textit{state} seleksi produk ketika membuka dua halaman Stok Opname secara bersamaan juga diselesaikan dengan mengisolasi \textit{state} \texttt{selectedIds} pada masing-masing komponen.
-              \item \textbf{Validasi Form dan Pesan Error (\#14282 \& \#14128)}: Menambahkan validasi pop-up untuk mencegah pengguna menekan tombol \textit{submit} tanpa memilih produk terlebih dahulu, serta mengganti pesan error bawaan menjadi komponen \textit{Alert} terstandarisasi.
-              \item \textbf{Konsistensi Kontrol Input dan Dropdown (\#14131, \#14129, \& \#14486)}: Menonaktifkan dropdown Unit Pelayanan karena nilainya sudah ditentukan otomatis dari sesi pengguna. Menghilangkan \textit{overlap} scrollbar pada \textit{QuantityPicker} dengan mengubah pengaturan \texttt{zIndex}, serta memperbaiki bug konversi kuantitas unit terkecil pada komponen \textit{pilih-nomor-lot} di dalam \texttt{useEffect}.
-              \item \textbf{Penyelarasan Tipe Data dan Sorting (\#14133, \#14125, \#14176, \& \#14130)}: Menyeragamkan format tanggal menjadi standar Indonesia (\texttt{dd MMM yyyy}), memperbaiki ketidaksesuaian penamaan kolom pada payload API, menonaktifkan kontrol \textit{sorting widget} untuk kolom yang belum mendukung pengurutan berbasis \textit{back-end}, serta menambahkan penanganan khusus untuk tombol Stok Opname pada kategori produk lain-lain.
-          \end{enumerate}
-
-    \item Perpindahan Stok
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{3.4-perpindahanstok-flutter.png}
-              \caption{Tampilan layar Perpindahan Stok di Flutter}%
-          \end{figure}
-
-          Serupa dengan Stok Opname, layar ini juga memanfaatkan kembali komponen Riwayat
-          Stok dengan query yang sesuai, ditambah tombol Ajukan Perpindahan Stok dan
-          komponen notifikasi sebagai pembeda fungsionalnya. Pengembangan layar ini juga
-          tercakup dalam Task \#12576.
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{3.4-perpindahanstok-react.png}
-              \caption{Tampilan layar Perpindahan Stok di React}%
-          \end{figure}
-
-    \item Riwayat Stok
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{3.4-riwayatstok-flutter.png}
-              \caption{Tampilan layar Riwayat Stok di Flutter}%
-          \end{figure}
-
-          \newpage
-          Terdiri dari dua layar: layar utama Riwayat Stok dan layar Lihat Detail
-          Penerimaan Stok. Layar ini juga menjadi basis yang digunakan kembali oleh modul
-          Stok Opname dan Perpindahan Stok. Pengembangan layar ini juga tercakup dalam
-          Task \#12576.
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{3.4-riwayatstok-react.png}
-              \caption{Tampilan layar Riwayat Stok di React}%
-          \end{figure}
-
-    \item Pengemasan dan Pengeluaran (\#12130 --- 1 hari, 2 poin)
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{3.4-pengemasanpengeluaran-flutter.png}
-              \caption{Tampilan layar Pengemasan dan Pengeluaran di Flutter}%
-          \end{figure}
-
-          Modul ini mengelola alur pemrosesan pesanan dari awal hingga selesai. Terdapat
-          enam tab utama yang merepresentasikan status pesanan: Pesanan Baru, Disiapkan,
-          Siap Dikirim, Dalam Pengiriman, Dibatalkan, dan Pesanan Selesai. Masing-masing
-          tab memiliki subtab berdasarkan jenis pesanan (Online dan/atau Offline) sesuai
-          dengan alur distribusi yang relevan untuk setiap status.
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{3.4-pengemasanpengeluaran-react.png}
-              \caption{Tampilan layar Pengemasan dan Pengeluaran di React}%
-          \end{figure}
-
-    \item Riwayat Belanja
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{3.4-riwayatbelanja-flutter.png}
-              \caption{Tampilan layar Riwayat Belanja di Flutter}%
-          \end{figure}
-
-          \newpage
-          Modul ini terdiri dari tiga layar: layar utama Riwayat Belanja, layar Tambah
-          Pesanan dengan form input, dan layar Lihat Pesanan untuk melihat detail
-          transaksi yang sudah ada. Pengembangan layar ini juga tercakup dalam Task
-          \#12576.
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{3.4-riwayatbelanja-react.png}
-              \caption{Tampilan layar Riwayat Belanja di React}%
-          \end{figure}
-
-    \item Riwayat Belanja Marketplace B2B (\#12579 --- 4 hari, 3 poin, 23--26 Maret 2026)
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{3.4-riwayatbelanjab2b-flutter.png}
-              \caption{Tampilan layar Riwayat Belanja B2B di Flutter}%
-          \end{figure}
-
-          \newpage
-          Layar ini menampilkan riwayat transaksi B2B yang dibagi menjadi dua tab: Belum
-          Lunas dan Sudah Lunas. Masing-masing tab memiliki layar Detail Belanja untuk
-          melihat informasi transaksi secara lengkap.
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{3.4-riwayatbelanjab2b-react.png}
-              \caption{Tampilan layar Riwayat Belanja B2B di React}%
-          \end{figure}
-
-    \item Marketplace B2B (\#12798 --- 3 hari, 3 poin, 30 Maret -- 1 April 2026)
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{3.4-marketplaceb2b-flutter.png}
-              \caption{Tampilan layar Marketplace B2B di Flutter}%
-          \end{figure}
-
-          Modul terakhir yang dikerjakan adalah Marketplace B2B, yang terdiri dari lima
-          layar: layar utama Marketplace, layar Healthy Coin, layar Produk Kesehatan,
-          layar Cart, dan layar Detail Produk.
-
-          \newpage
-          Modul ini juga dilengkapi beberapa fitur
-          tambahan, yaitu upload tanda tangan untuk pengajuan File SP, serta pemilihan
-          alamat pengiriman, jenis ekspedisi, dan metode pembayaran dalam alur checkout.
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{3.4-marketplaceb2b-react.png}
-              \caption{Tampilan layar Marketplace B2B di React}%
-          \end{figure}
-
-    \item Sidebar psychotest-management-app (\#13590 --- 4 hari, 5 poin, 20--23 April
-          2026) \\ Sebagai \textit{additional task} di luar repositori HealthyOne utama,
-          turut dikerjakan pembangunan komponen Sidebar untuk aplikasi
-          \textit{psychotest-management-app} --- sebuah aplikasi internal perusahaan yang
-          digunakan untuk manajemen tes psikologi calon karyawan. Komponen Sidebar ini
-          mencakup navigasi antar halaman, tampilan informasi pengguna yang sedang login,
-          dan \textit{routing} ke modul-modul utama aplikasi.
-
-    \item Kolom keterangan pada form Stok Opname (\#12566 --- 24 April 2026) \\ Pada form
-          pembuatan Stok Opname, ditambahkan kolom input \textit{keterangan} yang
-          memungkinkan pengguna memberikan catatan atau penjelasan tambahan saat membuat
-          entri Stok Opname baru. Penambahan ini dilakukan langsung di
-          \textit{environment staging} karena bersifat penyesuaian kecil pada form yang
-          sudah ada.
-
-          \newpage
-    \item Layar Detail Klinik Canvasser (\#14481 --- 4 hari, 5 poin, 19--22 Mei 2026) \\
-          Layar Detail Klinik merupakan layar baru yang dibangun untuk aplikasi Canvasser
-          di sisi React. Layar ini menampilkan informasi lengkap mengenai satu klinik
-          mitra, termasuk data identitas klinik, daftar produk yang tersedia, daftar
-          layanan, dan tombol-tombol aksi yang relevan untuk tenaga lapangan.
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{3.4-canvasser-detailklinik.png}
-              \caption{Tampilan layar Detail Klinik Canvasser di React}
-          \end{figure}
-
-    \item Dashboard Inventaris --- Laporan Stok Opname dan Laporan Pembelian (\#13286,
-          \#13592, \#13999, \#14234 --- total 26 poin, akhir April--Mei 2026) \\
-          Dashboard Inventaris merupakan modul baru yang menjadi pusat pelaporan untuk
-          pengelolaan inventaris klinik. Modul ini terdiri dari dua sub-modul utama yang
-          dapat ditampilkan secara berdampingan melalui panel \textit{resizable split
-              screen}:
-
-          \textbf{(a) Laporan Stok Opname} menampilkan data historis seluruh aktivitas Stok Opname yang pernah dilakukan di klinik, dengan dukungan \textit{filtering} berdasarkan rentang tanggal, nama produk, status, dan berbagai parameter lainnya. Data ditampilkan menggunakan komponen \textit{DataView} (lihat item 15) yang mendukung pengurutan, pengelompokan, dan ekspor data.
-
-          \textbf{(b) Laporan Pembelian} menampilkan riwayat transaksi pembelian inventaris klinik beserta statusnya. Layar ini dilengkapi dengan tombol Bayar yang memungkinkan admin klinik memproses pembayaran langsung dari halaman yang sama tanpa harus berpindah halaman.
-
-          Selain dua sub-modul tersebut, Dashboard Inventaris juga mendukung fitur
-          \textit{filtering} antarmuka yang fleksibel: pengguna dapat menyaring data
-          berdasarkan beberapa kriteria sekaligus, termasuk filter lintas kolom yang
-          dikombinasikan dengan \textit{group by} lebih dari satu kolom (Task \#14234, 6
-          hari, 11--18 Mei 2026).
-
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{3.4-laporan-stok-opname.jpeg}
-              \caption{Dashboard Inventaris tampilan Laporan Stok Opname}
-          \end{figure}
-
-          Selama fase pengembangan dan migrasi modul ini, diselesaikan beberapa perbaikan
-          fungsionalitas:
-          \begin{enumerate}
-              \item \textbf{Navigasi Aksi Pembayaran (\#14627)}: Mengubah \textit{routing} tombol Bayar pada Laporan Pembelian agar pengguna tetap berada di halaman Dashboard Inventaris setelah pembayaran berhasil diproses, (bukan dialihkan ke halaman baru).
-              \item \textbf{Optimasi Validitas Data Tabel (\#14572)}: Mengatasi masalah hilangnya data tabel pada Laporan Pembelian akibat pemanggilan ulang API (\textit{re-fetch}) yang dipicu perubahan \textit{state} internal. Struktur pemeriksaan \texttt{laporanType} diperbaiki untuk menstabilkan data.
-              \item \textbf{Perbaikan UI Pasca-Migrasi (\#14646)}: Memperbaiki masalah \textit{overflow wrap} tampilan \textit{CardView} yang terlalu sempit pada layar \textit{mobile}, serta memperbaiki bug pada penghapusan \textit{filter chips}.
-          \end{enumerate}
-
-    \item Komponen DataView (\#14855 --- 23 hari, 30 April--1 Juni 2026) \\ DataView
-          merupakan komponen generik baru yang dibangun dari awal sebagai pengganti
-          \textit{ListBased} yang sudah ada, dengan \textit{library} \textbf{AG Grid}
-          sebagai basis implementasinya. Pembangunan komponen ini dipicu oleh
-          meningkatnya kebutuhan akan tabel yang mendukung berbagai mode tampilan,
-          interaksi tingkat lanjut, dan konfigurasi yang fleksibel dari setiap halaman
-          pemakainya. Task ini merupakan \textit{task} dengan durasi pengerjaan terlama
-          selama periode magang yang dilaporkan.
-
-          Fitur-fitur utama yang dimiliki \textit{DataView} antara lain:
-          \begin{enumerate}
-              \item \textbf{TableView dan CardView} yang dapat dipilih secara dinamis oleh pengguna.
-              \item \textbf{\textit{back-end} filtering} dengan berbagai tipe: \textit{text search, single select, multi select,} dan \textit{date range}.
-              \item \textbf{\textit{back-end} group by} dengan dukungan pengelompokan berdasarkan lebih dari satu kolom sekaligus.
-              \item \textbf{Visible columns}: pengguna dapat menyembunyikan atau menampilkan kolom tertentu sesuai kebutuhan.
-              \item \textbf{Selectable rows} untuk keperluan aksi massal.
-              \item \textbf{Export CSV dan XLSX} langsung dari antarmuka tabel.
-              \item \textbf{Custom render components} yang mengikuti \textit{font size provider} aktif.
-              \item \textbf{Auto-formatting kolom} melalui fungsi \texttt{generateColumnDef} yang otomatis mendeteksi tipe data dan menerapkan format yang sesuai (\texttt{Rp} untuk kolom \textit{currency}, format tanggal Indonesia untuk kolom \textit{date}).
-          \end{enumerate}
-
-          Pembangunan komponen \textit{DataView} mencakup penyelesaian beberapa sub-task
-          penting:
-          \begin{enumerate}
-              \item \textbf{Ekspor Data Terintegrasi (\#14696)}: Mengimplementasikan fitur ekspor data ke format CSV dan XLSX langsung dari sisi \textit{client}. Proses ekspor dilengkapi fungsi validasi \texttt{hasActiveFilters} untuk menjamin keselarasan data yang diunduh dengan filter aktif di layar, serta menonaktifkan pewarnaan baris selang-seling saat penulisan file Excel.
-              \item \textbf{Pengelompokan Multi-Kolom (\#14697 \& \#14740)}: Mengembangkan fitur pengelompokan data (\textit{group-by}) berbasis beberapa kolom secara bersamaan. Logika pengurutan pada kolom \texttt{jumlah\_data} saat pengelompokan aktif diperbaiki agar tidak menghasilkan kesalahan urutan.
-              \item \textbf{Format Data Otomatis (\#14965)}: Menyempurnaan fungsi \texttt{generateColumnDef} dengan deteksi otomatis tipe data untuk memformat angka nominal langsung dengan simbol mata uang rupiah (\texttt{Rp}) serta kolom tanggal dengan format lokal Indonesia.
-              \item \textbf{Kompatibilitas Library Komponen (\#14579)}: Memperbaiki masalah \textit{state checkbox} pada \textit{FilterMenu} yang tidak langsung diperbarui ketika diklik akibat perubahan versi pustaka Mantine UI yang digunakan di proyek.
-          \end{enumerate}
-
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{3.4-dataview-component.png}
-              \caption{Komponen DataView dalam tampilan TableView}
-          \end{figure}
-
-          Setelah komponen selesai dibangun, dilakukan migrasi bertahap dari
-          \textit{ListBased} ke \textit{DataView} pada seluruh halaman yang
-          menggunakannya, yaitu \textit{laporan-stok-opname, laporan-pembelian,
-              dashboard-inventaris,} dan \textit{pilih-nomor-lot}. Proses migrasi ini
-          dikerjakan melalui Task \#14586 (4 hari, 5 poin, 25--28 Mei 2026).
-
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{3.4-dataview-component-card.png}
-              \caption{Komponen DataView dalam tampilan CardView}
-          \end{figure}
-
-    \item \textit{Landing Page Stock Management} (28 Mei -- 8 Juni 2026) \\ Sebelum \textit{landing page}
-          ini dibuat, pengguna yang mengakses aplikasi \textit{Stock Management} langsung
-          diarahkan secara otomatis ke halaman tertentu tanpa diberi pilihan. Hal ini
-          kurang fleksibel karena berbagai modul (Riwayat Stok, Stok Opname, Dashboard
-          Inventaris, dan lainnya) memiliki kebutuhan akses yang berbeda-beda tergantung
-          peran pengguna.
-
-          Landing page yang dibuat menampilkan semua modul yang tersedia dalam satu
-          halaman beranda, lengkap dengan \textit{routing} ke masing-masing modul.
-          Bersamaan dengan pembuatan landing page ini, seluruh file \textit{ListBased}
-          lama yang sudah tidak digunakan dihapus dari repositori sebagai bagian dari
-          \textit{cleanup} pasca-migrasi ke \textit{DataView}.
-          \begin{figure}[H]
-              \centering
-              \includegraphics[width=10cm]{3.4-landing-page.png}
-              \caption{Tampilan Landing Page Stock Management}
-          \end{figure}
-
+    \item \textbf{TableView dan CardView} yang dapat dipilih secara dinamis oleh pengguna.
+    \item \textbf{\textit{back-end} filtering} dengan berbagai tipe: \textit{text search, single select, multi select,} dan \textit{date range}.
+    \item \textbf{\textit{back-end} group by} dengan dukungan pengelompokan berdasarkan lebih dari satu kolom sekaligus.
+    \item \textbf{Visible columns}: pengguna dapat menyembunyikan atau menampilkan kolom tertentu sesuai kebutuhan.
+    \item \textbf{Selectable rows} untuk keperluan aksi massal.
+    \item \textbf{Export CSV dan XLSX} langsung dari antarmuka tabel.
+    \item \textbf{Custom render components} yang mengikuti \textit{font size provider} aktif.
+    \item \textbf{Auto-formatting kolom} melalui fungsi \texttt{generateColumnDef} yang otomatis mendeteksi tipe data dan menerapkan format yang sesuai (\texttt{Rp} untuk kolom \textit{currency}, format tanggal Indonesia untuk kolom \textit{date}).
 \end{enumerate}
 
-\subsection{Alignment \textit{front-end} ke \textit{back-end}}
-
-Mulai pertengahan April 2026 (ditandai dengan Task \#13410, 20--29 April 2026),
-Tim \textit{Front-End} ditugaskan untuk menghubungkan layar-layar React yang
-telah dibuat dengan API dari \textit{back-end} agar data dapat ditampilkan
-secara dinamis. Seiring berjalannya pekerjaan ini, peran \textit{front-end}
-berkembang menjadi Full-Stack, karena pekerjaan tidak lagi hanya berada di sisi
-React, tetapi juga melibatkan pembuatan dan penyesuaian \textit{endpoint} di
-sisi \textit{back-end} (Toraja).
-
-Pada tahap awal proses \textit{alignment}, ditemukan kendala dalam menyiapkan
-\textit{local development environment} Toraja, terutama terkait ketidaksesuaian
-versi Python dan beberapa \textit{dependency} yang dibutuhkan. Kendala ini
-diselesaikan dengan bantuan Tim \textit{Back-End} dan menjadi dasar saran
-perbaikan dokumentasi \textit{setup environment} yang disampaikan pada Subbab
-5.2.
-
-Di sisi React, dikembangkan beberapa \textit{layer} pendukung seperti
-\textit{services, hooks, mapper, helper,} dan \textit{utils} untuk menangani
-proses \textit{fetch data}, pengolahan \textit{response}, hingga distribusi
-data ke komponen. Sementara itu, di sisi Toraja, dibuat dan disesuaikan
-berbagai API untuk menampilkan halaman React melalui \textit{iframe}, serta API
-yang digunakan oleh React untuk mengambil data dari database.
-
+Pembangunan komponen ini mencakup beberapa sub-task:
 \begin{enumerate}
-    \item \textbf{Riwayat Stok} (Task \#14000 --- 5 hari, 2 poin, 29 April--5 Mei 2026) \\
-          Halaman React ditampilkan melalui API \texttt{GetRiwayatStokView} menggunakan \textit{iframe widget}. Setelah halaman dimuat, data riwayat stok diambil melalui API \texttt{GetStockHistoryTableData}, kemudian ditampilkan dalam bentuk tabel pada halaman tersebut.
-
-    \item \textbf{Stok Opname} (Task \#13410 --- 8 hari, 8 poin, 20--29 April 2026) \\
-          Prosesnya serupa dengan Riwayat Stok. Halaman React ditampilkan melalui API \texttt{GetPilihNomorLotView} menggunakan \textit{iframe widget}. Untuk pengambilan data, digunakan API \texttt{GetDynamicStockOpnameView} yang dikembangkan oleh Tim \textit{Back-End}, sehingga data dapat dimuat dan ditampilkan sesuai kebutuhan. Selain itu, dikembangkan pula mekanisme navigasi \textit{split screen} antara React dan Toraja melalui fungsi \texttt{redirectSplitScreen} (Task \#13848, 29 April 2026), yang memungkinkan halaman React mengirim sinyal navigasi ke Toraja melalui \textit{iframe} tanpa menyebabkan reload halaman keseluruhan. Pada saat laporan ini ditulis, Task \#13848 masih berstatus belum selesai.
-
-    \item \textbf{Dashboard Inventaris --- Manajemen Inventaris Medis} (Task \#13999 --- 5 hari, 8 poin, 30 April--6 Mei 2026) \\
-          Di antara seluruh pekerjaan \textit{alignment} yang dilakukan, Dashboard Inventaris menjadi yang paling menandai pergeseran peran dari \textit{front-end} menjadi Full-Stack secara penuh.
-
-          Berbeda dengan Riwayat Stok dan Stok Opname yang hanya memerlukan penyesuaian
-          ringan di sisi \textit{back-end}, \textit{alignment} Dashboard Inventaris
-          melibatkan pembuatan dan modifikasi endpoint di Toraja secara lebih aktif. Di
-          sisi React, dikembangkan \textit{layer services, hooks,} dan \textit{mapper}
-          untuk menangani komunikasi antara komponen dan API, mulai dari proses
-          \textit{fetch} data hingga pengolahan \textit{response} yang diterima. Di sisi
-          Toraja, dibuat beberapa endpoint baru --- termasuk untuk
-          \texttt{laporan-stok-opname} dan \texttt{laporan-pembelian} --- yang
-          dikonfigurasi untuk menyediakan data sesuai kebutuhan tampilan.
-
-          Proses ini menuntut koordinasi dengan Tim \textit{Back-End} yang cukup
-          intensif, karena beberapa endpoint perlu dibangun dari awal atau dimodifikasi
-          agar sesuai dengan kebutuhan data di sisi tampilan. Keterlibatan aktif di sisi
-          Toraja pada fase ini menjadi awal dari transisi peran Tim \textit{Front-End}
-          menuju Full-Stack, sebagaimana yang disebutkan dalam rencana pengembangan tim
-          di Subbab 3.2.
-          %   \begin{figure}[H]
-          %       \centering
-          %       \includegraphics[width=10cm]{3.68-dashboard-connected.png}
-          %       \caption{Dashboard Inventaris yang sudah terkoneksi dengan \textit{back-end}}
-          %   \end{figure}
-
-    \item \textbf{Riwayat Belanja dan Details Belanja} (Task \#14857 dan \#15085 --- mulai 3 dan 8 Juni, selesai 23 Juni 2026) \\
-          Sebagai kelanjutan dari proses \textit{alignment} yang sedang berjalan, dikembangkan
-          dan dihubungkan ke \textit{back-end} sekelompok halaman yang saling terkait dalam
-          modul \textit{Belanja}: Riwayat Belanja (\textit{List Belanja}), Details Belanja,
-          Receiving List, Details Rincian Receiving List, dan Riwayat Stok. Pola
-          \textit{alignment} yang diterapkan mengikuti pendekatan yang sama dengan
-          modul-modul sebelumnya: halaman React ditampilkan melalui \textit{iframe} di
-          Toraja, dan data diambil melalui \textit{endpoint} yang dibuat atau disesuaikan
-          oleh Tim \textit{Back-End}.
-
-          Untuk mendukung kebutuhan modul ini, dibangun pula beberapa komponen generik
-          baru yang dapat dipakai ulang di halaman lain:
-          \begin{enumerate}
-              \item \textbf{\textit{PdfViewer} dan \textit{PdfModal}}: menampilkan dokumen faktur/\textit{invoice} dalam bentuk PDF langsung di dalam \textit{modal}, dibangun menggunakan \textit{library} \texttt{react-pdf-viewer} dan \texttt{pdfjs-dist}.
-              \item \textbf{\textit{ErrorModal} dan \texttt{parseError} (\#15229)}: menyeragamkan cara menampilkan pesan \textit{error} dari \textit{back-end} yang memiliki berbagai bentuk struktur (\texttt{code}, \texttt{message}, maupun \texttt{detail} berupa \textit{string}, \textit{array}, atau \textit{object}/\texttt{Record}).
-              \item \textbf{\textit{InfiniteSelect} (\#15317)}: komponen \textit{dropdown select} dengan \textit{lazy loading} (\textit{infinite scroll}) menggunakan \textit{React Query}, digunakan pertama kali pada halaman Pilih Nomor Lot dan \textit{Create Distributor Modal} untuk menampilkan data dalam jumlah besar secara bertahap.
-          \end{enumerate}
-
-          Proses ini diselesaikan pada 23 Juni 2026 dan branch pengerjaannya digabungkan
-          (\textit{merge}) ke \textit{branch} \texttt{refactor-stock-management} pada
-          akhir bulan.
-
-    \item \textbf{Tambah Pesanan} (Task \#15407 --- 4 hari, 3 poin, 18--23 Juni 2026) \\
-          Halaman Tambah Pesanan (pembuatan pesanan belanja baru) dihubungkan ke
-          \textit{back-end} dengan tabel yang bersifat \textit{editable} dan terhubung ke
-          \textit{endpoint} POST. Pada proses ini juga ditambahkan kemampuan untuk membuat
-          penerimaan stok tanpa transaksi (\textit{create receiving stock without
-              transaction}) serta fitur tambah distributor baru langsung dari halaman yang
-          sama, memanfaatkan \textit{InfiniteSelect} dan \textit{Create Distributor Modal}
-          yang telah dibangun sebelumnya.
-
-    \item \textbf{Perpindahan Stok / \textit{Transfer Stock}} (Task \#15410 --- 5 poin, mulai 25 Juni 2026, selesai 5 Agustus 2026 --- status QA Pass Production) \\
-          Sebagai kelanjutan dari rangkaian \textit{alignment}, halaman Perpindahan Stok
-          (\textit{Transfer Stock}) mulai dihubungkan ke \textit{back-end} pada akhir Juni
-          2026. Pola \textit{alignment} yang diterapkan tetap mengikuti pendekatan yang sama
-          dengan modul-modul sebelumnya.
-
-          Pada Juli--Agustus 2026 halaman dihubungkan ke \textit{endpoint back-end} hingga task dinyatakan lolos QA Production pada 5 Agustus 2026. Perbaikan lanjutan pada penerimaan, pesanan, dan perpindahan stok (Task \#17106) menutup rangkaian \textit{alignment} modul Stock Management.
-
+    \item \textbf{Ekspor Data Terintegrasi (\#14696)}: Mengimplementasikan ekspor data ke format CSV dan XLSX langsung dari sisi \textit{client}. Proses ekspor dilengkapi fungsi validasi \texttt{hasActiveFilters} untuk menjamin keselarasan data yang diunduh dengan filter aktif di layar, serta menonaktifkan pewarnaan baris selang-seling saat penulisan file Excel.
+    \item \textbf{Pengelompokan Multi-Kolom (\#14697 \& \#14740)}: Mengembangkan pengelompokan data (\textit{group-by}) berbasis beberapa kolom sekaligus. Logika pengurutan pada kolom \texttt{jumlah\_data} saat pengelompokan aktif diperbaiki agar tidak menghasilkan kesalahan urutan.
+    \item \textbf{Format Data Otomatis (\#14965)}: Menyempurnakan \texttt{generateColumnDef} dengan deteksi otomatis tipe data untuk memformat angka nominal dengan simbol rupiah (\texttt{Rp}) serta kolom tanggal dengan format lokal Indonesia.
+    \item \textbf{Kompatibilitas Library Komponen (\#14579)}: Memperbaiki \textit{state checkbox} pada \textit{FilterMenu} yang tidak langsung diperbarui saat diklik akibat perubahan versi pustaka Mantine UI yang digunakan di proyek.
 \end{enumerate}
 
-\subsection{Pekerjaan Juli--September 2026 (Lanjutan)}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=10cm]{3.4-dataview-component.png}
+    \caption{Komponen DataView dalam tampilan TableView}
+\end{figure}
 
-Subbagian ini merangkum aktivitas Juli--16 September 2026 berdasarkan data Git \textit{commit} dan OpenProject. Setiap butir memuat ID task, status, dan poin sebagaimana tercatat di OpenProject, diikuti ringkasan pekerjaannya.
+Setelah komponen selesai dibangun, dilakukan migrasi bertahap dari
+\textit{ListBased} ke \textit{DataView} pada seluruh halaman yang
+menggunakannya, yaitu \textit{laporan-stok-opname, laporan-pembelian,
+dashboard-inventaris,} dan \textit{pilih-nomor-lot}. Proses ini dikerjakan
+melalui Task \#14586 (4 hari, 5 poin, 25--28 Mei 2026).
 
-\subsubsection*{Modul DataView (lanjutan)}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=10cm]{3.4-dataview-component-card.png}
+    \caption{Komponen DataView dalam tampilan CardView}
+\end{figure}
+
+\subsubsection{Penyempurnaan DataView (Juli--Agustus 2026)}
+
+Setelah komponen selesai, penyempurnaan berlanjut dengan butir-butir berikut.
 \begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
     \item \textbf{React DataView editable table} (\#15321 --- IT Completed - Not Deployed, 5 poin, selesai 15 Jul 2026) \\
-          Mode tabel yang dapat diedit langsung (\textit{editable table}) ditambahkan pada komponen DataView di React; mode ini kemudian dipakai pada halaman Tambah Pesanan dan Riwayat Belanja.
+          Mode tabel yang dapat diedit langsung (\textit{editable table}) ditambahkan pada DataView; mode ini kemudian dipakai pada halaman Tambah Pesanan dan Riwayat Belanja.
     \item \textbf{DataView render Image inside Table \& Card View} (\#16145 --- IT Completed - Not Deployed, 2 poin, selesai 17 Jul 2026) \\
           DataView diperluas agar dapat menampilkan gambar di dalam sel tabel maupun tampilan kartu (\textit{card view}).
     \item \textbf{DataView tambah disabled row untuk kondisi tertentu} (\#16159 --- IT Completed - Not Deployed, 1 poin, selesai 17 Jul 2026) \\
           Ditambahkan konteks \textit{disabled row} agar interaksi pada baris tertentu dapat dinonaktifkan sesuai kondisi data.
     \item \textbf{DataView performance refactor} (\#16226 --- IT Completed - Not Deployed, 1 poin, selesai 22 Jul 2026) \\
           Performa DataView ditingkatkan dengan \texttt{useThrottle}, dan fungsi pembantu (\textit{helper}) dipecah ke beberapa file agar lebih mudah dirawat.
-    \item \textbf{Data view (component dari AG Grid)} (\#14855 --- Staging Deployed, 0 poin, selesai 27 Jul 2026) --- catatan: task ini juga dirujuk pada Bab 3.4.4 (React) sebagai komponen DataView yang mulai dibangun 30 April--1 Juni 2026 \\
-          Task induk DataView berbasis AG Grid ditutup di \textit{staging} setelah seluruh peningkatan di atas selesai.
     \item \textbf{DataView pakai lazy loader, default tetap pagination} (\#16212 --- IT Completed - Not Deployed, 7 poin, selesai 27 Jul 2026) \\
           Ditambahkan \textit{lazy loader} sehingga data dapat dimuat bertahap, sementara mode bawaan tetap berupa paginasi.
     \item \textbf{DataView Improvements: Custom Buttons for Control Bar, Custom Stylings} (\#16943 --- QA Pass Production, 5 poin, selesai 19 Agu 2026) \\
@@ -884,31 +389,331 @@ Subbagian ini merangkum aktivitas Juli--16 September 2026 berdasarkan data Git \
           Penanganan kolom, \textit{checkbox}, pengurutan (\textit{sort}), dan detail baris pada DataView dirapikan.
 \end{itemize}
 
-\subsubsection*{Modul Marketplace B2B (lanjutan)}
-\begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
-    \item \textbf{[FE] Align Homepage Marketplace B2B} (\#16737 --- QA Pass Production, 5 poin, selesai 21 Jul 2026) \\
-          Halaman beranda Marketplace B2B disejajarkan dengan desain dan data dari \textit{back-end}.
-    \item \textbf{[FE] Align Page Products/Pemesanan Marketplace B2B} (\#16740 --- QA Pass Production, 3 poin, selesai 27 Jul 2026) \\
-          Halaman Produk dan Pemesanan disejajarkan dengan desain; tampilan produk memakai DataView dengan definisi kolom khusus, dan detail produk berubah dari \textit{drawer} menjadi halaman tersendiri.
-    \item \textbf{Align Marketplace B2B} (\#16100 --- IT Completed - Not Deployed, poin belum tercatat, 13 Jul--11 Sep 2026) \\
-          Task induk \textit{alignment} Marketplace B2B yang mencakup beranda, keranjang (\textit{cart}), \textit{checkout}, pesanan, profil, pelacakan, dan \textit{preorder}; tampilan \textit{mobile} dioptimalkan dan \textit{guard} mengarahkan ulang pengguna bila \textit{store} kosong. Pekerjaan dipecah menjadi task-task berikut.
-    \item \textbf{[FE] Align Cart Marketplace B2B} (\#16743 --- QA Pass Production, 8 poin, 31 Jul--11 Sep 2026) \\
-          Halaman keranjang disejajarkan: ditambahkan \textit{modal} pemberitahuan perubahan stok, pilihan saluran pemesanan yang berfungsi, serta unduh dan lihat templat surat pesanan (SP).
-    \item \textbf{[FE] Build \& Align Profile Marketplace B2B} (\#18857 --- Staging Deployed, 3 poin, 24 Agu--3 Sep 2026) \\
-          Halaman profil dibangun beserta tiga subhalaman, termasuk menu \textit{term of payment}.
-    \item \textbf{[FE] Build \& Align Checkout Marketplace B2B} (\#18853 --- Staging Deployed, 5 poin, 24 Agu--11 Sep 2026) \\
-          Halaman \textit{checkout} dibangun dan disejajarkan dengan \textit{back-end}, dengan penyimpanan data \textit{checkout} lewat \textit{store}.
-    \item \textbf{[FE] Build \& Align Payment Marketplace B2B} (\#18855 --- Staging Deployed, 1 poin, 11 Sep 2026) \\
-          Langkah pembayaran pada alur \textit{checkout} dibangun.
-    \item \textbf{[FE] Build \& Align Preorder Marketplace B2B} (\#18859 --- Staging Deployed, 5 poin, 26 Agu--9 Sep 2026) \\
-          Halaman dan \textit{modal} \textit{preorder} dibangun.
-    \item \textbf{[FE] Build \& Align Tracking Order Marketplace B2B} (\#18856 --- Staging Deployed, 3 poin, 8--10 Sep 2026) \\
-          Halaman pelacakan pesanan dibangun.
-    \item \textbf{[FE] Align Product Detail Page B2B} (\#18860 --- Staging Deployed, 2 poin, 4--9 Sep 2026) \\
-          Detail produk berubah dari \textit{drawer} menjadi halaman tersendiri, dan bagian \textit{flash sale} memakai data \textit{reels} produk.
+\subsection{Layar HealthyOne di React}
+\label{sec:layar-react}
+
+Berbeda dengan pekerjaan Flutter yang didominasi perbaikan dan peningkatan
+\textit{widget}, pengembangan di React berfokus pada pembuatan layar baru untuk
+aplikasi HealthyOne. Layar Data Pasien dan Item Cabang dikembangkan pada
+\textit{repository} \texttt{healthyone-medic-fe}, sedangkan modul manajemen stok
+dan Marketplace B2B dikembangkan pada \textit{repository}
+\texttt{healthy-one-stock-management-fe}
+(Subbab~\ref{sec:stock-management} dan Subbab~\ref{sec:marketplace}).
+
+\subsubsection{Data Pasien}
+
+Data Pasien (\#12200, \#12202, \#12203 --- 16--20 Februari 2026, total 10 poin).
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=10cm]{screen-healthyone-flutter-datapasien.png}
+    \caption{Tampilan layar Data Pasien di Flutter}%
+\end{figure}
+
+Modul ini terdiri dari empat layar utama: layar daftar pasien yang menampilkan
+data dalam format tabel, layar \textit{View} dengan dua \textit{tab} (Biodata
+Pasien dan Rekam Medis), layar \textit{Edit} dengan form yang sudah terisi data
+pasien, serta layar Tambah dengan form kosong untuk \textit{input} data baru.
+Layar ini juga dilengkapi fitur \textit{split screen}, sehingga form tambah,
+edit, atau lihat bisa ditampilkan berdampingan dengan tabel tanpa berpindah
+halaman.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=10cm]{screen-healthyone-react-datapasien.png}
+    \caption{Tampilan layar Data Pasien di React}%
+\end{figure}
+
+\subsubsection{Item Cabang}
+
+Item Cabang (\#12127, \#12116 --- awal Maret 2026, total 6 poin).
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=10cm]{3.4-itemcabang-flutter.png}
+    \caption{Tampilan layar Item Cabang di Flutter}%
+\end{figure}
+
+Terdapat empat tab utama dengan isi masing-masing sebagai berikut:
+\begin{enumerate}
+    \item Tab Produk menampilkan enam subtab: Semua, Obat Resep, Produk Kesehatan, Produk
+          BMHP, Produk Lainnya, dan Obat Racik. Lima subtab pertama masing-masing memiliki
+          lima mode tampilan: Daftar Produk, Rekomendasi Belanja (Defecta), Stok Opname,
+          Penjualan Terbesar, dan Riwayat Kedaluwarsa. Subtab Obat Racik memiliki logika
+          tersendiri karena tidak menggunakan mekanisme \textit{filtering} yang sama. Setiap
+          subtab juga mendukung operasi Tambah, View, dan Edit produk. Konfigurasi tampilan
+          Stok Opname dan Rekomendasi Belanja pada tab ini masing-masing dikerjakan melalui
+          Task \#12343 dan \#12344 (1 hari, 2 poin masing-masing, 11 Maret 2026).
+          \begin{figure}[H]
+              \centering
+              \includegraphics[width=10cm]{3.4-itemcabang-react-produk.png}
+              \caption{Tampilan layar Item Cabang bagian Produk di React}%
+          \end{figure}
+    \item Tab Layanan menampilkan empat subtab: Konsultasi, Gigi, Lainnya, dan Belum
+          Aktif. Masing-masing subtab menampilkan daftar layanan yang tersedia di unit
+          pelayanan, lengkap dengan operasi Tambah, Edit, dan View.
+          \begin{figure}[H]
+              \centering
+              \includegraphics[width=10cm]{3.4-itemcabang-react-layanan.png}
+              \caption{Tampilan layar Item Cabang bagian Layanan di React}%
+          \end{figure}
+    \item Tab Tindakan menampilkan daftar tindakan yang tersedia di unit pelayanan,
+          dengan fitur Tambah Tindakan.
+          \begin{figure}[H]
+              \centering
+              \includegraphics[width=10cm]{3.4-itemcabang-react-tindakan.png}
+              \caption{Tampilan layar Item Cabang bagian Tindakan di React}%
+          \end{figure}
+    \item Tab Paket menampilkan daftar paket (bundle) yang tersedia, dengan dukungan
+          operasi Tambah, Edit, dan Lihat Paket masing-masing dalam bentuk form
+          tersendiri.
+          \begin{figure}[H]
+              \centering
+              \includegraphics[width=10cm]{3.4-itemcabang-react-paket.png}
+              \caption{Tampilan layar Item Cabang bagian Paket di React}%
+          \end{figure}
+\end{enumerate}
+
+\subsubsection{Sidebar \textit{psychotest-management-app} dan Detail Klinik Canvasser}
+
+\begin{itemize}[leftmargin=12pt, label=\textbullet]
+    \item \textbf{Sidebar psychotest-management-app} (\#13590 --- 4 hari, 5 poin, 20--23 April 2026) \\
+          Sebagai \textit{additional task} di luar repositori HealthyOne utama, dibangun komponen Sidebar untuk \textit{psychotest-management-app}, aplikasi internal perusahaan untuk manajemen tes psikologi calon karyawan. Komponen ini mencakup navigasi antar halaman, tampilan informasi pengguna yang sedang login, dan \textit{routing} ke modul-modul utama aplikasi.
+    \item \textbf{Layar Detail Klinik Canvasser} (\#14481 --- 4 hari, 5 poin, 19--22 Mei 2026) \\
+          Layar baru pada aplikasi Canvasser di sisi React yang menampilkan informasi lengkap satu klinik mitra: data identitas klinik, daftar produk, daftar layanan, dan tombol aksi yang relevan untuk tenaga lapangan.
+          \begin{figure}[H]
+              \centering
+              \includegraphics[width=10cm]{3.4-canvasser-detailklinik.png}
+              \caption{Tampilan layar Detail Klinik Canvasser di React}
+          \end{figure}
 \end{itemize}
 
-\subsubsection*{Modul Stock Management (Stok, Riwayat, Penerimaan --- lanjutan)}
+\subsubsection{Item Faskes dan \textit{Routing} (Juli 2026)}
+
+\begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
+    \item \textbf{Pecah layar Item Faskes agar bisa hybrid Toraja dengan React} (\#16122 --- QA Pass Production, 1 poin, selesai 15 Jul 2026) \\
+          Layar Item Faskes dipecah menjadi hibrida: tab Produk dipindahkan ke React, sedangkan halaman Toraja tetap menjadi tampilan utama.
+    \item \textbf{Routing React} (\#15807 --- QA Pass Production, 6 poin, selesai 20 Jul 2026) \\
+          \textit{Routing} pada aplikasi React diatur sebagai dasar pemanggilan halaman dari Toraja.
+\end{itemize}
+
+\subsection{Stock Management dan Alignment Back-End}
+\label{sec:stock-management}
+
+Subbab ini mencakup layar manajemen stok di React (Maret--Mei 2026), proses
+\textit{alignment} layar tersebut ke \textit{back-end} Toraja (April--Agustus
+2026), serta perbaikan dan refactor modul sampai November 2026.
+
+\subsubsection{Layar Manajemen Stok di React (Maret--Mei 2026)}
+
+\paragraph{Penerimaan Stok.}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=10cm]{3.4-penerimaanstok-flutter.png}
+    \caption{Tampilan layar Penerimaan Stok di Flutter}%
+\end{figure}
+
+Modul ini terdiri dari tiga layar: layar utama Penerimaan Stok, layar View
+Penerimaan, dan layar Tambah Penerimaan. Selain itu dibuat komponen Jenis
+Penerimaan Stok sebagai bagian dari alur \textit{input} data penerimaan.
+Pengembangan modul ini tercakup dalam Task \#12576 (modifikasi FE manajemen
+inventaris, 10 hari, 8 poin, 18--31 Maret 2026) bersama modul Stok Opname,
+Perpindahan Stok, Riwayat Stok, dan Riwayat Belanja.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=10cm]{3.4-penerimaanstok-react.png}
+    \caption{Tampilan layar Penerimaan Stok di React}%
+\end{figure}
+
+\paragraph{Stok Opname (\#12117 --- 6 hari, 8 poin).}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=10cm]{3.4-stokopname-flutter.png}
+    \caption{Tampilan layar Stok Opname di Flutter}%
+\end{figure}
+
+Layar Stok Opname pada dasarnya adalah layar Riwayat Stok yang dirender ulang
+dengan parameter \textit{query} \texttt{isForStokOpname=true}, disertai tombol
+Buat Stok Opname.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=10cm]{3.4-stokopname-react.png}
+    \caption{Tampilan layar Stok Opname di React}%
+\end{figure}
+
+Pengembangan dilanjutkan dengan \textit{alignment} ke \textit{back-end} Toraja
+(Task \#13410, lihat bagian \textit{alignment} di bawah). Selama pengujian di
+\textit{environment staging}, dilakukan serangkaian penyempurnaan dan perbaikan
+\textit{bug}:
+\begin{enumerate}
+    \item \textbf{Perbaikan Sistem Seleksi dan Pagination (\#14201 \& \#14281)}: Memperbaiki bug di mana seleksi produk hilang saat berpindah halaman (\textit{pagination}), dengan menyimpan baris terpilih ke dalam \textit{state} \texttt{allLoadedRows} lintas halaman. Konflik \textit{state} seleksi produk saat membuka dua halaman Stok Opname bersamaan juga diselesaikan dengan mengisolasi \textit{state} \texttt{selectedIds} pada masing-masing komponen.
+    \item \textbf{Validasi Form dan Pesan Error (\#14282 \& \#14128)}: Menambahkan validasi pop-up untuk mencegah pengguna menekan tombol \textit{submit} tanpa memilih produk, serta mengganti pesan error bawaan dengan komponen \textit{Alert} terstandarisasi.
+    \item \textbf{Konsistensi Kontrol Input dan Dropdown (\#14131, \#14129, \& \#14486)}: Menonaktifkan \textit{dropdown} Unit Pelayanan karena nilainya sudah ditentukan otomatis dari sesi pengguna. Menghilangkan \textit{overlap} \textit{scrollbar} pada \textit{QuantityPicker} dengan mengubah pengaturan \texttt{zIndex}, serta memperbaiki \textit{bug} konversi kuantitas unit terkecil pada komponen \textit{pilih-nomor-lot} di dalam \texttt{useEffect}.
+    \item \textbf{Penyelarasan Tipe Data dan Sorting (\#14133, \#14125, \#14176, \& \#14130)}: Menyeragamkan format tanggal menjadi standar Indonesia (\texttt{dd MMM yyyy}), memperbaiki ketidaksesuaian penamaan kolom pada \textit{payload} API, menonaktifkan kontrol \textit{sorting widget} untuk kolom yang belum mendukung pengurutan berbasis \textit{back-end}, serta menambahkan penanganan khusus untuk tombol Stok Opname pada kategori produk lain-lain.
+\end{enumerate}
+
+Pada 24 April 2026 ditambahkan juga kolom \textit{keterangan} pada form pembuatan
+Stok Opname (\#12566), sehingga pengguna bisa memberi catatan saat membuat entri
+baru. Perubahan ini dikerjakan langsung di \textit{environment staging} karena
+berupa penyesuaian kecil pada form yang sudah ada.
+
+\paragraph{Perpindahan Stok.}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=10cm]{3.4-perpindahanstok-flutter.png}
+    \caption{Tampilan layar Perpindahan Stok di Flutter}%
+\end{figure}
+
+Serupa dengan Stok Opname, layar ini memakai kembali komponen Riwayat Stok
+dengan \textit{query} yang sesuai, ditambah tombol Ajukan Perpindahan Stok dan
+komponen notifikasi. Pengembangannya tercakup dalam Task \#12576.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=10cm]{3.4-perpindahanstok-react.png}
+    \caption{Tampilan layar Perpindahan Stok di React}%
+\end{figure}
+
+\paragraph{Riwayat Stok.}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=10cm]{3.4-riwayatstok-flutter.png}
+    \caption{Tampilan layar Riwayat Stok di Flutter}%
+\end{figure}
+
+Terdiri dari dua layar: layar utama Riwayat Stok dan layar Lihat Detail
+Penerimaan Stok. Layar ini menjadi basis yang dipakai ulang oleh Stok Opname dan
+Perpindahan Stok. Pengembangannya tercakup dalam Task \#12576.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=10cm]{3.4-riwayatstok-react.png}
+    \caption{Tampilan layar Riwayat Stok di React}%
+\end{figure}
+
+\paragraph{Pengemasan dan Pengeluaran (\#12130 --- 1 hari, 2 poin).}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=10cm]{3.4-pengemasanpengeluaran-flutter.png}
+    \caption{Tampilan layar Pengemasan dan Pengeluaran di Flutter}%
+\end{figure}
+
+Modul ini mengelola alur pemrosesan pesanan dari awal hingga selesai. Terdapat
+enam tab utama yang merepresentasikan status pesanan: Pesanan Baru, Disiapkan,
+Siap Dikirim, Dalam Pengiriman, Dibatalkan, dan Pesanan Selesai. Masing-masing
+tab memiliki subtab berdasarkan jenis pesanan (Online dan/atau Offline) sesuai
+alur distribusi yang relevan untuk setiap status.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=10cm]{3.4-pengemasanpengeluaran-react.png}
+    \caption{Tampilan layar Pengemasan dan Pengeluaran di React}%
+\end{figure}
+
+\paragraph{Riwayat Belanja.}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=10cm]{3.4-riwayatbelanja-flutter.png}
+    \caption{Tampilan layar Riwayat Belanja di Flutter}%
+\end{figure}
+
+Modul ini terdiri dari tiga layar: layar utama Riwayat Belanja, layar Tambah
+Pesanan dengan form input, dan layar Lihat Pesanan untuk melihat detail
+transaksi yang sudah ada. Pengembangannya tercakup dalam Task \#12576.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=10cm]{3.4-riwayatbelanja-react.png}
+    \caption{Tampilan layar Riwayat Belanja di React}%
+\end{figure}
+
+\paragraph{Dashboard Inventaris --- Laporan Stok Opname dan Laporan Pembelian
+(\#13286, \#13592, \#13999, \#14234 --- total 26 poin, akhir April--Mei 2026).}
+Dashboard Inventaris adalah modul baru yang menjadi pusat pelaporan
+pengelolaan inventaris klinik. Modul ini terdiri dari dua sub-modul yang dapat
+ditampilkan berdampingan melalui panel \textit{resizable split screen}:
+
+\textbf{(a) Laporan Stok Opname} menampilkan data historis seluruh aktivitas Stok Opname di klinik, dengan \textit{filtering} berdasarkan rentang tanggal, nama produk, status, dan parameter lainnya. Data ditampilkan dengan komponen \textit{DataView} (Subbab~\ref{sec:komponen-react}) yang mendukung pengurutan, pengelompokan, dan ekspor data.
+
+\textbf{(b) Laporan Pembelian} menampilkan riwayat transaksi pembelian inventaris klinik beserta statusnya. Layar ini memiliki tombol Bayar sehingga admin klinik dapat memproses pembayaran dari halaman yang sama.
+
+Dashboard Inventaris juga mendukung \textit{filtering} yang fleksibel: pengguna
+dapat menyaring data berdasarkan beberapa kriteria sekaligus, termasuk filter
+lintas kolom yang dikombinasikan dengan \textit{group by} lebih dari satu kolom
+(Task \#14234, 6 hari, 11--18 Mei 2026).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=10cm]{3.4-laporan-stok-opname.jpeg}
+    \caption{Dashboard Inventaris tampilan Laporan Stok Opname}
+\end{figure}
+
+Selama pengembangan dan migrasi modul ini, diselesaikan beberapa perbaikan:
+\begin{enumerate}
+    \item \textbf{Navigasi Aksi Pembayaran (\#14627)}: Mengubah \textit{routing} tombol Bayar pada Laporan Pembelian agar pengguna tetap berada di halaman Dashboard Inventaris setelah pembayaran berhasil diproses, (bukan dialihkan ke halaman baru).
+    \item \textbf{Optimasi Validitas Data Tabel (\#14572)}: Mengatasi hilangnya data tabel pada Laporan Pembelian akibat pemanggilan ulang API (\textit{re-fetch}) yang dipicu perubahan \textit{state} internal. Struktur pemeriksaan \texttt{laporanType} diperbaiki untuk menstabilkan data.
+    \item \textbf{Perbaikan UI Pasca-Migrasi (\#14646)}: Memperbaiki \textit{overflow wrap} tampilan \textit{CardView} yang terlalu sempit pada layar \textit{mobile}, serta \textit{bug} pada penghapusan \textit{filter chips}.
+\end{enumerate}
+
+\paragraph{\textit{Landing Page Stock Management} (28 Mei--8 Juni 2026).}
+Sebelum \textit{landing page} ini dibuat, pengguna yang mengakses aplikasi
+\textit{Stock Management} langsung diarahkan ke halaman tertentu tanpa pilihan.
+Hal ini kurang fleksibel karena modul-modul (Riwayat Stok, Stok Opname,
+Dashboard Inventaris, dan lainnya) memiliki kebutuhan akses yang berbeda
+tergantung peran pengguna. \textit{Landing page} yang dibuat menampilkan semua
+modul yang tersedia dalam satu halaman beranda, lengkap dengan \textit{routing}
+ke masing-masing modul. Bersamaan dengan itu, seluruh file \textit{ListBased}
+lama yang sudah tidak digunakan dihapus dari repositori sebagai \textit{cleanup}
+pasca-migrasi ke \textit{DataView}.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=10cm]{3.4-landing-page.png}
+    \caption{Tampilan Landing Page Stock Management}
+\end{figure}
+
+\subsubsection{\textit{Alignment Front-End} ke \textit{Back-End} (April--Agustus 2026)}
+
+Mulai pertengahan April 2026 (ditandai dengan Task \#13410, 20--29 April 2026),
+Tim \textit{Front-End} ditugaskan menghubungkan layar-layar React dengan API
+\textit{back-end} agar data tampil secara dinamis. Seiring pekerjaan ini, peran
+\textit{front-end} berkembang menjadi Full-Stack, karena pekerjaan tidak lagi
+hanya di sisi React tetapi juga membuat dan menyesuaikan \textit{endpoint} di
+sisi \textit{back-end} (Toraja), sebagaimana rencana pengembangan tim pada
+Subbab~\ref{sec:tata-letak}.
+
+Pada tahap awal ditemukan kendala menyiapkan \textit{local development
+environment} Toraja, terutama ketidaksesuaian versi Python dan beberapa
+\textit{dependency}. Kendala ini diselesaikan dengan bantuan Tim
+\textit{Back-End} dan menjadi dasar saran perbaikan dokumentasi \textit{setup
+environment} pada Subbab~\ref{sec:saran}.
+
+Di sisi React dikembangkan \textit{layer} pendukung seperti \textit{services,
+hooks, mapper, helper,} dan \textit{utils} untuk \textit{fetch data}, pengolahan
+\textit{response}, dan distribusi data ke komponen. Di sisi Toraja dibuat dan
+disesuaikan API untuk menampilkan halaman React melalui \textit{iframe}, serta
+API yang dipakai React untuk mengambil data dari database.
+
+\begin{enumerate}
+    \item \textbf{Riwayat Stok} (Task \#14000 --- 5 hari, 2 poin, 29 April--5 Mei 2026) \\
+          Halaman React ditampilkan melalui API \texttt{GetRiwayatStokView} menggunakan \textit{iframe widget}. Setelah halaman dimuat, data riwayat stok diambil melalui API \texttt{GetStockHistoryTableData} dan ditampilkan dalam bentuk tabel.
+
+    \item \textbf{Stok Opname} (Task \#13410 --- 8 hari, 8 poin, 20--29 April 2026) \\
+          Prosesnya serupa dengan Riwayat Stok. Halaman React ditampilkan melalui API \texttt{GetPilihNomorLotView} menggunakan \textit{iframe widget}, dan data diambil melalui API \texttt{GetDynamicStockOpnameView} yang dikembangkan Tim \textit{Back-End}. Dikembangkan pula mekanisme navigasi \textit{split screen} antara React dan Toraja melalui fungsi \texttt{redirectSplitScreen} (Task \#13848, 29 April 2026), yang memungkinkan halaman React mengirim sinyal navigasi ke Toraja melalui \textit{iframe} tanpa memuat ulang seluruh halaman. Pada saat laporan ini ditulis, Task \#13848 masih berstatus belum selesai.
+
+    \item \textbf{Dashboard Inventaris --- Manajemen Inventaris Medis} (Task \#13999 --- 5 hari, 8 poin, 30 April--6 Mei 2026) \\
+          Di antara pekerjaan \textit{alignment}, Dashboard Inventaris paling menandai pergeseran peran dari \textit{front-end} menjadi Full-Stack. Berbeda dengan Riwayat Stok dan Stok Opname yang hanya butuh penyesuaian ringan di sisi \textit{back-end}, \textit{alignment} ini melibatkan pembuatan dan modifikasi \textit{endpoint} di Toraja secara aktif. Di sisi React dikembangkan \textit{layer services, hooks,} dan \textit{mapper} untuk komunikasi antara komponen dan API, dari \textit{fetch} data hingga pengolahan \textit{response}. Di sisi Toraja dibuat beberapa \textit{endpoint} baru, termasuk untuk \texttt{laporan-stok-opname} dan \texttt{laporan-pembelian}, yang dikonfigurasi menyediakan data sesuai kebutuhan tampilan. Prosesnya menuntut koordinasi intensif dengan Tim \textit{Back-End} karena beberapa \textit{endpoint} dibangun dari awal atau dimodifikasi.
+
+    \item \textbf{Riwayat Belanja dan Details Belanja} (Task \#14857 dan \#15085 --- mulai 3 dan 8 Juni, selesai 23 Juni 2026) \\
+          Dikembangkan dan dihubungkan ke \textit{back-end} sekelompok halaman terkait dalam modul \textit{Belanja}: Riwayat Belanja (\textit{List Belanja}), Details Belanja, Receiving List, Details Rincian Receiving List, dan Riwayat Stok. Polanya sama dengan modul sebelumnya: halaman React ditampilkan melalui \textit{iframe} di Toraja, dan data diambil melalui \textit{endpoint} yang dibuat atau disesuaikan Tim \textit{Back-End}. Untuk modul ini dibangun komponen generik \textit{PdfViewer}/\textit{PdfModal}, \textit{ErrorModal}, dan \textit{InfiniteSelect} (Subbab~\ref{sec:komponen-react}). Proses selesai pada 23 Juni 2026 dan \textit{branch}-nya digabungkan (\textit{merge}) ke \textit{branch} \texttt{refactor-stock-management} pada akhir bulan.
+
+    \item \textbf{Tambah Pesanan} (Task \#15407 --- 4 hari, 3 poin, 18--23 Juni 2026) \\
+          Halaman Tambah Pesanan (pembuatan pesanan belanja baru) dihubungkan ke \textit{back-end} dengan tabel \textit{editable} yang terhubung ke \textit{endpoint} POST. Ditambahkan pula kemampuan membuat penerimaan stok tanpa transaksi (\textit{create receiving stock without transaction}) dan menambah distributor baru dari halaman yang sama, memanfaatkan \textit{InfiniteSelect} dan \textit{Create Distributor Modal}.
+
+    \item \textbf{Perpindahan Stok / \textit{Transfer Stock}} (Task \#15410 --- QA Pass Production, 5 poin, mulai 25 Juni 2026, selesai 5 Agustus 2026) \\
+          Halaman Perpindahan Stok dihubungkan ke \textit{endpoint back-end} dengan pola \textit{alignment} yang sama sejak akhir Juni 2026, hingga dinyatakan lolos QA Production pada 5 Agustus 2026. Perbaikan lanjutan pada penerimaan, pesanan, dan perpindahan stok (Task \#17106) menutup rangkaian \textit{alignment} modul Stock Management.
+
+    \item \textbf{Align BE Endpoint ke Riwayat Stok (V2)} (\#15177 --- QA Pass Production, 5 poin, selesai 17 Agustus 2026) \\
+          \textit{Endpoint} Riwayat Stok versi 2 diselaraskan dengan halaman React.
+\end{enumerate}
+
+\subsubsection{Task Stock Management Juli--September 2026}
+
+Daftar berikut disusun berdasarkan data Git \textit{commit} dan OpenProject
+untuk periode Juli--16 September 2026.
 \begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
     \item \textbf{Handle checked columns} (\#15152 --- QA Pass Production, poin belum tercatat, selesai 3 Jul 2026) \\
           Penanganan baris yang dicentang (\textit{checked columns}) pada tabel Stock Management.
@@ -916,12 +721,8 @@ Subbagian ini merangkum aktivitas Juli--16 September 2026 berdasarkan data Git \
           Modal pemilihan produk ditambahkan sehingga produk dapat dipilih dari \textit{editable table} tanpa berpindah halaman.
     \item \textbf{Tambah summary total harga di bawah editable table pada Riwayat Belanja} (\#16264 --- QA Pass Production, 6 poin, selesai 29 Jul 2026) \\
           Baris ringkasan dapat menghitung \textit{sum, avg, min, max,} dan \textit{count} dari beberapa kolom, termasuk total harga di bawah tabel Riwayat Belanja.
-    \item \textbf{Tidak bisa unduh dokumen} (\#16421 --- QA Pass Production, 1 poin, selesai 29 Jul 2026) \\
-          Tombol unduh diperbaiki: \textit{callback} \texttt{DownloadButton} diganti memakai \texttt{launchUrl}.
     \item \textbf{Riwayat Stok: stok masuk dan stok keluar dijadikan satu kolom Pergerakan} (\#16429 --- QA In Testing Staging, 1 poin, selesai 3 Agu 2026) \\
           Kolom stok masuk dan stok keluar pada Riwayat Stok digabung menjadi satu kolom Pergerakan.
-    \item \textbf{Quantity Picker: improve min/max handling, tambah onMinReached untuk delete row} (\#16432 --- QA In Testing Staging, 3 poin, selesai 3 Agu 2026) \\
-          Penanganan nilai minimum dan maksimum \textit{Quantity Picker} diperbaiki, dan \texttt{onMinReached} ditambahkan sehingga baris terhapus saat jumlah mencapai minimum.
     \item \textbf{Tambah satuan terkecil di Stok Terkini/Stok Opname, dikerjakan di staging} (\#16428 --- QA Pass Production, 1 poin, selesai 4 Agu 2026) \\
           Satuan terkecil ditampilkan pada Stok Terkini dan Stok Opname.
     \item \textbf{Revisi FE Stock Management} (\#16359 --- QA In Testing Staging, 8 poin, selesai 5 Agu 2026) \\
@@ -930,6 +731,8 @@ Subbagian ini merangkum aktivitas Juli--16 September 2026 berdasarkan data Git \
           Pada halaman Tambah Pesanan ditambahkan fitur menambahkan produk ke daftar item distributor.
     \item \textbf{Bugfix penerimaan, pesanan, perpindahan} (\#17106 --- QA Pass Production, 1 poin, selesai 19 Agu 2026) \\
           Galat pada penerimaan, pesanan, dan perpindahan stok diperbaiki, termasuk penjagaan (\textit{guard}) saat menerima perpindahan stok.
+    \item \textbf{Handle riwayat stok perpindahan} (\#17142 --- QA Pass Production, mulai 19 Agu 2026) \\
+          Riwayat Stok disesuaikan agar data perpindahan stok tampil.
     \item \textbf{Buat penerimaan baru dari penerimaan sebagian} (\#17137 --- QA Pass Production, 1 poin, selesai 20 Agu 2026) \\
           Penerimaan baru dapat dibuat dari penerimaan yang baru diterima sebagian.
     \item \textbf{Filter untuk riwayat belanja, penerimaan stok, stok opname, dan riwayat stok} (\#17180 --- QA Pass Production, 1 poin, selesai 20 Agu 2026) \\
@@ -954,14 +757,12 @@ Subbagian ini merangkum aktivitas Juli--16 September 2026 berdasarkan data Git \
           Galat data Riwayat Stok saat nama satuan jual bernilai \textit{null} diperbaiki.
     \item \textbf{Improve products readability} (\#18036 --- Staging Deployed, 1 poin, selesai 15 Sep 2026) \\
           Keterbacaan daftar produk diperbaiki.
-    \item \textbf{Handle riwayat stok perpindahan} (\#17142 --- QA Pass Production, mulai 19 Agu 2026) \\
-          Riwayat Stok disesuaikan agar data perpindahan stok tampil.
-    \item \textbf{Handle fixed row height di pop up modal} (\#17554 --- QA Pass Production, 2 poin, 22--23 Sep 2026) \\
-          Tinggi baris tabel di dalam \textit{modal} dibuat tetap.
     \item \textbf{Refactor Services \& Hooks di Stock Management FE} (\#18008 --- Staging Deployed, 3 poin, 15--22 Sep 2026) \\
           \textit{Services} dan \textit{hooks} Stock Management dirapikan agar tiap modul memiliki lapisan yang terpisah.
     \item \textbf{Tidak bisa tambah pesanan di Riwayat Belanja} (\#18152 --- QA Pass Production, 1 poin, 21 Sep 2026) \\
           Galat yang menghalangi penambahan pesanan dari Riwayat Belanja diperbaiki.
+    \item \textbf{Handle fixed row height di pop up modal} (\#17554 --- QA Pass Production, 2 poin, 22--23 Sep 2026) \\
+          Tinggi baris tabel di dalam \textit{modal} dibuat tetap.
     \item \textbf{Improve Rekomendasi Belanja (Defecta)} (\#18187 --- QA Pass Production, 1 poin, 22 Sep 2026) \\
           Halaman Rekomendasi Belanja diperbaiki.
     \item \textbf{Replace icon untuk Beranda HealthyOne} (\#18188 --- QA Pass Production, 1 poin, 22 Sep 2026) \\
@@ -972,65 +773,125 @@ Subbagian ini merangkum aktivitas Juli--16 September 2026 berdasarkan data Git \
           Validasi alasan pembatalan pesanan tercatat di OpenProject, tetapi belum dikerjakan per 4 Desember 2026.
 \end{itemize}
 
-\subsubsection*{Item Faskes / Routing}
+\subsubsection{Stock Management Oktober--November 2026}
+
 \begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
-    \item \textbf{Pecah layar Item Faskes agar bisa hybrid Toraja dengan React} (\#16122 --- QA Pass Production, 1 poin, selesai 15 Jul 2026) \\
-          Layar Item Faskes dipecah menjadi hibrida: tab Produk dipindahkan ke React, sedangkan halaman Toraja tetap menjadi tampilan utama.
-    \item \textbf{Routing React} (\#15807 --- QA Pass Production, 6 poin, selesai 20 Jul 2026) \\
-          \textit{Routing} pada aplikasi React diatur sebagai dasar pemanggilan halaman dari Toraja.
+    \item \textbf{Penyeragaman autentikasi} (2 November 2026) \\
+          Parameter \texttt{user\_id} dihapus dari layanan stok, penjualan, penerimaan, dan opname karena identitas pengguna kini diambil dari \textit{token}.
+    \item \textbf{Dashboard Transaksi} (\#19042) \\
+          Tombol unduh laporan penjualan faskes ditambahkan.
+    \item \textbf{Daftar cabang lewat \textit{iframe}} (\#18639, \#18922) \\
+          Halaman daftar cabang React ditampilkan di Toraja melalui \textit{iframe}, dengan judul \textit{navbar} dan tombol kembali yang disinkronkan dengan halaman React.
 \end{itemize}
 
-\subsubsection*{Alignment Back-End (lanjutan)}
+\subsection{Marketplace B2B dan POS}
+\label{sec:marketplace}
+
+\subsubsection{Layar Marketplace B2B (Maret 2026)}
+
+\paragraph{Riwayat Belanja Marketplace B2B (\#12579 --- 4 hari, 3 poin, 23--26 Maret 2026).}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=10cm]{3.4-riwayatbelanjab2b-flutter.png}
+    \caption{Tampilan layar Riwayat Belanja B2B di Flutter}%
+\end{figure}
+
+Layar ini menampilkan riwayat transaksi B2B yang dibagi menjadi dua tab: Belum
+Lunas dan Sudah Lunas. Masing-masing tab memiliki layar Detail Belanja untuk
+melihat informasi transaksi secara lengkap.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=10cm]{3.4-riwayatbelanjab2b-react.png}
+    \caption{Tampilan layar Riwayat Belanja B2B di React}%
+\end{figure}
+
+\paragraph{Marketplace B2B (\#12798 --- 3 hari, 3 poin, 30 Maret--1 April 2026).}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=10cm]{3.4-marketplaceb2b-flutter.png}
+    \caption{Tampilan layar Marketplace B2B di Flutter}%
+\end{figure}
+
+Modul ini terdiri dari lima layar: layar utama Marketplace, layar Healthy Coin,
+layar Produk Kesehatan, layar Cart, dan layar Detail Produk. Modul ini juga
+dilengkapi \textit{upload} tanda tangan untuk pengajuan File SP, serta pemilihan
+alamat pengiriman, jenis ekspedisi, dan metode pembayaran dalam alur
+\textit{checkout}.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=10cm]{3.4-marketplaceb2b-react.png}
+    \caption{Tampilan layar Marketplace B2B di React}%
+\end{figure}
+
+\subsubsection{\textit{Alignment} Marketplace B2B (Juli--Oktober 2026)}
+
+Pembangunan \textit{front-end} Marketplace B2B dari nol sejak Juli 2026 pada
+September sudah mencakup beranda, produk, keranjang, \textit{checkout}, pesanan,
+dan profil.
 \begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
-    \item \textbf{Align BE Endpoint ke Perpindahan Stok/Transfer Stock} (\#15410 --- QA Pass Production, 5 poin, mulai 25 Juni 2026, selesai 5 Agustus 2026) --- lanjutan dari Bab 3.4.5 \\
-          Halaman Perpindahan Stok dihubungkan ke \textit{endpoint back-end} hingga lolos QA Production pada 5 Agustus 2026.
-    \item \textbf{Align BE Endpoint ke Riwayat Stok (V2)} (\#15177 --- QA Pass Production, 5 poin, selesai 17 Agustus 2026) \\
-          \textit{Endpoint} Riwayat Stok versi 2 diselaraskan dengan halaman React.
+    \item \textbf{Align Marketplace B2B} (\#16100 --- IT Completed - Not Deployed, poin belum tercatat, 13 Jul--11 Sep 2026) \\
+          Task induk \textit{alignment} Marketplace B2B yang mencakup beranda, keranjang (\textit{cart}), \textit{checkout}, pesanan, profil, pelacakan, dan \textit{preorder}; tampilan \textit{mobile} dioptimalkan dan \textit{guard} mengarahkan ulang pengguna bila \textit{store} kosong. Pekerjaan dipecah menjadi task-task berikut.
+    \item \textbf{[FE] Align Homepage Marketplace B2B} (\#16737 --- QA Pass Production, 5 poin, selesai 21 Jul 2026) \\
+          Halaman beranda Marketplace B2B disejajarkan dengan desain dan data dari \textit{back-end}.
+    \item \textbf{[FE] Align Page Products/Pemesanan Marketplace B2B} (\#16740 --- QA Pass Production, 3 poin, selesai 27 Jul 2026) \\
+          Halaman Produk dan Pemesanan disejajarkan dengan desain; tampilan produk memakai DataView dengan definisi kolom khusus, dan detail produk berubah dari \textit{drawer} menjadi halaman tersendiri.
+    \item \textbf{[FE] Align Cart Marketplace B2B} (\#16743 --- QA Pass Production, 8 poin, 31 Jul--11 Sep 2026) \\
+          Halaman keranjang disejajarkan: ditambahkan \textit{modal} pemberitahuan perubahan stok, pilihan saluran pemesanan yang berfungsi, serta unduh dan lihat templat surat pesanan (SP).
+    \item \textbf{[FE] Build \& Align Profile Marketplace B2B} (\#18857 --- Staging Deployed, 3 poin, 24 Agu--3 Sep 2026) \\
+          Halaman profil dibangun beserta tiga subhalaman, termasuk menu \textit{term of payment}.
+    \item \textbf{[FE] Align Product Detail Page B2B} (\#18860 --- Staging Deployed, 2 poin, 4--9 Sep 2026) \\
+          Detail produk berubah dari \textit{drawer} menjadi halaman tersendiri, dan bagian \textit{flash sale} memakai data \textit{reels} produk.
+    \item \textbf{[FE] Build \& Align Checkout Marketplace B2B} (\#18853 --- Staging Deployed, 5 poin, 24 Agu--11 Sep 2026) \\
+          Halaman \textit{checkout} dibangun dan disejajarkan dengan \textit{back-end}, dengan penyimpanan data \textit{checkout} lewat \textit{store}. Pada 12 Oktober 2026 \textit{store checkout} dibuat persisten dan batas waktu pembayaran ditambahkan.
+    \item \textbf{[FE] Build \& Align Preorder Marketplace B2B} (\#18859 --- Staging Deployed, 5 poin, 26 Agu--9 Sep 2026) \\
+          Halaman dan \textit{modal} \textit{preorder} dibangun.
+    \item \textbf{[FE] Build \& Align Tracking Order Marketplace B2B} (\#18856 --- Staging Deployed, 3 poin, 8--10 Sep 2026) \\
+          Halaman pelacakan pesanan dibangun.
+    \item \textbf{[FE] Build \& Align Payment Marketplace B2B} (\#18855 --- Staging Deployed, 1 poin, 11 Sep 2026) \\
+          Langkah pembayaran pada alur \textit{checkout} dibangun.
 \end{itemize}
 
-\subsubsection*{Lain-lain}
+\subsubsection{Marketplace POS}
+
 \begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
-    \item \textbf{Bug PanelList/Button Widget --- Redirect Link} (\#16251 --- QA Pass Production, 1 poin, selesai 21 Jul 2026) \\
-          \textit{Handler} peluncuran tautan diganti \texttt{VoidCallback} agar pengalihan berjalan saat tombol ditekan.
-    \item \textbf{Task dibatalkan atau tanpa tindak lanjut} (\#15798, \#16732, \#17223 --- \textit{Cancelled}; \#16186, \#16437 --- \textit{Non Issue}) \\
-          Lima task pada periode ini ditutup tanpa implementasi karena kebutuhan berubah atau tidak terbukti sebagai masalah, sehingga tidak dihitung sebagai hasil kerja.
-    \item \textbf{Button Catat Kunjungan Utama pada Outlet Mitra tidak bisa diklik} (\#16288 --- QA Pass Production, 1 poin, selesai 22 Jul 2026) \\
-          Pemeriksaan \textit{redirect link} yang tidak perlu dihapus karena membuat tombol Catat Kunjungan Utama tidak dapat diklik.
+    \item \textbf{Kirim struk dan faktur lewat WhatsApp} (POS, \#18275 --- QA Pass Production, 3 poin, 25 September--2 Oktober 2026) \\
+          Tombol kirim struk dan \textit{invoice} ditambahkan, lalu dipindahkan ke dalam \textit{modal} cetak struk (2--5 Oktober 2026).
 \end{itemize}
 
-Secara keseluruhan, periode Juli--September 2026 didominasi tiga kelompok pekerjaan. Pertama, penyempurnaan komponen DataView yang dipakai bersama oleh banyak halaman. Kedua, penyelesaian \textit{alignment} dan perbaikan modul Stock Management hingga lolos QA di \textit{production}. Ketiga, pembangunan \textit{front-end} Marketplace B2B dari nol sejak Juli, yang pada September sudah mencakup beranda, produk, keranjang, \textit{checkout}, pesanan, dan profil. Selain itu, perbaikan kecil pada \textit{widget} Flutter tetap dikerjakan bila ada laporan dari QA.
+\subsection{SIM Badan Usaha}
+\label{sec:sim-bu}
 
+Mulai Oktober 2026 fokus pekerjaan bergeser dari modul Stock Management ke
+aplikasi SIM Badan Usaha (BU) yang dibangun sebagai repositori React/Next.js
+baru. Repositori SIM BU FE dimulai pada 12 Oktober 2026 dari kerangka proyek
+Stock Management dan menjadi pekerjaan utama selama Oktober--Desember. Seluruh
+keterangan bersumber dari riwayat Git dan catatan kerja; hanya konsep dan nama
+modul yang dicantumkan.
 
-\subsection{Pekerjaan Oktober--Desember 2026 (per Proyek)}
+\subsubsection{Pekerjaan per Fitur}
 
-Mulai Oktober 2026 fokus pekerjaan bergeser dari modul Stock Management ke aplikasi SIM Badan Usaha (BU) yang dibangun sebagai repositori React/Next.js baru, kemudian ke aplikasi \textit{core} yang menjadi pintu masuk bersama. Subbagian ini dikelompokkan per proyek. Seluruh keterangan bersumber dari riwayat Git dan catatan kerja; hanya konsep dan nama modul yang dicantumkan.
-
-\subsubsection*{Marketplace B2B dan Marketplace POS}
 \begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
-    \item \textbf{Kirim struk dan faktur lewat WhatsApp (POS, Task \#18275 --- QA Pass Production, 3 poin, 25 September--2 Oktober 2026)}: tombol kirim struk dan \textit{invoice} ditambahkan, lalu dipindahkan ke dalam \textit{modal} cetak struk (2--5 Oktober 2026).
-    \item \textbf{\textit{Checkout} B2B}: \textit{store checkout} dibuat persisten dan batas waktu pembayaran ditambahkan (12 Oktober 2026).
+    \item \textbf{Navigasi dan halaman Badan Usaha} \\
+          Rute halaman dipusatkan, modul navigasi dipecah per \textit{environment}, dan halaman daftar cabang, tambah/ubah cabang, pengaturan cabang, serta integrasi BPJS dibuat sebagai awal modul Badan Usaha (7 Oktober 2026), lalu dipindahkan ke repositori SIM BU pada 12 Oktober 2026.
+    \item \textbf{Cabang dan alamat bisnis} (19--23 Oktober 2026) \\
+          Halaman daftar cabang memakai DataView; formulir tambah dan ubah cabang digabung menjadi satu modul \texttt{branch-form} dengan parameter tipe; alamat bisnis dibagi menjadi beberapa bagian formulir.
+    \item \textbf{Komponen bersama} \\
+          \textit{RemoteSelect} (pilihan dari API), pemilih lokasi berbasis peta Leaflet, dan skema \textit{zod} bersama; semua nama berkas diseragamkan ke \textit{kebab-case}.
+    \item \textbf{Jembatan dengan Flutter} (21 Oktober 2026) \\
+          \textit{Hook} navigasi ke Flutter, sinkronisasi judul halaman, dan pengambilan identitas pengguna dari \textit{cookie}.
+    \item \textbf{Unggah logo dan stempel} (3 November--1 Desember 2026, Task \#20401) \\
+          Berkas diunggah lewat \textit{presigned URL} dengan fitur potong (\textit{crop}), pratinjau, dan penggantian; logika unggah dijadikan \textit{hook} \texttt{useUploadFile} dan modal potong gambar dipakai bersama.
+    \item \textbf{Autentikasi} \\
+          Penyisipan \textit{header} \texttt{Authorization} dari \textit{cookie}, penjagaan halaman terhadap \textit{token} yang hilang atau kedaluwarsa, serta pemberitahuan ke Flutter. Pada 4 Desember 2026 fitur login dipindahkan ke aplikasi \textit{core} (Subbab~\ref{sec:core-fe}).
+    \item \textbf{Integrasi SATUSEHAT dan BPJS} (16--17 November 2026) \\
+          Formulir kredensial per cabang terhubung ke API integrasi, dengan data terisi otomatis dari API dan status integrasi yang dibaca ulang.
+    \item \textbf{Pengaturan cabang} (26 November--1 Desember 2026) \\
+          Disesuaikan dengan API \textit{core} terbaru, termasuk stempel, pengguna \textit{refund}, dan penyembunyian beberapa pengaturan.
 \end{itemize}
 
-\subsubsection*{Stock Management dan Dashboard Transaksi}
-\begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
-    \item \textbf{Navigasi dan halaman Badan Usaha}: rute halaman dipusatkan, modul navigasi dipecah per \textit{environment}, dan halaman daftar cabang, tambah/ubah cabang, pengaturan cabang, serta integrasi BPJS dibuat sebagai awal modul Badan Usaha (7 Oktober 2026), lalu dipindahkan ke repositori SIM BU pada 12 Oktober 2026.
-    \item \textbf{Penyeragaman autentikasi}: parameter \texttt{user\_id} dihapus dari layanan stok, penjualan, penerimaan, dan opname karena identitas pengguna kini diambil dari \textit{token} (2 November 2026).
-    \item \textbf{Dashboard Transaksi (\#19042)}: tombol unduh laporan penjualan faskes ditambahkan.
-    \item \textbf{Daftar cabang lewat \textit{iframe} (\#18639, \#18922)}: halaman daftar cabang React ditampilkan di Toraja melalui \textit{iframe}, dengan judul \textit{navbar} dan tombol kembali yang disinkronkan dengan halaman React.
-\end{itemize}
+\subsubsection{Task OpenProject Terkait}
 
-\subsubsection*{SIM Badan Usaha (SIM BU FE)}
-Repositori ini dimulai pada 12 Oktober 2026 dari kerangka proyek Stock Management dan menjadi pekerjaan utama selama Oktober--Desember.
-\begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
-    \item \textbf{Cabang dan alamat bisnis}: halaman daftar cabang memakai DataView; formulir tambah dan ubah cabang digabung menjadi satu modul \texttt{branch-form} dengan parameter tipe; alamat bisnis dibagi menjadi beberapa bagian formulir (19--23 Oktober 2026).
-    \item \textbf{Komponen bersama}: \textit{RemoteSelect} (pilihan dari API), pemilih lokasi berbasis peta Leaflet, dan skema \textit{zod} bersama; semua nama berkas diseragamkan ke \textit{kebab-case}.
-    \item \textbf{Jembatan dengan Flutter}: \textit{hook} navigasi ke Flutter, sinkronisasi judul halaman, dan pengambilan identitas pengguna dari \textit{cookie} (21 Oktober 2026).
-    \item \textbf{Unggah logo dan stempel}: berkas diunggah lewat \textit{presigned URL} dengan fitur potong (\textit{crop}), pratinjau, dan penggantian; logika unggah dijadikan \textit{hook} \texttt{useUploadFile} dan modal potong gambar dipakai bersama (3 November--1 Desember 2026, Task \#20401).
-    \item \textbf{Autentikasi}: penyisipan \textit{header} \texttt{Authorization} dari \textit{cookie}, penjagaan halaman terhadap \textit{token} yang hilang atau kedaluwarsa, serta pemberitahuan ke Flutter. Pada 4 Desember 2026 fitur login dipindahkan ke aplikasi \textit{core}.
-    \item \textbf{Integrasi SATUSEHAT dan BPJS}: formulir kredensial per cabang terhubung ke API integrasi, dengan data terisi otomatis dari API dan status integrasi yang dibaca ulang (16--17 November 2026).
-    \item \textbf{Pengaturan cabang}: disesuaikan dengan API \textit{core} terbaru, termasuk stempel, pengguna \textit{refund}, dan penyembunyian beberapa pengaturan (26 November--1 Desember 2026).
-\end{itemize}
-Task OpenProject yang terkait (semua berstatus Staging Deployed kecuali disebut lain):
+Semua berstatus Staging Deployed kecuali disebut lain.
 \begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
     \item \textit{Rework Daftar Faskes BU}, tahap UI: Tambah Faskes (\#18666, 3 poin), Daftar Faskes (\#18720, 1 poin), Faskes Setting (\#18838, 2 poin), Edit Faskes (\#18890, 3 poin), dan satu task lanjutan (\#18896, 5 poin, IT Completed), 5--12 Oktober 2026.
     \item Inisialisasi repositori SIM HealthyOne BU FE (\#18975, 1 poin, 12 Oktober 2026).
@@ -1041,18 +902,44 @@ Task OpenProject yang terkait (semua berstatus Staging Deployed kecuali disebut 
     \item Penanganan Pengaturan Stempel (\#20401, 2 poin) dan \textit{Adjustment} FE Setting BU (\#20451, 1 poin), 1 Desember 2026.
 \end{itemize}
 
-\subsubsection*{Aplikasi Core (Core-FE)}
-Aplikasi Next.js 16 dengan tema Mantine ini dimulai pada 24 November 2026 sebagai pintu masuk tunggal bagi seluruh modul HealthyOne.
-\begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
-    \item \textbf{Autentikasi}: tahap awal berupa formulir \textit{token} untuk pengembangan, lalu login dengan \textit{username} dan \textit{password} sementara hingga Keycloak tersambung (2 Desember 2026). Pada 4 Desember 2026 login, pendaftaran, dan pengaturan ulang kata sandi diselaraskan dengan layanan autentikasi \textit{izmo}, ditambah pemilihan faskes dan akun turunan (\textit{subaccount}).
-    \item \textbf{Halaman \textit{landing}}: dirancang ulang dengan \textit{header} menempel, \textit{hero} bergulir, dan \textit{footer} (2--3 Desember 2026).
-    \item \textbf{Beranda berbasis izin}: kartu menu ditampilkan sesuai izin (\textit{permission}) pengguna (4 Desember 2026).
-    \item \textbf{Perilaku di dalam \textit{iframe}}: halaman \textit{core} menunggu \texttt{INIT\_COOKIE} dari Flutter sebelum ditampilkan, dan selalu memakai \textit{token} dari Flutter.
-\end{itemize}
-Task OpenProject yang terkait: induk SIM HealthyOne Core FE (\#19964, \textit{IT On Progress}), \textit{Init Stack Module FE} (\#20032, 8 poin, IT Completed), \textit{Hero Page} (\#20215, 5 poin), Rework Register (\#20262, 2 poin) dan Rework Login (\#20264, 2 poin) sisi \textit{front-end}, Rework Beranda HealthyOne (\#20265, 2 poin, IT Completed), serta pasangan sisi \textit{back-end} Register dan Login (\#20263, \#20267, masih berjalan). Integrasi Stock FE ke judul halaman Flutter (\#20030) juga masih berjalan.
+\subsection{Aplikasi Core dan Kerangka Aplikasi}
+\label{sec:core-fe}
 
-\subsubsection*{Kerangka Aplikasi (\textit{App Shell}) dan Multi-Zones}
-Tim membutuhkan satu tampilan yang menyatukan banyak repositori \textit{front-end} tanpa \textit{iframe} yang lambat. Opsi \textit{Module Federation} dicoba pada 24 November dan ditinggalkan pada 1 Desember 2026, karena arahan tim memilih fitur resmi Next.js yaitu \textit{Multi-Zones}. Pada 4 Desember 2026 \textit{header} dan menu dijadikan satu skrip yang dibangun dengan esbuild, sehingga \textit{core} dan setiap zona memuat tampilan yang sama tanpa paket tambahan. Pekerjaan ini tercatat sebagai \textit{Scaffold/Arsitektur untuk Micro Front End} (\#20372, 4 poin, 27 November--3 Desember 2026, Staging Deployed); penyelarasan zona repositori BU dan Stock Management (\#20690) baru terjadwal dan belum dikerjakan.
+\subsubsection{Aplikasi Core (Core-FE)}
+
+Aplikasi Next.js 16 dengan tema Mantine ini dimulai pada 24 November 2026
+sebagai pintu masuk tunggal bagi seluruh modul HealthyOne.
+\begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
+    \item \textbf{Autentikasi} \\
+          Tahap awal berupa formulir \textit{token} untuk pengembangan, lalu login dengan \textit{username} dan \textit{password} sementara hingga Keycloak tersambung (2 Desember 2026). Pada 4 Desember 2026 login, pendaftaran, dan pengaturan ulang kata sandi diselaraskan dengan layanan autentikasi \textit{izmo}, ditambah pemilihan faskes dan akun turunan (\textit{subaccount}).
+    \item \textbf{Halaman \textit{landing}} (2--3 Desember 2026) \\
+          Dirancang ulang dengan \textit{header} menempel, \textit{hero} bergulir, dan \textit{footer}.
+    \item \textbf{Beranda berbasis izin} (4 Desember 2026) \\
+          Kartu menu ditampilkan sesuai izin (\textit{permission}) pengguna.
+    \item \textbf{Perilaku di dalam \textit{iframe}} \\
+          Halaman \textit{core} menunggu \texttt{INIT\_COOKIE} dari Flutter sebelum ditampilkan, dan selalu memakai \textit{token} dari Flutter.
+\end{itemize}
+
+Task OpenProject yang terkait: induk SIM HealthyOne Core FE (\#19964,
+\textit{IT On Progress}), \textit{Init Stack Module FE} (\#20032, 8 poin, IT
+Completed), \textit{Hero Page} (\#20215, 5 poin), Rework Register (\#20262, 2
+poin) dan Rework Login (\#20264, 2 poin) sisi \textit{front-end}, Rework Beranda
+HealthyOne (\#20265, 2 poin, IT Completed), serta pasangan sisi \textit{back-end}
+Register dan Login (\#20263, \#20267, masih berjalan). Integrasi Stock FE ke
+judul halaman Flutter (\#20030) juga masih berjalan.
+
+\subsubsection{Kerangka Aplikasi (\textit{App Shell}) dan Multi-Zones}
+
+Tim membutuhkan satu tampilan yang menyatukan banyak repositori
+\textit{front-end} tanpa \textit{iframe} yang lambat. Opsi \textit{Module
+Federation} dicoba pada 24 November dan ditinggalkan pada 1 Desember 2026,
+karena arahan tim memilih fitur resmi Next.js yaitu \textit{Multi-Zones}. Pada 4
+Desember 2026 \textit{header} dan menu dijadikan satu skrip yang dibangun dengan
+esbuild, sehingga \textit{core} dan setiap zona memuat tampilan yang sama tanpa
+paket tambahan. Pekerjaan ini tercatat sebagai \textit{Scaffold/Arsitektur untuk
+Micro Front End} (\#20372, 4 poin, 27 November--3 Desember 2026, Staging
+Deployed); penyelarasan zona repositori BU dan Stock Management (\#20690) baru
+terjadwal dan belum dikerjakan.
 
 \begin{figure}[H]
     \centering
@@ -1077,13 +964,21 @@ Tim membutuhkan satu tampilan yang menyatukan banyak repositori \textit{front-en
 % TODO screenshot (diambil lewat browser): SIM BU daftar cabang, core-fe landing, core-fe home
 
 \subsection{Perkiraan Pekerjaan yang Akan Dilanjutkan}
+\label{sec:perkiraan}
 
-Perkiraan pekerjaan yang ditulis pada laporan interim (per awal Juli 2026) --- yaitu penyelesaian \textit{alignment} Perpindahan Stok (\textit{Transfer Stock}, Task \#15410) beserta penanganan kolom yang dicentang (\textit{checked columns}) dan baris total penjualan pada \textit{DataView}, penyempurnaan \textit{modal editable table} pemilihan produk, serta penataan ulang (\textit{routing}) React --- telah dikerjakan pada periode Juli--Agustus 2026 (lihat Subbab 3.4.7 di atas untuk daftar task terkait, sebagian besar narasinya masih perlu diisi).
+Perkiraan pekerjaan pada laporan interim sebelumnya, yaitu penyelesaian
+\textit{alignment} Perpindahan Stok (Task \#15410), penanganan kolom yang
+dicentang dan baris total pada \textit{DataView}, penyempurnaan \textit{modal
+editable table} pemilihan produk, serta penataan ulang \textit{routing} React,
+telah dikerjakan pada periode Juli--Agustus 2026 (Subbab~\ref{sec:stock-management}
+dan Subbab~\ref{sec:komponen-react}).
 
-Di sisi Flutter, masih ada potensi perbaikan lanjutan terkait konsistensi
-sistem SDUI menggunakan Toraja.
-
-Pada sisa periode magang (hingga 11 Januari 2027), pekerjaan yang direncanakan adalah menyambungkan login ke Keycloak, memasang pembatasan menu berdasarkan peran (RBAC) pada \textit{shell}, menambahkan zona repositori lain ke \textit{core}, serta perbaikan dan penambahan fitur di modul HealthyOne yang sudah ada.
+Pada sisa periode magang (hingga 11 Januari 2027), pekerjaan yang direncanakan
+adalah menyambungkan login ke Keycloak, memasang pembatasan menu berdasarkan
+peran (RBAC) pada \textit{shell}, menambahkan zona repositori lain ke
+\textit{core}, serta perbaikan dan penambahan fitur di modul HealthyOne yang
+sudah ada. Di sisi Flutter, masih ada potensi perbaikan lanjutan terkait
+konsistensi sistem SDUI menggunakan Toraja.
 
 Project Manager juga telah menyampaikan rencana pengembangan proyek baru
 bernama \textbf{Principal Suite}. Informasi terkait proyek ini masih bersifat

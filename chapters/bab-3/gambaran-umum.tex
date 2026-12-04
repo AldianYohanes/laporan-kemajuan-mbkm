@@ -1,11 +1,13 @@
 \section{Gambaran Umum Sistem Kerja Magang}
+\label{sec:gambaran-umum}
 Selama pelaksanaan magang di PT Inti Utama Solusindo, terdapat beberapa sistem
 dan alat kerja yang digunakan sehari-hari. Bagian ini menjelaskan alur kerja
-secara umum, mulai dari orientasi awal hingga mekanisme pengelolaan tugas dan
-evaluasi kinerja, serta menjelaskan pekerjaan yang dikerjakan selama periode 12
-Januari -- 4 Desember 2026.
+secara umum, mulai dari orientasi awal hingga mekanisme pengelolaan tugas,
+pengelolaan \textit{source code}, pencatatan kehadiran, dan evaluasi kinerja
+selama periode pelaporan 12 Januari -- 4 Desember 2026.
 
 \subsection{Orientasi Karyawan Baru}
+\label{sec:okb}
 Hari pertama magang diisi dengan kegiatan Orientasi Karyawan Baru (OKB) yang
 dilaksanakan di Ruang Meeting, Gedung \textit{Head Office} (HO) bersama
 karyawan baru lainnya. Orientasi ini mencakup pengenalan budaya kerja, aturan,
@@ -14,7 +16,8 @@ aktivasi akun GitLab dan OpenProject, serta proses \textit{cloning} repositori
 perusahaan untuk mempersiapkan \textit{tools} yang diperlukan untuk memulai
 pekerjaan.
 
-\subsection{Pengenalan Produk dan Environment}
+\subsection{Pengenalan Produk dan \textit{Environment}}
+\label{sec:produk-environment}
 Dalam proses pengenalan, dijelaskan bahwa saat ini PT Inti Utama Solusindo
 sedang gencar melakukan \textit{development} untuk dua aplikasi yang berada
 dalam ekosistem Hospinet, yaitu HealthyOne dan Canvasser.
@@ -28,7 +31,7 @@ dalam ekosistem Hospinet, yaitu HealthyOne dan Canvasser.
 Pada tahap awal, diberikan akses versi \textit{development} dari aplikasi
 tersebut untuk memahami alur fitur, struktur halaman, dan perilaku antarmuka
 sebelum masuk ke tahap lebih lanjut. \textit{Environment staging} digunakan
-sebagai tempat pengujian sebelum perubahan/fitur baru dipromosikan ke
+sebagai tempat pengujian sebelum perubahan atau fitur baru dipromosikan ke
 \textit{environment production}.
 
 \begin{figure}[H]
@@ -37,21 +40,28 @@ sebagai tempat pengujian sebelum perubahan/fitur baru dipromosikan ke
       \caption{Tampilan Beranda Canvasser}
 \end{figure}
 
-\newpage
 \subsection{OpenProject}
+\label{sec:openproject}
 Dalam pengelolaan tugas dan proyek, PT Inti Utama Solusindo menggunakan
-OpenProject sebagai platform utama. OpenProject merupakan aplikasi open-source
-project management yang mendukung pencatatan, distribusi, pemantauan, dan
-evaluasi tugas secara terpusat. Melalui platform ini, mentor dapat memberikan
-tugas secara langsung kepada assignee yang bertanggung jawab mengerjakan
-pekerjaan tersebut. Apabila tidak terdapat tugas yang secara langsung
-diberikan, dapat mengambil tugas yang masih terbuka dan belum memiliki
-assignee, sehingga produktivitas kerja tetap terjaga.
+OpenProject sebagai platform utama. OpenProject merupakan aplikasi
+\textit{open-source project management} yang mendukung pencatatan, distribusi,
+pemantauan, dan evaluasi tugas secara terpusat. Melalui platform ini, mentor
+dapat memberikan tugas secara langsung kepada \textit{assignee} yang
+bertanggung jawab mengerjakan pekerjaan tersebut. Apabila tidak terdapat tugas
+yang secara langsung diberikan, peserta magang dapat mengambil tugas yang masih
+terbuka dan belum memiliki \textit{assignee}, sehingga produktivitas kerja
+tetap terjaga.
 
 \begin{figure}[H]
       \centering
       \includegraphics[width=4cm]{logo-openproject.png}
       \caption{Logo OpenProject}
+\end{figure}
+
+\begin{figure}[H]
+      \centering
+      \includegraphics[width=9cm]{screen-openproject-taskassigned.png}
+      \caption{Tampilan Daftar \textit{Task} yang Diberikan}
 \end{figure}
 
 Berikut ini adalah penjelasan mengenai alur pengerjaan tugas yang digunakan
@@ -97,48 +107,52 @@ dalam OpenProject:
 \end{enumerate}
 
 \subsection{Sistem KPI}
+\label{sec:kpi}
 Untuk mendukung pengukuran produktivitas kerja, perusahaan menerapkan sistem
-Key Performance Indicator (KPI) berbasis poin pada setiap task. Bobot poin yang
-diberikan berkisar antara 1 hingga 8 poin pada task yang dikerjakan selama
-periode magang ini, tergantung pada tingkat kompleksitas dan beban kerja yang
-dibutuhkan. Dalam sistem ini, peserta magang ditargetkan untuk mencapai minimal
-35 poin per bulan, sedangkan karyawan memiliki target minimal 50 poin.
-Pencapaian KPI menjadi salah satu indikator evaluasi performa selama periode
-kerja. Apabila target minimum tidak tercapai, hal tersebut dapat memengaruhi
-penilaian kinerja magang. Sebaliknya, pencapaian yang melampaui target dapat
-dikonversikan ke dalam bentuk insentif tambahan sesuai kebijakan perusahaan.
+\textit{Key Performance Indicator} (KPI) berbasis poin pada setiap \textit{task}
+di OpenProject. Bobot poin yang diberikan berkisar antara 1 hingga 8 poin pada
+\textit{task} yang dikerjakan selama periode magang ini, tergantung pada tingkat
+kompleksitas dan beban kerja yang dibutuhkan. Dalam sistem ini, peserta magang
+ditargetkan untuk mencapai minimal 35 poin per bulan, sedangkan karyawan
+memiliki target minimal 50 poin. Pencapaian KPI menjadi salah satu indikator
+evaluasi performa selama periode kerja. Apabila target minimum tidak tercapai,
+hal tersebut dapat memengaruhi penilaian kinerja magang. Sebaliknya,
+pencapaian yang melampaui target dapat dikonversikan ke dalam bentuk insentif
+tambahan sesuai kebijakan perusahaan.
 
-\newpage
 Berdasarkan rekapitulasi poin pada OpenProject, pencapaian KPI selama periode
 magang menunjukkan perkembangan yang positif. Target minimum 35 poin per bulan
 telah berhasil dipenuhi sejak awal periode magang. Pada bulan-bulan terakhir,
-seiring meningkatnya volume dan kompleksitas task yang dikerjakan, pencapaian
-poin bahkan melampaui target yang ditetapkan secara konsisten. Beberapa poin
-dari task yang diselesaikan di akhir periode masih dalam proses validasi oleh
-mentor pada saat laporan ini disusun.
+seiring meningkatnya volume dan kompleksitas \textit{task} yang dikerjakan,
+pencapaian poin bahkan melampaui target yang ditetapkan secara konsisten.
+Beberapa poin dari \textit{task} yang diselesaikan di akhir periode masih dalam
+proses validasi oleh mentor pada saat laporan ini disusun.
 
 \subsection{GitLab}
-Selain OpenProject, perusahaan menggunakan GitLab untuk manajemen repository
-dan kolaborasi pengembangan source code. GitLab berfungsi sebagai tempat
-penyimpanan code, pengelolaan branch, dokumentasi perubahan, serta pengajuan
-merge request.
+\label{sec:gitlab}
+Selain OpenProject, perusahaan menggunakan GitLab untuk manajemen
+\textit{repository} dan kolaborasi pengembangan \textit{source code}. GitLab
+berfungsi sebagai tempat penyimpanan \textit{code}, pengelolaan \textit{branch},
+dokumentasi perubahan, serta pengajuan \textit{merge request}.
+
 \begin{figure}[H]
       \centering
       \includegraphics[width=4cm]{logo-gitlab.png}
       \caption{Logo GitLab}
 \end{figure}
 
-Setelah suatu task selesai dikerjakan, dilakukan \textit{push} perubahan ke
-branch terkait, kemudian mengajukan \textit{merge request} agar \textit{code}
-dapat ditinjau sebelum digabungkan ke \textit{branch} utama (\textit{master}).
-Proses ini membantu menjaga konsistensi, keamanan, dan kualitas \textit{code}.
+Setelah suatu \textit{task} selesai dikerjakan, dilakukan \textit{push}
+perubahan ke \textit{branch} terkait, kemudian mengajukan \textit{merge
+request} agar \textit{code} dapat ditinjau sebelum digabungkan ke
+\textit{branch} utama (\textit{master}). Proses ini membantu menjaga
+konsistensi, keamanan, dan kualitas \textit{code}.
+
 \begin{figure}[H]
       \centering
       \includegraphics[width=10cm]{screen-gitlab-mr.png}
       \caption{Tampilan Menu \textit{Merge Request} di GitLab}
 \end{figure}
 
-\newpage
 Selama periode magang, perubahan \textit{code} dilakukan pada beberapa
 \textit{repository}, yaitu \textit{healthcare-intelligence-app} dan
 \textit{healthcare-intelligence-appv2} (Flutter, HealthyOne mobile),
@@ -148,13 +162,19 @@ Marketplace B2B), \textit{healthcare-intelligence} (Canvasser),
 \textit{healthcare-productdetection}, \textit{packages}, dan
 \textit{psychotest-management-app}.
 
+\subsection{SIPP}
+\label{sec:sipp}
+Rekap kehadiran dan jam kerja (lihat Subbab \ref{sec:kondisi-fungsi}) dipantau
+melalui portal Sistem Informasi Pelaporan Perusahaan (SIPP).
+
 \begin{figure}[H]
       \centering
-      \includegraphics[width=9cm]{screen-openproject-taskassigned.png}
-      \caption{Tampilan Daftar \textit{Task} yang Diberikan}
+      \includegraphics[width=7.5cm]{screen-sipp-main.png}
+      \caption{Dashboard SIPP Karyawan Pharos}
 \end{figure}
 
 \subsection{\textit{Objective Alignment}}
+\label{sec:objective-alignment}
 Sebagai bagian dari penyesuaian terhadap sistem kerja perusahaan, diikuti
 kegiatan \textit{Objective Alignment} yang dilaksanakan pada 4 Maret 2026 pukul
 16.00--17.30 WIB di Ruang Auditorium.
@@ -165,9 +185,8 @@ kegiatan \textit{Objective Alignment} yang dilaksanakan pada 4 Maret 2026 pukul
       \caption{Kegiatan \textit{Objective Alignment}}
 \end{figure}
 
-\newpage
-Kegiatan ini bertujuan untuk
-menyelaraskan pemahaman seluruh anggota tim terhadap target kerja, prioritas
-pengembangan, serta arah pencapaian yang ingin diwujudkan oleh divisi terkait. Kegiatan ini memberikan pemahaman bahwa
+Kegiatan ini bertujuan menyelaraskan pemahaman seluruh anggota tim terhadap
+target kerja, prioritas pengembangan, serta arah pencapaian yang ingin
+diwujudkan oleh divisi terkait. Kegiatan ini juga memberikan pemahaman bahwa
 pengembangan aplikasi tidak hanya berfokus pada aspek teknis, tetapi juga harus
 sejalan dengan kebutuhan bisnis dan tujuan perusahaan.
