@@ -39,6 +39,15 @@ sehari-hari. Teknologi-teknologi tersebut dapat dikelompokkan sebagai berikut:
                         digunakan untuk membuat dan menyesuaikan \textit{endpoint} API yang
                         menghubungkan antarmuka React dengan database seiring dengan berkembangnya
                         peran menjadi \textit{Full-Stack Developer}.
+
+                  \item \textbf{Next.js 16, Multi-Zones, dan Module Federation}
+
+                        Mulai Oktober 2026, aplikasi baru SIM Badan Usaha dan aplikasi
+                        \textit{core} dibangun dengan Next.js 16 dan Mantine. Untuk menyatukan
+                        beberapa repositori \textit{front-end} dalam satu domain, dilakukan percobaan
+                        \textit{Module Federation} (November 2026) sebelum tim memilih fitur resmi
+                        Next.js, yaitu \textit{Multi-Zones}, pada 1 Desember 2026. Header dan menu
+                        bersama dibangun sebagai satu skrip dengan esbuild.
             \end{enumerate}
 
       \item \textbf{\textit{Library} dan \textit{tools} pendukung}
@@ -51,7 +60,10 @@ sehari-hari. Teknologi-teknologi tersebut dapat dikelompokkan sebagai berikut:
             interaktif \cite{aggrid_docs}. Pada sisi arsitektur aplikasi, digunakan lapisan
             \textit{services}, \textit{hooks}, \textit{mapper}, \textit{helper}, dan
             \textit{utils} untuk mendukung pengelolaan \textit{state} serta komunikasi API
-            dengan Toraja.
+            dengan Toraja. Sejak Oktober 2026 ditambahkan Mantine Form dan \textit{zod}
+            untuk pengelolaan dan validasi formulir, SWR untuk pengambilan data, Leaflet
+            untuk pemilih lokasi pada peta, serta \textit{presigned URL} untuk unggah
+            berkas ke penyimpanan awan.
 
       \item \textbf{Perangkat kolaborasi dan produktivitas}
 
