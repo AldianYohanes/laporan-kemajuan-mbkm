@@ -4,6 +4,10 @@
 \input{logbook/top.tex}
 \begin{logtable}
 
+    % =============================================================
+    % Minggu Ke-30 (3 Agustus -- 7 Agustus 2026)
+    % =============================================================
+
     \logentry{1.}
     {
         Senin \linebreak 3 Agu 2026 \linebreak
@@ -73,10 +77,13 @@
         \end{loglist}
     }{
         \begin{logwork}
-            \item (\#15406) Pekerjaan refactor Stock Management V2 masih berjalan dan belum di-\textit{commit} karena belum selesai pada hari ini
-            \item (\#16100) Pekerjaan \textit{alignment} Marketplace B2B masih berjalan dan belum di-\textit{commit} karena belum selesai pada hari ini
+            \item (\#15177, \#15406, \#16100) Melanjutkan pengerjaan; pekerjaan belum selesai sehingga belum di-\textit{commit}
         \end{logwork}
     }
+
+    % =============================================================
+    % Minggu Ke-31 (10 Agustus -- 14 Agustus 2026)
+    % =============================================================
 
     \logentry{6.}
     {
@@ -89,8 +96,7 @@
         \end{loglist}
     }{
         \begin{logwork}
-            \item (\#16907) Mengerjakan revisi 10/08/2026 yang masih berjalan dan belum di-\textit{commit} karena belum selesai pada hari ini
-            \item (\#15406 \& \#16100) Pekerjaan refactor Stock Management V2 dan \textit{alignment} Marketplace B2B masih berjalan
+            \item (\#16907, \#15406, \#16100) Melanjutkan pengerjaan; pekerjaan belum selesai sehingga belum di-\textit{commit}
         \end{logwork}
     }
 
@@ -142,6 +148,10 @@
         Jumat \linebreak 14 Agu 2026
     }{IZIN/CUTI TIDAK DIBAYAR.}{}
 
+    % =============================================================
+    % Minggu Ke-32 (17 Agustus -- 21 Agustus 2026)
+    % =============================================================
+
     \logentry{11.}
     {
         Senin \linebreak 17 Agu 2026
@@ -184,12 +194,12 @@
         \end{loglist}
     }{
         \begin{logwork}
-            \item (\#17180) Menambahkan filter cabang (BPI) pada halaman Stok Opname, Riwayat Stok, List Belanja (\textit{offline}), dan Penerimaan Stok, serta pada daftar item cabang
-            \item (\#17189) Mengganti kolom \textit{checkbox} bawaan AG Grid dengan kolom buatan sendiri, lalu menyinkronkan logika baris terpilih dan memperbaiki ukurannya
+            \item (\#17180) Menambahkan filter cabang (BPI) pada halaman Stok Opname, Riwayat Stok, List Belanja (\textit{offline}), Penerimaan Stok, dan daftar item cabang
+            \item (\#17189) Mengganti kolom \textit{checkbox} bawaan AG Grid dengan kolom buatan sendiri dan menyinkronkan logika baris terpilih
             \item (\#17216) Menukar penempatan menu Stok Opname dan Riwayat Stok pada Stock Management dan Healthcare Intelligence
-            \item Memperbaiki berbagai butir revisi pengujian: pemilihan semua teks (\textit{ctrl+a}) pada Stok Opname, \textit{routing} Stok Opname produk lainnya, perataan kolom, urutan nomor penerimaan, urutan tanggal kedaluwarsa, dan penyembunyian pengurutan
+            \item Memperbaiki butir revisi pengujian pada Stok Opname dan Riwayat Stok, antara lain pemilihan semua teks (\textit{ctrl+a}), \textit{routing} produk lainnya, perataan kolom, serta urutan nomor penerimaan dan tanggal kedaluwarsa
             \item Menambahkan nama satuan jual pada kolom Pergerakan Stok, memperbaiki \textit{race condition} pada \textit{CardItem}, dan menambahkan pengaman untuk jumlah pesanan kosong pada Detail Penerimaan
-            \item Menyaring distributor utama berdasarkan cabang dan membatasi diskon maksimal pada halaman Tambah Pesanan; menambahkan parameter \texttt{user\_id} pada halaman Penjualan
+            \item Menyaring distributor utama berdasarkan cabang dan membatasi diskon maksimal pada Tambah Pesanan, serta menambahkan parameter \texttt{user\_id} pada halaman Penjualan
         \end{logwork}
     }
 
@@ -206,14 +216,18 @@
     }{
         \begin{logwork}
             \item (\#17268) Menangani penambahan produk di luar pesanan (PO) dan input barang yang belum diterima pada halaman Tambah Pesanan
-            \item (\#17269) Menonaktifkan PPN dan termin pembayaran setelah penerimaan pertama, menangani kuantitas nol serta selisih kuantitas negatif, dan memperbaiki perhitungan ringkasan pada Detail Rincian
-            \item Mengubah penerimaan lanjutan agar memakai data baca-saja dari penerimaan pertama, menonaktifkan baris yang sudah diterima sesuai pesanan, dan menyinkronkan \textit{disabled row} pada \textit{DataView}
-            \item Mewajibkan nomor invoice, tanggal invoice, dan tanggal penerimaan, serta menyeragamkan ukuran huruf
-            \item (\#17216) Mengalihkan pengguna ke Riwayat Stok setelah konfirmasi Stok Opname, menambahkan filter produk yang dapat dimasukkan ke item distributor, dan menyembunyikan harga beli satuan terkecil serta Laporan Pembelian Distributor sementara
-            \item Menambahkan \textit{navbar} khusus \textit{localhost} untuk mempermudah pengembangan, menyesuaikan parameter \texttt{branch\_type} pada halaman Penjualan dan List Belanja, memperbarui komponen bersama pada Marketplace B2B, serta menangani pengurutan kolom dari sisi \textit{server}
+            \item (\#17269) Menonaktifkan PPN dan termin pembayaran setelah penerimaan pertama, menangani kuantitas nol dan selisih kuantitas negatif, serta memperbaiki perhitungan ringkasan pada Detail Rincian
+            \item Mengubah penerimaan lanjutan agar memakai data baca-saja dari penerimaan pertama dan menonaktifkan baris yang sudah diterima
+            \item Mewajibkan nomor invoice, tanggal invoice, dan tanggal penerimaan
+            \item (\#17216) Mengalihkan pengguna ke Riwayat Stok setelah konfirmasi Stok Opname dan menambahkan filter produk pada item distributor; harga beli satuan terkecil dan Laporan Pembelian Distributor disembunyikan sementara
+            \item Menambahkan \textit{navbar} khusus \textit{localhost}, menyesuaikan parameter \texttt{branch\_type} pada halaman Penjualan dan List Belanja, menangani pengurutan kolom dari sisi \textit{server}, dan memperbarui komponen bersama pada Marketplace B2B
             \item Menggabungkan \textit{branch} \texttt{master} ke \textit{branch} \texttt{refactor-stock-management}
         \end{logwork}
     }
+
+    % =============================================================
+    % Minggu Ke-33 (24 Agustus -- 28 Agustus 2026)
+    % =============================================================
 
     \logentry{16.}
     {
@@ -289,6 +303,10 @@
         \end{logwork}
     }
 
+    % =============================================================
+    % Minggu Ke-34 (31 Agustus 2026)
+    % =============================================================
+
     \logentry{21.}
     {
         Senin \linebreak 31 Agu 2026 \linebreak
@@ -307,8 +325,9 @@
         \end{logwork}
     }
 
+    % =============================================================
     \logevaluate{Analisis dan Pembahasan}{
-        Pada awal bulan, pekerjaan masih berfokus pada refactor Stock Management V2
+        Pada awal bulan, pekerjaan masih berfokus pada \textit{refactor} Stock Management V2
         (Task \#15406): Task \#16683 (menambahkan item ke Distributor), \#16432
         (\textit{Quantity Picker}), dan \#16359 (revisi FE Stock Management) dilanjutkan,
         diikuti perombakan halaman Detail Belanja dan Tambah Pesanan. Pada 11--12 Agustus,
@@ -334,37 +353,35 @@
     \logevaluate{Capaian yang Telah Diselesaikan}{
         \begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
             \item Menyelesaikan Task \#15177 dan \#15410: \textit{alignment} \textit{endpoint}
-                  \textit{backend} untuk Riwayat Stok V2 dan Perpindahan Stok (status Pass
-                  Production).
+                  \textit{backend} untuk Riwayat Stok V2 dan Perpindahan Stok (QA Pass Production).
             \item Menyelesaikan Task \#16683 dan \#16428: penambahan item ke Distributor dan
-                  satuan terkecil pada Stok Opname (Pass Production).
+                  satuan terkecil pada Stok Opname (QA Pass Production).
             \item Menyelesaikan Task \#16943, \#17189, dan \#17192: peningkatan \textit{DataView}
                   (tombol kontrol, \textit{summary row}, \textit{checkbox}, kolom, pengurutan,
-                  dan detail).
+                  dan detail) (QA Pass Production).
             \item Menyelesaikan Task \#16907 dan \#17216: Revisi 10/08/2026 dan penyesuaian Stok
-                  Opname sesuai permintaan manajemen.
+                  Opname sesuai permintaan manajemen (QA Pass Production).
             \item Menyelesaikan Task \#17106, \#17137, dan \#17180: \textit{bugfix} penerimaan,
                   pesanan, dan perpindahan; penerimaan baru dari penerimaan sebagian; serta
-                  filter cabang.
-            \item Menyelesaikan Task \#16429, \#16432, dan \#16359 pada sisi pengembangan
-                  (revisi Riwayat Stok, \textit{Quantity Picker}, dan revisi FE Stock Management);
-                  ketiganya masih dalam pengujian di \textit{staging}.
-            \item Menyelesaikan Task \#17268, \#17269, \#17405, dan \#17437 pada sisi
-                  pengembangan; keempatnya sudah di-\textit{deploy} ke \textit{staging}.
+                  filter cabang (QA Pass Production).
+            \item Menyelesaikan Task \#15406, \#16429, \#16432, \#16359, \#17268, \#17269,
+                  \#17405, dan \#17437 pada sisi pengembangan (refactor Stock Management V2, kolom
+                  Pergerakan Stok, \textit{Quantity Picker}, revisi FE Stock Management, penerimaan
+                  di luar PO, PPN penerimaan sebagian, label Laporan Pembelian, dan validasi nomor
+                  telepon distributor).
         \end{itemize}
     }
 
     \logevaluate{Capaian yang Belum Diselesaikan}{
         \begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
-            \item Task \#16100 (\textit{Align} Marketplace B2B) --- status OpenProject: IT -
-                  On Progress; masih berlanjut ke September.
-            \item Task \#15406 (Refactor Stock Management V2) --- status OpenProject: IT -
-                  Completed - Not Deployed.
+            \item Task \#16100 (\textit{Align} Marketplace B2B) masih berjalan dan dilanjutkan
+                  hingga 11 September; per 4 Desember 2026 berstatus IT Completed - Not Deployed.
             \item Task \#16359 (revisi FE Stock Management), \#16429 (kolom Pergerakan Stok),
-                  dan \#16432 (\textit{Quantity Picker}) --- status OpenProject: QA - In Testing
-                  Staging.
-            \item Task \#17268, \#17269, \#17405, dan \#17437 --- status OpenProject: Staging
-                  Deployed, menunggu proses pengujian dan rilis ke \textit{production}.
+                  dan \#16432 (\textit{Quantity Picker}) belum selesai pengujiannya; per 4 Desember
+                  2026 berstatus QA - In Testing Staging.
+            \item Task \#15406 (refactor Stock Management V2), \#17268, \#17269, \#17405, dan
+                  \#17437 sudah di-\textit{deploy} ke \textit{staging} (Staging Deployed) dan belum
+                  dirilis ke \textit{production}.
         \end{itemize}
     }
 
@@ -383,7 +400,7 @@
         Alur penerimaan disederhanakan dengan memakai satu halaman Tambah Pesanan untuk
         penerimaan dengan pesanan, dan data penerimaan pertama dijadikan baca-saja pada
         penerimaan lanjutan. Butir revisi dikerjakan satu per satu berdasarkan nomor daftar
-        revisi dan setiap perbaikan di-\textit{commit} terpisah agar mudah ditelusuri.
+        revisi, dan setiap perbaikan di-\textit{commit} terpisah agar mudah ditelusuri.
         \textit{Race condition} pada \textit{card item} diperbaiki langsung pada komponennya,
         dan logika baris terpilih disinkronkan dengan definisi kolom \textit{checkbox} yang
         baru.

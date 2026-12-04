@@ -4,6 +4,10 @@
 \input{logbook/top.tex}
 \begin{logtable}
 
+    % =============================================================
+    % Minggu Ke-34 (1 September -- 4 September 2026)
+    % =============================================================
+
     \logentry{1.}
     {
         Selasa \linebreak 1 Sep 2026 \linebreak
@@ -11,11 +15,11 @@
         WFO
     }{
         \begin{loglist}
-            \item Melanjutkan pengerjaan Task \#16100 (\textit{Align} Marketplace B2B)
+            \item Melanjutkan Task \#16100 (\textit{Align} Marketplace B2B)
         \end{loglist}
     }{
         \begin{logwork}
-            \item (\#16100) Melanjutkan pengerjaan \textit{alignment} Marketplace B2B; pekerjaan belum di-\textit{commit} karena belum selesai pada hari ini
+            \item (\#16100) Melanjutkan pengerjaan; pekerjaan belum selesai sehingga belum di-\textit{commit}
         \end{logwork}
     }
 
@@ -26,7 +30,7 @@
         WFO
     }{
         \begin{loglist}
-            \item Melanjutkan \textit{alignment} Marketplace B2B (Task \#16100)
+            \item Melanjutkan Task \#16100 (\textit{Align} Marketplace B2B)
         \end{loglist}
     }{
         \begin{logwork}
@@ -47,17 +51,21 @@
         WFO
     }{
         \begin{loglist}
-            \item Menyelesaikan Task \#17616: Menu Frekuensi Opname \& Rekomendasi Belanja (\textit{defecta}) pada Stock Management
-            \item Melanjutkan \textit{alignment} Marketplace B2B (Task \#16100 dan \#18860)
+            \item Menyelesaikan Task \#17616 (Menu Frekuensi Opname \& Rekomendasi Belanja/\textit{defecta})
+            \item Melanjutkan Task \#16100 dan \#18860 (\textit{Align} Marketplace B2B)
         \end{loglist}
     }{
         \begin{logwork}
-            \item (\#17616) Melakukan \textit{align} halaman konfigurasi \textit{defecta}, menghapus kolom \textit{quantity} dari skema dan halaman, serta menggabungkan \textit{branch} \texttt{master} ke \textit{branch} Task \#17616
+            \item (\#17616) Melakukan \textit{align} halaman konfigurasi \textit{defecta}, menghapus kolom \textit{quantity} dari skema dan halaman, serta menggabungkan \texttt{master} ke \textit{branch} Task \#17616
             \item (\#17616) Memperbaiki kesalahan penulisan URL pada fitur rekomendasi stok di repositori Healthcare Intelligence
             \item (\#18860) Mengubah tampilan detail produk dari \textit{drawer} menjadi halaman tersendiri
-            \item (\#16100) Merapikan struktur halaman \textit{commerce} dan komponen bersama, memperbaiki \textit{banner} dengan \textit{fallback} \texttt{projectId}, menyembunyikan bagian yang belum selesai, serta memperbarui paket dan memperbaiki \textit{build}
+            \item (\#16100) Merapikan halaman \textit{commerce} dan komponen bersama, memperbaiki \textit{banner} dengan \textit{fallback} \texttt{projectId}, serta menyembunyikan bagian yang belum selesai
         \end{logwork}
     }
+
+    % =============================================================
+    % Minggu Ke-35 (7 September -- 11 September 2026)
+    % =============================================================
 
     \logentry{5.}
     {
@@ -78,7 +86,7 @@
         \begin{logwork}
             \item (\#17581) Menangani nilai \textit{null} pada \texttt{sale\_unit\_name} di halaman Riwayat Stok
             \item (\#17620) Memperbaiki notifikasi \textit{toast} yang tidak tertutup otomatis
-            \item (\#16100) Mengoptimalkan tampilan \textit{mobile} halaman \textit{order}, merapikan penanganan data halaman \textit{cart}, mengaktifkan saluran pemesanan (\textit{order channel}), serta menambahkan fitur unduh dan lihat templat SP
+            \item (\#16100) Mengoptimalkan tampilan \textit{mobile} halaman \textit{order}, merapikan data halaman \textit{cart}, mengaktifkan saluran pemesanan, serta menambahkan unduh dan lihat templat SP
             \item (\#18856, \#18859) Membangun kerangka halaman tracking dan preorder
             \item (\#16100) Mengoptimalkan definisi kolom, \textit{grid} kategori, detail produk, dan \textit{modal} tambah ke \textit{cart}
             \item (\#17759) Memperbaiki \textit{scrolling} yang tersendat (\textit{jittering}) pada tampilan \textit{desktop}
@@ -117,8 +125,8 @@
         \end{loglist}
     }{
         \begin{logwork}
-            \item (\#16100) Melakukan \textit{align} templat, tanda tangan, dan unggah dokumen CCP SPP pada halaman \textit{cart}, memperbaiki penambahan item ke \textit{cart}, serta merapikan struktur halaman \textit{cart} dan perbaikan \textit{dataview} produk \textit{cashback}
-            \item (\#18856) Melengkapi detail pesanan pada halaman tracking, menambahkan lihat SP, detail pesanan belum dibayar, dan pembatalan pesanan, serta perbaikan UI/UX kecil
+            \item (\#16100) Melakukan \textit{align} templat, tanda tangan, dan unggah dokumen CCP SPP pada halaman \textit{cart}, memperbaiki penambahan item ke \textit{cart}, serta merapikan halaman \textit{cart} dan \textit{DataView} produk \textit{cashback}
+            \item (\#18856) Melengkapi detail pesanan pada halaman tracking: lihat SP, detail pesanan belum dibayar, dan pembatalan pesanan
             \item (\#16100) Memperbaiki penanganan lihat detail dan tambah ke \textit{cart} serta pemilihan \textit{batch} diskon pada produk \textit{flash sale}
             \item (\#16100) Menambahkan opsi \texttt{hasMore} pada \texttt{useLazyLoad} komponen \textit{DataView} dan membangun halaman penuh produk \textit{flash sale}, populer, dan rekomendasi
         \end{logwork}
@@ -135,11 +143,15 @@
         \end{loglist}
     }{
         \begin{logwork}
-            \item (\#16100) Merapikan \textit{modal} PDF dan \textit{modal} tanda tangan SP/SPP/CCP: \textit{scroll} dibatasi pada bagian isi saja, \textit{layout} dan \textit{styling} disesuaikan, serta tampilan \textit{mobile} dioptimalkan
+            \item (\#16100) Merapikan \textit{modal} PDF dan tanda tangan SP/SPP/CCP: \textit{scroll} dibatasi pada bagian isi, \textit{styling} disesuaikan, dan tampilan \textit{mobile} dioptimalkan
             \item (\#18853) Merapikan struktur halaman \textit{checkout} dan menyimpan data \textit{checkout store} secara persisten, termasuk batas waktu pembayaran
             \item (\#18855) Membangun dan melakukan \textit{align} halaman pembayaran (\textit{payment}), serta merapikan halaman \textit{cart}
         \end{logwork}
     }
+
+    % =============================================================
+    % Minggu Ke-36 (14 September -- 18 September 2026)
+    % =============================================================
 
     \logentry{10.}
     {
@@ -157,7 +169,7 @@
         \end{loglist}
     }{
         \begin{logwork}
-            \item (\#18036) Mengerjakan peningkatan keterbacaan tampilan produk; task ini selesai pada tanggal ini dan belum ada \textit{commit} yang tercatat pada repositori yang ditinjau
+            \item (\#18036) Mengerjakan peningkatan keterbacaan tampilan produk hingga selesai; belum ada \textit{commit} yang tercatat pada hari ini
         \end{logwork}
     }
 
@@ -168,7 +180,7 @@
         WFO
     }{
         \begin{loglist}
-            \item Memulai Task \#18008: \textit{refactor} \textit{services} dan \textit{hooks} pada Stock Management
+            \item Memulai Task \#18008 (\textit{refactor} \textit{services} dan \textit{hooks} Stock Management)
         \end{loglist}
     }{
         \begin{logwork}
@@ -188,15 +200,19 @@
         WFO
     }{
         \begin{loglist}
-            \item Melanjutkan Task \#18008: \textit{refactor} \textit{services} dan \textit{hooks} pada Stock Management
+            \item Melanjutkan Task \#18008 (\textit{refactor} \textit{services} dan \textit{hooks} Stock Management)
         \end{loglist}
     }{
         \begin{logwork}
-            \item (\#18008) Menggabungkan \textit{branch} \texttt{master} ke \textit{branch} \textit{refactor}, lalu merapikan struktur halaman konfigurasi \textit{defecta}, Riwayat Stok, dan List Belanja, termasuk skema dan \textit{hooks} yang lebih baik serta perbaikan logika \texttt{hasFilter}
+            \item (\#18008) Menggabungkan \texttt{master} ke \textit{branch} \textit{refactor}, lalu merapikan halaman konfigurasi \textit{defecta}, Riwayat Stok, dan List Belanja beserta skema, \textit{hooks}, dan logika \texttt{hasFilter}
             \item (\#18008) Menambahkan fungsi utilitas \texttt{formatTime}
-            \item (\#18008) Memperbaiki dependensi pada komponen \textit{layout} \textit{localhost} yang menyebabkan URL tidak diperbarui saat pindah halaman, serta mengoptimalkan tampilan \textit{mobile}
+            \item (\#18008) Memperbaiki dependensi pada \textit{layout} \textit{localhost} yang membuat URL tidak diperbarui saat pindah halaman, serta mengoptimalkan tampilan \textit{mobile}
         \end{logwork}
     }
+
+    % =============================================================
+    % Minggu Ke-37 (21 September -- 25 September 2026)
+    % =============================================================
 
     \logentry{15.}
     {
@@ -205,13 +221,13 @@
         WFO
     }{
         \begin{loglist}
-            \item Mengerjakan Task \#18152: tidak bisa tambah pesanan di Riwayat Belanja
+            \item Mengerjakan Task \#18152 (tidak bisa tambah pesanan di Riwayat Belanja)
             \item Melanjutkan Task \#18008 (\textit{refactor} \textit{services} dan \textit{hooks})
         \end{loglist}
     }{
         \begin{logwork}
             \item (\#18152) Menambahkan \textit{provider} produk pada halaman Tambah Pesanan
-            \item (\#18008) Menggabungkan \textit{branch} \texttt{hotfix} dan \texttt{master} ke \textit{branch} \textit{refactor}
+            \item (\#18008) Menggabungkan \texttt{hotfix} dan \texttt{master} ke \textit{branch} \textit{refactor}
         \end{logwork}
     }
 
@@ -229,9 +245,9 @@
         \begin{logwork}
             \item (\#18187) Menambahkan pilihan periode pada halaman konfigurasi \textit{defecta}
             \item (\#18188) Menambahkan ikon baru dan mengganti ikon halaman pada beranda di repositori aplikasi, Healthcare Intelligence, dan paket bersama, lalu memperbarui paket
-            \item (\#18008) Menggabungkan \textit{branch} \texttt{hotfix} ke \textit{branch} \textit{refactor}
+            \item (\#18008) Menggabungkan \texttt{hotfix} ke \textit{branch} \textit{refactor}
             \item Menambahkan \textit{base URL} Stock Management pada konfigurasi lingkungan \textit{production} dan \textit{staging}
-            \item (\#17554, \#18200) Melanjutkan pengerjaan; belum ada \textit{commit} pada hari ini
+            \item (\#17554, \#18200) Melanjutkan pengerjaan; pekerjaan belum selesai sehingga belum di-\textit{commit}
         \end{logwork}
     }
 
@@ -242,15 +258,15 @@
         WFO
     }{
         \begin{loglist}
-            \item Mengerjakan Task \#17554 (penanganan tinggi baris tetap pada \textit{modal}) dan \#18200 (validasi alasan pembatalan pesanan)
+            \item Melanjutkan Task \#17554 (tinggi baris tetap pada \textit{modal}) dan \#18200 (validasi alasan pembatalan pesanan)
             \item Memulai Task \#18216 (\textit{sorting} Item Faskes)
         \end{loglist}
     }{
         \begin{logwork}
             \item (\#18200) Menangani alasan pembatalan ``Lainnya'' agar wajib diisi, serta memperbaiki validasi \textit{modal} konfirmasi pembatalan pada List Belanja
-            \item (\#17554) Memperbaiki tinggi otomatis \texttt{CellContent} pada \textit{DataView}, meningkatkan performa, dan menambahkan \texttt{autoHeight} pada tabel tambah produk ke distributor di halaman Tambah Pesanan
+            \item (\#17554) Memperbaiki tinggi otomatis \texttt{CellContent} pada \textit{DataView} dan menambahkan \texttt{autoHeight} pada tabel tambah produk ke distributor di Tambah Pesanan
             \item Menangani \textit{search params} pada List Belanja secara lebih awal di sisi \textit{server}, memformat tanggal batas pembayaran, dan menangani nilai \textit{null} pada \texttt{bpip} di Riwayat Stok
-            \item Menggabungkan \textit{branch} \texttt{master} ke \textit{branch} \texttt{hotfix}
+            \item Menggabungkan \texttt{master} ke \textit{branch} \texttt{hotfix}
         \end{logwork}
     }
 
@@ -261,14 +277,14 @@
         WFO
     }{
         \begin{loglist}
-            \item Mengerjakan Task \#18216: \textit{Sorting} Item Faskes
+            \item Melanjutkan Task \#18216 (\textit{sorting} Item Faskes)
             \item Melanjutkan Task \#18242 (perbaikan format tanggal jatuh tempo)
         \end{loglist}
     }{
         \begin{logwork}
             \item (\#18216) Menambahkan fitur \textit{sorting} pada halaman Item Cabang, List Belanja, Pilih Nomor Lot, Receiving List, Riwayat Stok, dan Master Distributor
-            \item Merevisi redaksi teks serta menggabungkan \textit{branch} \texttt{master} dan \texttt{hotfix}
-            \item (\#18242) Melanjutkan pengerjaan; belum ada \textit{commit} yang tercatat
+            \item Merevisi redaksi teks serta menggabungkan \texttt{master} dan \texttt{hotfix} ke \textit{branch} terkait
+            \item (\#18242) Melanjutkan pengerjaan; pekerjaan belum selesai sehingga belum di-\textit{commit}
         \end{logwork}
     }
 
@@ -280,15 +296,19 @@
     }{
         \begin{loglist}
             \item Melanjutkan Task \#18216 (\textit{sorting} Item Faskes)
-            \item Melanjutkan Task \#18242 dan memulai Task \#18275 (Link WA untuk kirim \textit{file} invoice dan struk POS)
+            \item Melanjutkan Task \#18242 dan memulai Task \#18275 (Link WA untuk kirim \textit{file} invoice dan struk \textit{POS})
         \end{loglist}
     }{
         \begin{logwork}
-            \item (\#18216) Menambahkan beberapa mode \textit{sorting} pada komponen \textit{DataView} (satu kolom, kepala kolom, dan menu), serta memperbaiki \textit{sorting} melalui menu \textit{DataView} pada halaman Item Cabang
-            \item (\#18216) Menggabungkan \textit{branch} \texttt{master} ke \textit{branch} Task \#18216
-            \item (\#18242, \#18275) Melanjutkan pengerjaan; pekerjaan belum selesai dan belum di-\textit{commit} pada hari ini
+            \item (\#18216) Menambahkan mode \textit{sorting} pada \textit{DataView} (satu kolom, kepala kolom, dan menu) serta memperbaiki \textit{sorting} lewat menu pada halaman Item Cabang
+            \item (\#18216) Menggabungkan \texttt{master} ke \textit{branch} Task \#18216
+            \item (\#18242, \#18275) Melanjutkan pengerjaan; pekerjaan belum selesai sehingga belum di-\textit{commit}
         \end{logwork}
     }
+
+    % =============================================================
+    % Minggu Ke-38 (28 September -- 30 September 2026)
+    % =============================================================
 
     \logentry{20.}
     {
@@ -297,11 +317,12 @@
         WFO
     }{
         \begin{loglist}
-            \item (Izin 1/2 hari) Melanjutkan Task \#18275 (Link WA untuk kirim \textit{file} invoice dan struk POS)
+            \item (Izin 1/2 hari)
+            \item Melanjutkan Task \#18275 (Link WA untuk kirim \textit{file} invoice dan struk \textit{POS})
         \end{loglist}
     }{
         \begin{logwork}
-            \item (\#18275) Melanjutkan pengerjaan; pekerjaan belum selesai dan belum di-\textit{commit} pada hari ini
+            \item (\#18275) Melanjutkan pengerjaan; pekerjaan belum selesai sehingga belum di-\textit{commit}
         \end{logwork}
     }
 
@@ -315,8 +336,9 @@
         Rabu \linebreak 30 Sep 2026
     }{IZIN/CUTI TIDAK DIBAYAR.}{}
 
+    % =============================================================
     \logevaluate{Analisis dan Pembahasan}{
-        Pada awal bulan,pekerjaan berfokus pada Marketplace B2B (Task \#16100) yang dibangun
+        Pada awal bulan, pekerjaan berfokus pada Marketplace B2B (Task \#16100) yang dibangun
         dari awal: halaman beranda (\textit{commerce}), produk dan detail produk, \textit{cart},
         \textit{checkout}, pembayaran, profil, \textit{order}, tracking, dan preorder. Setiap
         halaman dibangun lalu disesuaikan (\textit{align}) dengan \textit{endpoint}
@@ -332,35 +354,43 @@
         \textit{services} dan \textit{hooks} Stock Management, yang berlanjut hingga 22
         September (halaman \textit{defecta}, Riwayat Stok, dan List Belanja).
 
-        Pada 17 sampai 30 September, pekerjaan beralih ke rangkaian perbaikan dan
+        Pada 21 sampai 28 September, pekerjaan beralih ke rangkaian perbaikan dan
         peningkatan Stock Management: Task \#18152 (Tambah Pesanan), \#18187 (pilihan
         periode \textit{defecta}), \#18188 (penggantian ikon beranda), \#18200 (validasi alasan
-        pembatalan pesanan), \#17554 (tinggi baris tetap pada \textit{DataView}), dan \#18216
-        (\textit{sorting} Item Faskes pada enam halaman beserta mode \textit{sorting}
-        \textit{DataView}). Task \#18242 dan \#18275 (Link WA untuk kirim \textit{file} invoice
-        dan struk POS) mulai dikerjakan namun belum selesai pada akhir bulan. Pada beberapa
-        hari kerja (1 dan 15 September, serta sebagian pengerjaan Task \#18242 dan \#18275),
-        tidak ada \textit{commit} karena pekerjaan belum selesai atau belum diunggah. Pada
-        17, 29, dan 30 September tidak ada kegiatan karena izin, dan 28 September izin
-        setengah hari.
+        pembatalan pesanan), \#17554 (tinggi baris tetap pada \textit{DataView}), \#18242
+        (format tanggal jatuh tempo), dan \#18216 (\textit{sorting} Item Faskes pada enam
+        halaman beserta mode \textit{sorting} \textit{DataView}). Task \#18275 (Link WA untuk
+        kirim \textit{file} invoice dan struk POS) mulai dikerjakan pada 25 September dan
+        selesai pada awal Oktober. Beberapa hari tanpa \textit{commit} merupakan hari
+        pekerjaan yang masih berjalan.
     }
 
     \logevaluate{Capaian yang Telah Diselesaikan}{
         \begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
-            \item Menyelesaikan Task \#17616: Menu Frekuensi Opname \& Rekomendasi Belanja (\textit{defecta}) pada React (2 poin).
-            \item Menyelesaikan Task \#17581 dan \#17620: penanganan data Riwayat Stok dan perbaikan notifikasi \textit{toast}.
-            \item Menyelesaikan Task \#18036: \textit{Improve products readability} (1 poin).
-            \item Menyelesaikan perbaikan pada Task \#18152, \#18187, dan \#18188 (Tambah Pesanan, \textit{defecta}, ikon beranda), serta Task \#17554 dan \#18242 (tinggi baris \textit{modal}, format tanggal jatuh tempo).
-            \item Menyelesaikan penambahan \textit{sorting} Item Faskes (Task \#18216) pada enam halaman Stock Management.
+            \item Menyelesaikan Task \#17616: Menu Frekuensi Opname \& Rekomendasi Belanja
+                  (\textit{defecta}) pada React (QA Pass Production).
+            \item Menyelesaikan Task \#17581 dan \#17620: penanganan data Riwayat Stok dan
+                  perbaikan notifikasi \textit{toast}.
+            \item Menyelesaikan Task \#18036 dan \#18008: \textit{improve products readability}
+                  serta \textit{refactor} \textit{services} dan \textit{hooks} Stock Management
+                  (Staging Deployed).
+            \item Menyelesaikan Task \#18152, \#18187, \#18188, \#17554, dan \#18242: perbaikan
+                  Tambah Pesanan, \textit{defecta}, ikon beranda, tinggi baris \textit{modal}, dan
+                  format tanggal jatuh tempo (QA Pass Production).
+            \item Menyelesaikan Task \#18216: \textit{sorting} Item Faskes pada enam halaman
+                  Stock Management (QA Pass Production).
         \end{itemize}
     }
 
     \logevaluate{Capaian yang Belum Diselesaikan}{
         \begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
-            \item Task \#16100 (\textit{Align} Marketplace B2B) selesai pada tahap IT Completed (11 September) dan belum dirilis ke \textit{production}.
-            \item Task \#18036 dan \#18008 (\textit{refactor} \textit{services} dan \textit{hooks} Stock Management) berstatus \textit{Staging Deployed} per 4 Desember 2026.
-            \item Task \#18275 (Link WA untuk kirim \textit{file} invoice dan struk POS) baru selesai pada 2 Oktober 2026.
-            \item Task \#18200 (validasi alasan pembatalan pesanan) belum dikerjakan; berstatus IT To Do di OpenProject.
+            \item Task \#16100 (\textit{Align} Marketplace B2B) selesai pada tahap pengembangan
+                  tanggal 11 September; per 4 Desember 2026 berstatus IT Completed - Not
+                  Deployed. Sub-task \#18853 sampai \#18860 berstatus Staging Deployed.
+            \item Task \#18275 (Link WA untuk kirim \textit{file} invoice dan struk POS) masih
+                  berjalan pada akhir bulan dan selesai pada 2 Oktober.
+            \item Task \#18200 (validasi alasan pembatalan pesanan) per 4 Desember 2026 masih
+                  berstatus IT To Do di OpenProject.
         \end{itemize}
     }
 
@@ -368,20 +398,19 @@
         Cakupan Marketplace B2B luas dan banyak halaman saling bergantung, sehingga
         pengerjaan sering berpindah antar halaman dan antar repositori. Alur dokumen SP, SPP,
         dan CCP (templat, tanda tangan, dan unggah) serta tampilan \textit{mobile} pada
-        \textit{modal} membutuhkan beberapa kali perbaikan. Pada paruh kedua bulan, beberapa task
-    kecil berjalan bersamaan dengan \textit{refactor} Stock Management (\#18008), sehingga
-    perlu sering berpindah \textit{branch} dan menggabungkan \texttt{master} serta
-    \texttt{hotfix}. Selain itu, ada beberapa hari izin pada 17, 28 (setengah hari), 29, dan
-    30 September yang mengurangi waktu pengerjaan.
+        \textit{modal} membutuhkan beberapa kali perbaikan. Pada paruh kedua bulan, beberapa
+        task kecil berjalan bersamaan dengan \textit{refactor} Stock Management (\#18008),
+        sehingga perlu sering berpindah \textit{branch} dan menggabungkan \texttt{master}
+        serta \texttt{hotfix}.
     }
 
     \logevaluate{Solusi}{
-        Pekerjaan dipecah per halaman dan per sub-task (\#18853 sampai \#18860), dengan
-        pola \textit{build} lalu \textit{align}. Komponen bersama dirapikan melalui
+        Pekerjaan dipecah per halaman dan per sub-task (\#18853 sampai \#18860), dengan pola
+        \textit{build} lalu \textit{align}. Komponen bersama dirapikan melalui
         \textit{refactor} agar tampilan \textit{mobile} dan \textit{desktop} konsisten. Pada
-    paruh kedua bulan, perubahan digabungkan secara berkala dari \textit{branch}
-    \texttt{master} dan \texttt{hotfix}, dan \textit{sorting} dibangun sebagai mode bersama
-    pada komponen \textit{DataView} agar dapat dipakai ulang di banyak halaman.
+        paruh kedua bulan, perubahan digabungkan secara berkala dari \textit{branch}
+        \texttt{master} dan \texttt{hotfix}, dan \textit{sorting} dibangun sebagai mode bersama
+        pada komponen \textit{DataView} agar dapat dipakai ulang di banyak halaman.
     }
 
 \end{logtable}

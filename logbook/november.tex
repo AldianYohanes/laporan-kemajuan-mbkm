@@ -15,8 +15,7 @@
         WFO
     }{
         \begin{loglist}
-            \item Melanjutkan Task \#19585 (\textit{Fix security issue}): \textit{cookies auth} pada Stock Management
-            \item Melanjutkan Task \#19565 (\textit{Fix security issue}): \textit{cookies auth} pada FE
+            \item Melanjutkan Task \#19585 dan \#19565 (\textit{Fix security issue}: \textit{cookies auth} pada Stock Management dan FE)
         \end{loglist}
     }{
         \begin{logwork}
@@ -33,8 +32,7 @@
         WFO
     }{
         \begin{loglist}
-            \item Melanjutkan Task \#19449 (\textit{Rework} Daftar Faskes BU): \textit{align} unggah logo faskes
-            \item Melanjutkan Task \#19243 (\textit{Rework} Daftar Faskes BU): \textit{align} halaman Faskes Setting
+            \item Melanjutkan Task \#19449 (\textit{align} unggah logo faskes) dan \#19243 (\textit{align} halaman Faskes Setting) pada \textit{Rework} Daftar Faskes BU
         \end{loglist}
     }{
         \begin{logwork}
@@ -51,12 +49,12 @@
         WFO
     }{
         \begin{loglist}
-            \item Melanjutkan Task \#19243 (\textit{Rework} Daftar Faskes BU): \textit{align} halaman Faskes Setting
-            \item Melanjutkan Task \#19586 (\textit{Fix security issue}): \textit{cookies auth} Akun BU FE
+            \item Melanjutkan Task \#19243 (\textit{align} halaman Faskes Setting)
+            \item Melanjutkan Task \#19586 (\textit{Fix security issue}: \textit{cookies auth} Akun BU FE)
         \end{loglist}
     }{
         \begin{logwork}
-            \item (\#19243, \#19586) Pekerjaan berjalan, belum di-\textit{commit} karena belum selesai pada hari ini
+            \item (\#19243, \#19586) Melanjutkan pengerjaan; pekerjaan belum selesai sehingga belum di-\textit{commit}
         \end{logwork}
     }
 
@@ -72,8 +70,8 @@
         WFO
     }{
         \begin{loglist}
-            \item Menyelesaikan Task \#19586 dan \#19565 (\textit{Fix security issue}): \textit{cookies auth} Akun BU FE dan FE
-            \item Mendapat Task \#19931: Perubahan Sistem Pilih Alamat BU
+            \item Menyelesaikan Task \#19586 dan \#19565 (\textit{Fix security issue}: \textit{cookies auth} Akun BU FE dan FE)
+            \item Mendapat Task \#19931 (Perubahan Sistem Pilih Alamat BU)
         \end{loglist}
     }{
         \begin{logwork}
@@ -93,12 +91,12 @@
         WFO
     }{
         \begin{loglist}
-            \item Mendapat Task \#20262 dan \#20264: \textit{Rework} Register dan \textit{Rework} Login (FE)
-            \item Melanjutkan Task \#19931: Perubahan Sistem Pilih Alamat BU
+            \item Mendapat Task \#20262 dan \#20264 (\textit{Rework} Register dan Login FE)
+            \item Melanjutkan Task \#19931 (Perubahan Sistem Pilih Alamat BU)
         \end{loglist}
     }{
         \begin{logwork}
-            \item (\#20262, \#20264, \#19931) Pekerjaan berjalan, belum di-\textit{commit} karena belum selesai pada hari ini
+            \item (\#20262, \#20264, \#19931) Melanjutkan pengerjaan; pekerjaan belum selesai sehingga belum di-\textit{commit}
         \end{logwork}
     }
 
@@ -114,12 +112,12 @@
         WFO
     }{
         \begin{loglist}
-            \item Melanjutkan Task \#20262 dan \#20264: \textit{Rework} Register dan \textit{Rework} Login (FE)
-            \item Melanjutkan Task \#19931: Perubahan Sistem Pilih Alamat BU
+            \item Melanjutkan Task \#20262 dan \#20264 (\textit{Rework} Register dan Login FE)
+            \item Melanjutkan Task \#19931 (Perubahan Sistem Pilih Alamat BU)
         \end{loglist}
     }{
         \begin{logwork}
-            \item (\#20262, \#20264, \#19931) Pekerjaan berjalan, belum di-\textit{commit} karena belum selesai pada hari ini
+            \item (\#20262, \#20264, \#19931) Melanjutkan pengerjaan; pekerjaan belum selesai sehingga belum di-\textit{commit}
         \end{logwork}
     }
 
@@ -130,7 +128,7 @@
         WFO
     }{
         \begin{loglist}
-            \item Menyelesaikan Task \#20262 dan \#20264: halaman Register dan Login (sementara) pada SIM HealthyOne BU FE
+            \item Menyelesaikan Task \#20262 dan \#20264 (halaman Register dan Login sementara pada SIM HealthyOne BU FE)
             \item Menambahkan halaman \textit{reset password} dan pengamanan halaman terhadap token
             \item Merapikan struktur kode BU FE (penamaan berkas dan pemecahan komponen)
         \end{loglist}
@@ -140,10 +138,10 @@
             \item (\#20262) Membuat halaman Register beserta \textit{schema} \textit{payload}
             \item Membuat halaman \textit{reset password} (verifikasi, kata sandi baru, dan indikator kekuatan kata sandi)
             \item Mengirim token pada \textit{header} \texttt{Authorization} dengan awalan \textit{Bearer}, mengganti \texttt{user\_id} dengan \textit{auth token store}, dan membuat Login memakai \textit{refresh token}
-            \item Membatasi pengalihan ke Login hanya pada \textit{localhost} di luar \textit{iframe} saat token tidak ada, serta memasang pengaman pada setiap halaman terhadap token yang hilang, kedaluwarsa, atau ditolak, disertai pemberitahuan ke Flutter ketika berjalan di dalam \textit{iframe}
-            \item Menambahkan \textit{faskes access store}, menampilkan \textit{user id} dan \textit{faskes id} pada bilah \textit{localhost}, serta menambahkan tombol kembali dan perilaku \textit{query} URL pada bilah tersebut
-            \item Merapikan struktur kode: mengganti nama komponen, \textit{hook}, dan \textit{helper} ke \textit{kebab-case}; memecah halaman Login dan Register, formulir cabang, Faskes Setting, dan Beranda menjadi komponen, \textit{hook}, dan \textit{util} yang lebih kecil
-            \item Memperbaiki nilai awal tanggal lahir pada Register serta nilai awal alamat pada formulir cabang agar \textit{build} produksi lolos pemeriksaan tipe
+            \item Membatasi pengalihan ke Login hanya pada \textit{localhost} di luar \textit{iframe}, serta memasang pengaman halaman terhadap token yang hilang, kedaluwarsa, atau ditolak, dengan pemberitahuan ke Flutter bila berjalan di dalam \textit{iframe}
+            \item Menambahkan \textit{faskes access store} serta menampilkan \textit{user id} dan \textit{faskes id} pada bilah \textit{localhost}, lengkap dengan tombol kembali
+            \item Merapikan struktur kode: mengganti nama berkas ke \textit{kebab-case} dan memecah halaman Login, Register, formulir cabang, Faskes Setting, dan Beranda menjadi komponen, \textit{hook}, dan \textit{util} yang lebih kecil
+            \item Memperbaiki nilai awal tanggal lahir pada Register dan alamat pada formulir cabang agar \textit{build} produksi lolos pemeriksaan tipe
         \end{logwork}
     }
 
@@ -163,7 +161,7 @@
         WFO
     }{
         \begin{loglist}
-            \item Menyelesaikan Task \#20029: \textit{Chore} ganti nama \textit{endpoint} dari \textit{core} BE
+            \item Menyelesaikan Task \#20029 (\textit{chore} ganti nama \textit{endpoint} dari \textit{core} BE)
             \item Menyelaraskan \textit{endpoint} BU FE dengan API \textit{core} dan menyambungkan integrasi SATUSEHAT
         \end{loglist}
     }{
@@ -182,8 +180,8 @@
     }{
         \begin{loglist}
             \item (Izin 1/2 hari)
-            \item Menyelesaikan Task \#19931: Perubahan Sistem Pilih Alamat BU
-            \item Mengerjakan Task \#18639 dan \#18922: daftar cabang melalui \textit{iframe} React dan sinkronisasi judul \textit{navbar}
+            \item Menyelesaikan Task \#19931 (Perubahan Sistem Pilih Alamat BU)
+            \item Mengerjakan Task \#18639 dan \#18922 (daftar cabang melalui \textit{iframe} React dan sinkronisasi judul \textit{navbar})
         \end{loglist}
     }{
         \begin{logwork}
@@ -203,7 +201,7 @@
     }{
         \begin{loglist}
             \item (Izin 1/2 hari)
-            \item Mendapat Task \#20066: Layar Dompetku Tidak Bisa Diakses
+            \item Mendapat Task \#20066 (Layar Dompetku Tidak Bisa Diakses)
             \item Memperbaiki pengalihan Toraja pada BU FE
         \end{loglist}
     }{
@@ -236,8 +234,8 @@
         WFO
     }{
         \begin{loglist}
-            \item Mendapat Task \#20205: Adjustment Daftar Faskes BU dev (FE)
-            \item Mendapat Task \#20215: (Core FE) Hero Page SIM HealthyOne
+            \item Mendapat Task \#20205 (\textit{Adjustment} Daftar Faskes BU dev FE)
+            \item Mendapat Task \#20215 (Core FE Hero Page SIM HealthyOne)
         \end{loglist}
     }{
         \begin{logwork}
@@ -252,9 +250,8 @@
         WFO
     }{
         \begin{loglist}
-            \item Melanjutkan Task \#20032: (Core FE) \textit{Init Stack Module FE}
-            \item Melanjutkan Task \#20215: (Core FE) Hero Page SIM HealthyOne
-            \item Mendapat Task \#20217: BU - \textit{Error page} edit alamat
+            \item Melanjutkan Task \#20032 (Core FE \textit{Init Stack Module FE}) dan \#20215 (Core FE Hero Page SIM HealthyOne)
+            \item Mendapat Task \#20217 (BU \textit{Error page} edit alamat)
         \end{loglist}
     }{
         \begin{logwork}
@@ -273,12 +270,12 @@
         WFO
     }{
         \begin{loglist}
-            \item Menyelesaikan Task \#20032: (Core FE) \textit{Init Stack Module FE}
+            \item Menyelesaikan Task \#20032 (Core FE \textit{Init Stack Module FE})
             \item Melanjutkan Task \#20215 (Hero Page) dan \#20217 (\textit{Error page} edit alamat)
         \end{loglist}
     }{
         \begin{logwork}
-            \item (\#20032, \#20215, \#20217) Pekerjaan berjalan, belum di-\textit{commit} pada hari ini
+            \item (\#20032, \#20215, \#20217) Melanjutkan pengerjaan; pekerjaan belum selesai sehingga belum di-\textit{commit}
         \end{logwork}
     }
 
@@ -289,9 +286,8 @@
         WFO
     }{
         \begin{loglist}
-            \item Menyelesaikan Task \#20217: BU - \textit{Error page} edit alamat
-            \item Menyelesaikan Task \#20205: Adjustment Daftar Faskes BU dev (FE)
-            \item Mendapat Task \#20265: \textit{Rework} Beranda HealthyOne (FE)
+            \item Menyelesaikan Task \#20217 (BU \textit{Error page} edit alamat) dan \#20205 (\textit{Adjustment} Daftar Faskes BU dev FE)
+            \item Mendapat Task \#20265 (\textit{Rework} Beranda HealthyOne FE)
         \end{loglist}
     }{
         \begin{logwork}
@@ -310,12 +306,12 @@
         WFO
     }{
         \begin{loglist}
-            \item Mendapat Task \#20372: \textit{Scaffold}/arsitektur untuk \textit{Micro Front End}
+            \item Mendapat Task \#20372 (\textit{scaffold}/arsitektur untuk \textit{Micro Front End})
             \item Melanjutkan Task \#20265 (\textit{Rework} Beranda HealthyOne) dan \#20215 (Hero Page)
         \end{loglist}
     }{
         \begin{logwork}
-            \item (\#20372, \#20265, \#20215) Pekerjaan berjalan, belum di-\textit{commit} karena belum selesai pada hari ini
+            \item (\#20372, \#20265, \#20215) Melanjutkan pengerjaan; pekerjaan belum selesai sehingga belum di-\textit{commit}
         \end{logwork}
     }
 
@@ -358,26 +354,30 @@
     \logevaluate{Capaian yang Telah Diselesaikan}{
         \begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
             \item Menyelesaikan Task \#19565, \#19585, dan \#19586: perbaikan keamanan
-                  \textit{cookies auth} pada FE, Stock Management, dan Akun BU FE.
+                  \textit{cookies auth} pada FE, Stock Management, dan Akun BU FE (Staging
+                  Deployed).
             \item Menyelesaikan Task \#19449 dan \#19243: unggah logo faskes dan halaman
-                  Faskes Setting pada \textit{Rework} Daftar Faskes BU.
-            \item Menyelesaikan Task \#20262 dan \#20264: \textit{Rework} Register dan Login (FE).
+                  Faskes Setting pada \textit{Rework} Daftar Faskes BU (Staging Deployed).
+            \item Menyelesaikan Task \#20262 dan \#20264: \textit{Rework} Register dan Login FE
+                  (Staging Deployed).
             \item Menyelesaikan Task \#19931 dan \#20029: perubahan sistem pilih alamat BU dan
-                  penggantian nama \textit{endpoint} dari \textit{core} BE.
-            \item Menyelesaikan Task \#20032: inisialisasi \textit{stack} modul \textit{core-fe}.
-            \item Menyelesaikan Task \#20205 dan \#20217: penyesuaian Daftar Faskes BU dan
-                  \textit{error page} edit alamat.
+                  penggantian nama \textit{endpoint} dari \textit{core} BE (Staging Deployed).
+            \item Menyelesaikan Task \#20032: inisialisasi \textit{stack} modul \textit{core-fe}
+                  (IT Completed - Not Deployed).
+            \item Menyelesaikan Task \#20205, \#20217, dan \#20066: penyesuaian Daftar Faskes BU,
+                  \textit{error page} edit alamat, dan layar Dompetku yang tidak bisa diakses.
         \end{itemize}
     }
 
     \logevaluate{Capaian yang Belum Diselesaikan}{
         \begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
-            \item Task \#19964 (SIM HealthyOne Core FE) masih berjalan hingga awal Desember.
-            \item Task \#20215 (Hero Page SIM HealthyOne) dan \#20265 (\textit{Rework} Beranda
-                  HealthyOne) dilanjutkan pada Desember.
-            \item Task \#20372 (arsitektur \textit{Micro Front End}) baru dimulai pada akhir
-                  November dan dilanjutkan pada Desember.
-            \item Task \#20030 (integrasi Stock FE ke \textit{page title} Flutter) masih berjalan.
+            \item Task \#19964 (SIM HealthyOne Core FE) masih berjalan hingga awal Desember;
+                  per 4 Desember 2026 berstatus IT On Progress.
+            \item Task \#20215 (Hero Page SIM HealthyOne), \#20265 (\textit{Rework} Beranda
+                  HealthyOne), dan \#20372 (arsitektur \textit{Micro Front End}) baru dimulai pada
+                  akhir November dan dilanjutkan pada Desember.
+            \item Task \#20030 (integrasi Stock FE ke \textit{page title} Flutter) masih berjalan;
+                  per 4 Desember 2026 berstatus IT On Progress.
         \end{itemize}
     }
 
@@ -385,8 +385,7 @@
         Perbedaan format token antar \textit{backend} (sebagian memakai awalan \textit{Bearer},
         sebagian token polos) membuat pemanggilan API sempat gagal. Selain itu, sebagian
         \textit{endpoint} \textit{core} yang baru disambungkan masih mengembalikan \textit{error}
-        dari sisi \textit{backend} sehingga pengujian belum dapat dilakukan penuh. Beberapa
-        hari pada bulan ini juga tidak dapat dikerjakan karena izin.
+        dari sisi \textit{backend} sehingga pengujian belum dapat dilakukan penuh.
     }
 
     \logevaluate{Solusi}{
