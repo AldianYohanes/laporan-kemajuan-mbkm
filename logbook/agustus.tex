@@ -11,26 +11,12 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #16359 Revisi FE Stock Manaagement [QA - In Testing Staging, 8 poin]
-            %   #16428 (kerjain d staging) tambahin satuan terkecil di stok terkini stok opname (pas b... [QA - Pass Production, 1 poin]
-            %   #16429 (Riawayat stok) stok masuk dan stok keluar dijadikan satu kolom jadi Pergerakan ... [QA - In Testing Staging, 1 poin]
-            %   #16432 Quantity Picker: Improve min/max handling, add onMinReached -> delete row [QA - In Testing Staging, 3 poin]
-            %   #16683 [FE] Tambah Fitur Menambahkan Item ke Distributor [QA - Pass Production, 8 poin]
+            \item Melanjutkan Task \#16100 (\textit{Align} Marketplace B2B) dan merapikan modul Stock Management terkait B2B
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [MarketplaceB2B 09:36] index on master: 1979917c1 build(marketplace-b2b)
-            %   [MarketplaceB2B 09:36] On master: !!GitHub\_Desktop<master>
-            %   [StockManagement 09:47] remove b2b
-            %   [MarketplaceB2B 10:15] update components
+            \item (\#16100) Menghapus sisa kode B2B dari repositori Stock Management agar terpisah dari proyek Marketplace B2B
+            \item (\#16100) Memperbarui komponen bersama pada repositori Marketplace B2B
         \end{logwork}
     }
 
@@ -46,25 +32,15 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #15410 Align BE Endpoint ke Perpindahan Stok / Transfer Stock [QA - Pass Production, 5 poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #16359 Revisi FE Stock Manaagement [QA - In Testing Staging, 8 poin]
-            %   #16683 [FE] Tambah Fitur Menambahkan Item ke Distributor [QA - Pass Production, 8 poin]
+            \item Menyelesaikan Task \#16683 (menambahkan item ke Distributor) dan Task \#16432 (\textit{Quantity Picker})
+            \item Melanjutkan revisi FE Stock Management (Task \#16359)
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [StockManagement 10:30] user-story(\#16683): add product to distributor items via Tambah Pesanan page
-            %   [StockManagement 10:32] fix(quantity-picker \#16432): fix max and min handling; able to remove item row when inside editable table
-            %   [StockManagement 10:35] chore(data-view): add col.bg to table cell content
-            %   [StockManagement 10:36] chore: add error images
-            %   [StockManagement 16:57] revise(add-receiving-list \#16359): use addproductmodal to handle add new row
+            \item (\#16683) Menambahkan fitur memasukkan produk ke daftar item Distributor langsung dari halaman Tambah Pesanan
+            \item (\#16432) Memperbaiki penanganan nilai minimum dan maksimum pada \textit{Quantity Picker}, serta memungkinkan penghapusan baris saat komponen berada di dalam \textit{editable table}
+            \item Menambahkan warna latar pada isi sel \textit{DataView} dan menambahkan gambar untuk tampilan \textit{error}
+            \item (\#16359) Mengubah penambahan baris baru pada halaman Add Receiving List agar memakai \textit{modal} pemilihan produk
         \end{logwork}
     }
 
@@ -75,21 +51,14 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
+            \item Melanjutkan refactor Stock Management V2 (Task \#15406) pada halaman Tambah Pesanan dan Detail Belanja
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [StockManagement 11:29] minor UX & service fixes (tambah-pesanan)
-            %   [StockManagement 14:21] revamp(detail-belanja)
-            %   [StockManagement 14:48] fix(add-receiving-list): change orderDate payload to timestamp
-            %   [StockManagement 15:16] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
+            \item (\#15406) Menyempurnakan UX dan layanan (\textit{service}) pada halaman Tambah Pesanan
+            \item (\#15406) Merombak ulang tampilan halaman Detail Belanja
+            \item (\#15406) Mengubah format \texttt{orderDate} pada \textit{payload} Add Receiving List menjadi \textit{timestamp}
+            \item Menggabungkan \textit{branch} \texttt{14857-riwayat-belanja} ke \textit{branch} \texttt{refactor-stock-management}
         \end{logwork}
     }
 
@@ -100,18 +69,12 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
+            \item Melanjutkan Task \#15177 (\textit{alignment} Riwayat Stok V2), \#15406 (refactor Stock Management V2), dan \#16100 (\textit{Align} Marketplace B2B)
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   (Tidak ada commit tercatat pada tanggal ini)
+            \item (\#15406) Pekerjaan refactor Stock Management V2 masih berjalan dan belum di-\textit{commit} karena belum selesai pada hari ini
+            \item (\#16100) Pekerjaan \textit{alignment} Marketplace B2B masih berjalan dan belum di-\textit{commit} karena belum selesai pada hari ini
         \end{logwork}
     }
 
@@ -122,19 +85,12 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #16907 Revisi 10/08/2026 [QA - Pass Production, 5 poin]
+            \item Melanjutkan Task \#16907 (Revisi 10/08/2026), \#15406, dan \#16100
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   (Tidak ada commit tercatat pada tanggal ini)
+            \item (\#16907) Mengerjakan revisi 10/08/2026 yang masih berjalan dan belum di-\textit{commit} karena belum selesai pada hari ini
+            \item (\#15406 \& \#16100) Pekerjaan refactor Stock Management V2 dan \textit{alignment} Marketplace B2B masih berjalan
         \end{logwork}
     }
 
@@ -145,36 +101,16 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #16907 Revisi 10/08/2026 [QA - Pass Production, 5 poin]
-            %   #16943 DataView Improvements: Add Custom Buttons for Control Bar, Add Custom Stylings f... [QA - Pass Production, 5 poin]
+            \item Mengerjakan Task \#16907 (Revisi 10/08/2026), \#16943 (\textit{DataView Improvements}), dan \#16429 (kolom Pergerakan Stok)
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [StockManagement 09:33] feat(data-view): add addButtons props to insert new components into DataView's control bar
-            %   [StockManagement 09:37] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
-            %   [StockManagement 10:00] refactor(riwayat-stok \#16429): merge incoming and outgoing stock into single column
-            %   [StockManagement 11:18] style \#16907: change date formats to DD MMM YYYY using new unified date format
-            %   [StockManagement 16:21] feat(data-view \#16943): add cardColumns, so that card view can have its own columnDef to help card styling customization flexibility
-            %   [StockManagement 16:32] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
-            %   [StockManagement 16:35] chore: fix stok opname data error
-            %   [StockManagement 16:40] chore: fix stok opname data error
-            %   [StockManagement 16:43] chore: fix stok opname data error
-            %   [StockManagement 16:46] feat(stock opname): align response and schema to the latest BE
-            %   [StockManagement 16:54] refactor(add-receiving-list)
-            %   [StockManagement 16:57] refactor(list-belanja)
-            %   [StockManagement 16:58] refactor(tambah-pesanan): change expiration date with MonthPicker
-            %   [StockManagement 17:06] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
-            %   [HealthcareIntelligence 17:11] chore: align stock v2 and B2B v2 iframe
-            %   [HealthcareIntelligence 17:13] Merge branch 'refactorStockManagement' of https://gitlab.pharmalink.id/chc/pharmalogic/healthcare-intelligence into refactorStockManagement
-            %   [Packages 17:16] Update base.py
+            \item (\#16943) Menambahkan properti \texttt{addButtons} agar komponen tambahan dapat disisipkan pada \textit{control bar} \textit{DataView}, serta \texttt{cardColumns} agar \textit{card view} memiliki definisi kolom sendiri
+            \item (\#16429) Menggabungkan kolom stok masuk dan stok keluar pada Riwayat Stok menjadi satu kolom Pergerakan
+            \item (\#16907) Menyeragamkan format tanggal menjadi DD MMM YYYY memakai fungsi format tanggal yang baru
+            \item Menyelaraskan respons dan skema halaman Stok Opname dengan \textit{backend} terbaru, serta memperbaiki galat data Stok Opname
+            \item Merapikan halaman Add Receiving List, List Belanja, dan Tambah Pesanan (tanggal kedaluwarsa memakai \textit{MonthPicker})
+            \item Menyelaraskan \textit{iframe} Stock V2 dan B2B V2 pada repositori Healthcare Intelligence, serta memperbarui \texttt{base.py} pada repositori \textit{Packages}
         \end{logwork}
     }
 
@@ -185,28 +121,14 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #15177 Align BE Endpoint ke Riwayat Stok (V2) [QA - Pass Production, 5 poin]
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #16907 Revisi 10/08/2026 [QA - Pass Production, 5 poin]
-            %   #16943 DataView Improvements: Add Custom Buttons for Control Bar, Add Custom Stylings f... [QA - Pass Production, 5 poin]
+            \item Melanjutkan Task \#16907 (Revisi 10/08/2026) dan Task \#16943 (\textit{DataView Improvements})
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [StockManagement 09:54] feat(data-view \#16907): disable column rearrangement by default; added optional prop to enable it; disable hide column when column dragged outside
-            %   [StockManagement 11:41] refactor \#16907: merge multiple columns; move footer button to top right; styling adjustments
-            %   [StockManagement 15:54] refactor \#16907: conditional styling adjustments
-            %   [StockManagement 17:29] feat(data-view \#16943): detach summary rows from ag grid; replacing it with Mantine Components
-            %   [StockManagement 17:38] refactor(tambah-pesanan \#16907): receiving with order now using tambah pesanan page too; removed add-receiving-list module
-            %   [StockManagement 17:38] feat(infinite-select): add mantine styling props
-            %   [StockManagement 17:39] feat(utils): better formatIDR, better formatDate, added toKebabCase
-            %   [StockManagement 17:40] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
-            %   [StockManagement 17:41] feat(error-modal): add refresh/back type
+            \item (\#16907) Menonaktifkan penataan ulang kolom \textit{DataView} secara bawaan (dengan properti opsional untuk mengaktifkannya), menggabungkan beberapa kolom, memindahkan tombol \textit{footer} ke kanan atas, dan menyesuaikan \textit{styling} kondisional
+            \item (\#16943) Memisahkan \textit{summary row} dari AG Grid dan menggantinya dengan komponen Mantine
+            \item (\#16907) Mengubah penerimaan dengan pesanan agar memakai halaman Tambah Pesanan, sehingga modul Add Receiving List dihapus
+            \item Menambahkan properti \textit{styling} Mantine pada \textit{InfiniteSelect}, memperbaiki fungsi \texttt{formatIDR} dan \texttt{formatDate}, serta menambahkan tipe \textit{refresh}/\textit{back} pada \textit{ErrorModal}
         \end{logwork}
     }
 
@@ -237,35 +159,16 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #16907 Revisi 10/08/2026 [QA - Pass Production, 5 poin]
-            %   #16943 DataView Improvements: Add Custom Buttons for Control Bar, Add Custom Stylings f... [QA - Pass Production, 5 poin]
-            %   #17106 bugfix penerimaan, pesanan, perpindahan [QA - Pass Production, 1 poin]
-            %   #17137 buat penerimaan baru dari penerimaan sebagian [QA - Pass Production, 1 poin]
+            \item Menyelesaikan Task \#17106 (\textit{bugfix} penerimaan, pesanan, perpindahan) dan Task \#17136 (halaman Penjualan)
+            \item Melanjutkan penyempurnaan \textit{DataView} (Task \#16943)
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [StockManagement 09:58] fix(data-view): mobile view optimization for control bar & card item
-            %   [StockManagement 11:14] fix(data-view): data mapping error
-            %   [StockManagement 11:24] chore(data-view): disable column sorting by default
-            %   [StockManagement 11:26] fix(\#17106): guard accept transfer stock, UI layout fixes
-            %   [StockManagement 11:27] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
-            %   [StockManagement 13:57] refactor(details-receiving): fix upload/lihat faktur
-            %   [StockManagement 13:58] fix(data-view): add top padding to addButtons
-            %   [StockManagement 14:11] fix(details-receiving): fix lihat faktur
-            %   [StockManagement 15:56] build-align(penjualan)
-            %   [HealthcareIntelligence 16:07] feat(penjualan \#17136): build Penjualan page iframe
-            %   [StockManagement 17:14] fix(penjualan): added edit product drawer, UI fixes
-            %   [StockManagement 17:15] fix(riwayat-stok): disable detail button for Penerimaan Transfer
-            %   [StockManagement 17:16] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
-            %   [StockManagement 17:30] fix(receiving): change old url
-            %   [StockManagement 17:30] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
+            \item (\#16943) Mengoptimalkan tampilan \textit{mobile} pada \textit{control bar} dan \textit{card item} \textit{DataView}, memperbaiki galat pemetaan data, dan menonaktifkan pengurutan kolom secara bawaan
+            \item (\#17106) Menambahkan pengaman pada proses terima transfer stok dan memperbaiki tata letak UI
+            \item Memperbaiki fitur unggah dan lihat faktur pada halaman Detail Penerimaan
+            \item (\#17136) Membangun halaman Penjualan beserta \textit{iframe}-nya pada Healthcare Intelligence, serta menambahkan \textit{drawer} ubah produk
+            \item Menonaktifkan tombol detail untuk Penerimaan Transfer pada Riwayat Stok dan mengganti URL lama pada modul penerimaan
         \end{logwork}
     }
 
@@ -276,55 +179,17 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #16907 Revisi 10/08/2026 [QA - Pass Production, 5 poin]
-            %   #17137 buat penerimaan baru dari penerimaan sebagian [QA - Pass Production, 1 poin]
-            %   #17180 Filter utk riwayat belanja, penerimaan stok, stok opname, dan riwayat stok spesi... [QA - Pass Production, 1 poin]
-            %   #17189 Fix Checkbox DataView di header beda sendiri stylingnya [QA - Pass Production, 1 poin]
-            %   #17192 handle columns, checkbox, sort, details [QA - Pass Production, 1 poin]
-            %   #17216 penyesuaian stock opname (dari req management) [QA - Pass Production, 2 poin]
+            \item Menyelesaikan Task \#17180 (filter Riwayat Belanja, Penerimaan Stok, Stok Opname, dan Riwayat Stok), \#17189 (\textit{checkbox} \textit{DataView}), dan \#17216 (penyesuaian Stok Opname)
+            \item Menindaklanjuti daftar revisi hasil pengujian pada modul Stock Management
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [HealthcareIntelligence 09:47] fix(penjualan \#17136): added user\_id to search param
-            %   [HealthcareIntelligence 09:47] Merge branch 'refactorStockManagement' of https://gitlab.pharmalink.id/chc/pharmalogic/healthcare-intelligence into refactorStockManagement
-            %   [StockManagement 11:37] fix(\#17180): added stock opname bpi filter
-            %   [StockManagement 11:48] fix(\#17180): added stock history bpi filter
-            %   [StockManagement 11:57] fix(\#17180): added list belanja (offline) bpi filter
-            %   [StockManagement 11:57] fix(\#17180): added receiving list bpi filter
-            %   [StockManagement 11:57] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
-            %   [StockManagement 13:24] fix(stock-opname): ctrl+a / select all focused to textinput
-            %   [StockManagement 14:12] fix(data-view \#17189): change checkbox column from aggrid native to custom made
-            %   [StockManagement 14:24] fix(data-view): fix racing condition rendering for CardItem
-            %   [StockManagement 14:56] fix(details-receiving): guard null ordered quantity
-            %   [HealthcareIntelligence 15:35] fix(item-cabang): add bpi\_id params to filter
-            %   [StockManagement 16:11] fix(stock-opname): fix 'stok opname produk lainnya' routing
-            %   [StockManagement 16:14] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
-            %   [StockManagement 16:24] fix(data-view): fix checkbox size
-            %   [StockManagement 16:26] fix 50, 51
-            %   [StockManagement 16:40] fix [25] "kolom tagihan, ajukan pembatalan., dan lihat detail headernya di center align"
-            %   [StockManagement 16:46] fix [47] "nomor penerimaan kebalik. tadinya penerimaan 2 itu 1. aku tambahin penerimaan baru. nah yang baru ditambah jadi penerimaan 1, yang tadi jadi 2"
-            %   [StockManagement 17:11] revert fix 50
-            %   [StockManagement 17:11] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
-            %   [StockManagement 17:15] fix [50] tanggal kedaluwarsa mulai dari tahun -> bulan -> tanggal
-            %   [StockManagement 18:08] chore(riwayat-stok): improve schema, add sale unit name to 'Pergerakan Stok'
-            %   [StockManagement 18:15] fix [44] [19] hide sorting
-            %   [StockManagement 18:25] fix(riwayat-stok): add nowrap
-            %   [HealthcareIntelligence 19:21] fix [58] langsung buka laporan stok opname
-            %   [StockManagement 20:09] fix(data-view): sync selectable row logic with the new checkbox columndef
-            %   [StockManagement 20:19] fix [59] & feat (\#17216): swap stock opname and riwayat stok placement
-            %   [HealthcareIntelligence 20:21] refactor(\#17216): swap stock opname and riwayat stok placement
-            %   [StockManagement 20:21] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
-            %   [StockManagement 20:47] fix useaggridsync
-            %   [StockManagement 20:47] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
-            %   [StockManagement 21:26] fix(tambah-pesanan): filter master distributor by branch; guard max discount
-            %   [StockManagement 21:27] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
+            \item (\#17180) Menambahkan filter cabang (BPI) pada halaman Stok Opname, Riwayat Stok, List Belanja (\textit{offline}), dan Penerimaan Stok, serta pada daftar item cabang
+            \item (\#17189) Mengganti kolom \textit{checkbox} bawaan AG Grid dengan kolom buatan sendiri, lalu menyinkronkan logika baris terpilih dan memperbaiki ukurannya
+            \item (\#17216) Menukar penempatan menu Stok Opname dan Riwayat Stok pada Stock Management dan Healthcare Intelligence
+            \item Memperbaiki berbagai butir revisi pengujian: pemilihan semua teks (\textit{ctrl+a}) pada Stok Opname, \textit{routing} Stok Opname produk lainnya, perataan kolom, urutan nomor penerimaan, urutan tanggal kedaluwarsa, dan penyembunyian pengurutan
+            \item Menambahkan nama satuan jual pada kolom Pergerakan Stok, memperbaiki \textit{race condition} pada \textit{CardItem}, dan menambahkan pengaman untuk jumlah pesanan kosong pada Detail Penerimaan
+            \item Menyaring distributor utama berdasarkan cabang dan membatasi diskon maksimal pada halaman Tambah Pesanan; menambahkan parameter \texttt{user\_id} pada halaman Penjualan
         \end{logwork}
     }
 
@@ -335,59 +200,18 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #15406 Refactor Stock Management V2 [IT - Completed - Not Deployed, - poin]
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #16907 Revisi 10/08/2026 [QA - Pass Production, 5 poin]
-            %   #17216 penyesuaian stock opname (dari req management) [QA - Pass Production, 2 poin]
-            %   #17268 handle terima produk diluar po (include - jml pesanan) [Staging Deployed, 1 poin]
-            %   #17269 handle disabled ppn utk receiving sebagian & error penerimaan 0 [Staging Deployed, 0 poin]
+            \item Menyelesaikan Task \#17268 (terima produk di luar PO) dan Task \#17269 (PPN pada penerimaan sebagian)
+            \item Melanjutkan Task \#17216 dan revisi hasil pengujian pada halaman Tambah Pesanan
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [StockManagement 10:42] fix(tambah-pesanan): add is\_active and branch\_id
-            %   [StockManagement 11:30] feat(localhost navbar): added navbar to ease development on localhost
-            %   [StockManagement 11:30] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
-            %   [StockManagement 11:40] update(navigationModules)
-            %   [StockManagement 11:45] fix(stock-opname): redirect to riwayat stok after handleConfirm
-            %   [StockManagement 13:51] fix [46]
-            %   [StockManagement 14:10] remove unused components
-            %   [StockManagement 14:10] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
-            %   [StockManagement 14:53] refactor(tambah-pesanan): next receiving is using readonly data from the first receiving
-            %   [StockManagement 15:04] fix(receiving): readonly existing data
-            %   [StockManagement 15:16] feat(data-view): sync disabled row
-            %   [StockManagement 15:17] fix [45] disable row yang udah diterima sesuai pesanan
-            %   [StockManagement 15:19] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
-            %   [StockManagement 15:22] fix(tambah-pesanan): hide discount if total discount is 0
-            %   [StockManagement 15:47] fix [85] Nomor invoice, Tanggal Invoice, Tanggal Penerimaan dibuat wajib
-            %   [StockManagement 15:55] fix [80] uneven font sizes
-            %   [StockManagement 16:12] fix(tambah-pesanan): disable condition
-            %   [HealthcareIntelligence 16:26] chore: add branch\_type params to penjualan page
-            %   [MarketplaceB2B 16:33] update(data-view)
-            %   [HealthcareIntelligence 16:39] chore: add branch\_type params to list belanja page
-            %   [MarketplaceB2B 16:42] update shared components
-            %   [StockManagement 16:51] fix(tambah-pesanan): fix disabled condition
-            %   [StockManagement 16:59] fix(tambah-pesanan): revert disable payment term
-            %   [StockManagement 17:18] feat(tambah-pesanan): filter products to add to distributor items
-            %   [StockManagement 17:47] fix(details-rincian): fix summary calculation
-            %   [StockManagement 17:47] Merge branch '14857-riwayat-belanja' of https://gitlab.pharmalink.id/chc/pharmalogic/healthy-one/healthy-one-stock-management-fe into refactor-stock-management
-            %   [StockManagement 18:56] chore: hide harga beli satuan terkecil
-            %   [StockManagement 19:18] fix(tambah-pesanan): handle add new items outside of PSO
-            %   [StockManagement 19:19] update(navigationModules)
-            %   [StockManagement 19:32] fix(receiving-list): sync response schema
-            %   [StockManagement 19:54] fix(tambah-pesanan): handle  input unreceived items
-            %   [StockManagement 20:20] fix(tambah-pesanan): handle 0 quantity, disable PPN and payment term after first receiving
-            %   [StockManagement 20:23] chore: hide laporan pembelian distributor
-            %   [StockManagement 20:56] fix(data-view): handle server side columns sorting
-            %   [StockManagement 21:27] fix(tambah-pesanan): handle PPN, disable invoice & order date if with order; handle negative received item qty selisih
-            %   [StockManagement 21:35] fix(riwayat-kedaluwarsa): fix typo and undefined value
-            %   [StockManagement 21:35] index on refactor-stock-management: 14ca646 fix(riwayat-kedaluwarsa): fix typo and undefined value
-            %   [StockManagement 21:35] On refactor-stock-management: !!GitHub\_Desktop<refactor-stock-management>
-            %   [StockManagement 21:36] Merge branch 'master' into refactor-stock-management
+            \item (\#17268) Menangani penambahan produk di luar pesanan (PO) dan input barang yang belum diterima pada halaman Tambah Pesanan
+            \item (\#17269) Menonaktifkan PPN dan termin pembayaran setelah penerimaan pertama, menangani kuantitas nol serta selisih kuantitas negatif, dan memperbaiki perhitungan ringkasan pada Detail Rincian
+            \item Mengubah penerimaan lanjutan agar memakai data baca-saja dari penerimaan pertama, menonaktifkan baris yang sudah diterima sesuai pesanan, dan menyinkronkan \textit{disabled row} pada \textit{DataView}
+            \item Mewajibkan nomor invoice, tanggal invoice, dan tanggal penerimaan, serta menyeragamkan ukuran huruf
+            \item (\#17216) Mengalihkan pengguna ke Riwayat Stok setelah konfirmasi Stok Opname, menambahkan filter produk yang dapat dimasukkan ke item distributor, dan menyembunyikan harga beli satuan terkecil serta Laporan Pembelian Distributor sementara
+            \item Menambahkan \textit{navbar} khusus \textit{localhost} untuk mempermudah pengembangan, menyesuaikan parameter \texttt{branch\_type} pada halaman Penjualan dan List Belanja, memperbarui komponen bersama pada Marketplace B2B, serta menangani pengurutan kolom dari sisi \textit{server}
+            \item Menggabungkan \textit{branch} \texttt{master} ke \textit{branch} \texttt{refactor-stock-management}
         \end{logwork}
     }
 
@@ -398,27 +222,14 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
+            \item Melanjutkan Task \#16100 (\textit{Align} Marketplace B2B) pada halaman Profil, Keranjang, dan Pesanan
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [MarketplaceB2B 14:34] build(profile page)
-            %   [MarketplaceB2B 14:35] chore: hide edit profile
-            %   [MarketplaceB2B 16:45] refactor(jalur-pemesanan-cart): refactor & added inbox
-            %   [MarketplaceB2B 17:19] feat(utils): added variable validator
-            %   [MarketplaceB2B 17:20] update services & store
-            %   [MarketplaceB2B 17:21] update assets
-            %   [MarketplaceB2B 17:22] build(cart)
-            %   [MarketplaceB2B 17:24] refactor(commerce)
-            %   [MarketplaceB2B 17:25] refactor(order page)
-            %   [MarketplaceB2B 17:26] update (utils): formatIDR supports undefined
-            %   [MarketplaceB2B 17:26] update(shared schema): added SErrorResponseB2B
-            %   [MarketplaceB2B 17:26] build(checkout page)
+            \item (\#16100) Membangun halaman Profil (menu ubah profil disembunyikan sementara)
+            \item (\#16100) Merombak jalur pemesanan keranjang (\textit{cart}) dan menambahkan kotak masuk (\textit{inbox})
+            \item (\#16100) Membangun halaman Keranjang dan Checkout serta merapikan modul \textit{commerce} dan halaman Pesanan
+            \item Menambahkan \textit{validator} variabel pada \textit{utils}, memperbarui \textit{services} dan \textit{store}, memperbarui aset, menyesuaikan \texttt{formatIDR} untuk nilai tidak terdefinisi, dan menambahkan skema galat \texttt{SErrorResponseB2B}
         \end{logwork}
     }
 
@@ -434,17 +245,12 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
+            \item Melanjutkan Task \#16100 (\textit{Align} Marketplace B2B)
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [MarketplaceB2B 14:10] feat(jalur-pemesanan-cart affix): added useGetCart to get total items in cart
-            %   [MarketplaceB2B 17:28] feat(preorder modal)
+            \item (\#16100) Memperbarui definisi kolom kartu produk pada Marketplace B2B
+            \item (\#16100) Menambahkan \textit{hook} \texttt{useGetCart} untuk menampilkan jumlah item di keranjang pada jalur pemesanan, dan membangun \textit{modal} pre-order
         \end{logwork}
     }
 
@@ -455,22 +261,14 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
+            \item Melanjutkan Task \#16100 (\textit{Align} Marketplace B2B) pada halaman Profil, Keranjang, dan Pesanan
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [MarketplaceB2B 14:50] fix(data-view): improve onClick and disabled column handling
-            %   [MarketplaceB2B 17:32] build(profile term of payment)
-            %   [MarketplaceB2B 17:33] build(other profile menus)
-            %   [MarketplaceB2B 17:34] feat(formatIDR utils): add fallback
-            %   [MarketplaceB2B 17:34] remove unused files
-            %   [MarketplaceB2B 17:36] feat(cart page): added change stock notification modal
-            %   [MarketplaceB2B 17:38] feat(order page): improve p/np data handling, fill in remaining UI
+            \item (\#16100) Memperbaiki penanganan \textit{onClick} dan kolom nonaktif pada \textit{DataView}
+            \item (\#16100) Membangun halaman Profil bagian Termin Pembayaran dan menu profil lainnya
+            \item (\#16100) Menambahkan \textit{modal} notifikasi perubahan stok pada halaman Keranjang, serta menyempurnakan penanganan data produk dan non-produk pada halaman Pesanan
+            \item Menambahkan nilai cadangan (\textit{fallback}) pada fungsi \texttt{formatIDR} dan menghapus berkas yang tidak terpakai
         \end{logwork}
     }
 
@@ -481,20 +279,13 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #17405 Tambah label 3 penerimaan terakhir di laporan pembelian (dashboard inventaris) [Staging Deployed, 1 poin]
+            \item Menyelesaikan Task \#17405 (label tiga penerimaan terakhir pada Laporan Pembelian)
+            \item Melanjutkan Task \#16100 (\textit{Align} Marketplace B2B)
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [StockManagement 10:58] chore(\#17405): add label to laporan pembelian distributor table header
-            %   [StockManagement 11:32] chore(\#17405): add 2 decimal point to all currency columns
-            %   [StockManagement 11:37] Merge branch 'master' into hotfix
-            %   [StockManagement 13:15] chore: disable sortable columns
+            \item (\#17405) Menambahkan label pada \textit{header} tabel Laporan Pembelian Distributor dan menampilkan dua angka desimal pada seluruh kolom mata uang
+            \item Menonaktifkan pengurutan kolom pada tabel terkait dan menggabungkan \textit{branch} \texttt{master} ke \textit{branch} \texttt{hotfix}
         \end{logwork}
     }
 
@@ -505,76 +296,97 @@
         WFO
     }{
         \begin{loglist}
-            \item [ISI: Tujuan kerja hari ini]
-            % --- Anchor data (JANGAN dihapus sebelum diisi, untuk referensi) ---
-            % Task OpenProject aktif pada tanggal ini:
-            %   #16100 Align Marketplace B2B [IT - On Progress, - poin]
-            %   #17437 Modify Regex Input Nomor Telepon di Add New Distributor Modal [Staging Deployed, 1 poin]
+            \item Menyelesaikan Task \#17437 (validasi nomor telepon pada modal Tambah Distributor)
+            \item Melanjutkan Task \#16100 (\textit{Align} Marketplace B2B)
         \end{loglist}
     }{
         \begin{logwork}
-            \item [ISI: Pelaksanaan/detail kerja hari ini]
-            % --- Anchor data commit Git hari ini ---
-            %   [StockManagement 09:49] chore(\#17437): change phone number regex to include landline format
-            %   [StockManagement 10:07] chore(\#17437): remove regex, only allow number input
-            %   [StockManagement 10:10] chore: move master distributor to master faskes navgroup
-            %   [MarketplaceB2B 12:00] refactor(cart): update indexing
-            %   [MarketplaceB2B 12:01] refactor(commerce): update indexing
-            %   [MarketplaceB2B 12:02] refactor(profile): update indexing
-            %   [MarketplaceB2B 12:02] refactor(order): update indexing
-            %   [MarketplaceB2B 12:03] refactor(\_shared): update indexing
-            %   [MarketplaceB2B 12:04] refactor(jalurpemesanancart): update indexing
-            %   [MarketplaceB2B 12:04] remove unused: healthy-coin, list-purchase-order-commerce
+            \item (\#17437) Mengubah validasi nomor telepon pada \textit{modal} Tambah Distributor sehingga hanya menerima input angka
+            \item Memindahkan menu Master Distributor ke kelompok navigasi Master Faskes
+            \item (\#16100) Merapikan struktur \textit{indexing} modul \textit{cart}, \textit{commerce}, \textit{profile}, \textit{order}, \textit{shared}, dan jalur pemesanan keranjang pada Marketplace B2B, serta menghapus modul yang tidak terpakai
         \end{logwork}
     }
 
     \logevaluate{Analisis dan Pembahasan}{
-        [ISI: narasi analisis & pembahasan kegiatan bulan ini]
+        Pada awal bulan, pekerjaan masih berfokus pada refactor Stock Management V2
+        (Task \#15406): Task \#16683 (menambahkan item ke Distributor), \#16432
+        (\textit{Quantity Picker}), dan \#16359 (revisi FE Stock Management) dilanjutkan,
+        diikuti perombakan halaman Detail Belanja dan Tambah Pesanan. Pada 11--12 Agustus,
+        Task \#16429 (kolom Pergerakan Stok), \#16907 (Revisi 10/08/2026), dan \#16943
+        (\textit{DataView Improvements}) dikerjakan, termasuk penambahan \texttt{addButtons}
+        dan \texttt{cardColumns}, pemisahan \textit{summary row} dari AG Grid, serta
+        penggabungan penerimaan dengan pesanan ke halaman Tambah Pesanan.
+
+        Setelah libur dan izin pada pertengahan bulan, 19--21 Agustus difokuskan pada
+        \textit{bugfix} dan revisi hasil pengujian: Task \#17106 (\textit{bugfix}
+        penerimaan, pesanan, perpindahan), \#17136 (halaman Penjualan), \#17180 (filter
+        cabang), \#17189 (\textit{checkbox} \textit{DataView}), \#17216 (penyesuaian Stok
+        Opname), serta \#17268 dan \#17269 (penerimaan di luar PO dan PPN pada penerimaan
+        sebagian). Pada 20 dan 21 Agustus, jam kerja melampaui pukul 21.00 untuk
+        menyelesaikan butir revisi tersebut.
+
+        Pada minggu terakhir, pekerjaan beralih ke Marketplace B2B (Task \#16100): halaman
+        Profil, Keranjang, Checkout, Pesanan, \textit{modal} pre-order, dan notifikasi
+        perubahan stok dibangun. Di sela itu, dua Task kecil di Stock Management diselesaikan,
+        yaitu \#17405 (label Laporan Pembelian) dan \#17437 (validasi nomor telepon distributor).
     }
 
     \logevaluate{Capaian yang Telah Diselesaikan}{
         \begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
-            \item [ISI narasi] Menyelesaikan Task \#16429: (Riawayat stok) stok masuk dan stok keluar dijadikan satu kolom jadi Pergerakan ... (1 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#16432: Quantity Picker: Improve min/max handling, add onMinReached -> delete row (3 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#16428: (kerjain d staging) tambahin satuan terkecil di stok terkini stok opname (pas b... (1 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#15410: Align BE Endpoint ke Perpindahan Stok / Transfer Stock (5 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#16359: Revisi FE Stock Manaagement (8 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#16683: [FE] Tambah Fitur Menambahkan Item ke Distributor (8 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#15177: Align BE Endpoint ke Riwayat Stok (V2) (5 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#16943: DataView Improvements: Add Custom Buttons for Control Bar, Add Custom Stylings f... (5 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#17106: bugfix penerimaan, pesanan, perpindahan (1 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#17137: buat penerimaan baru dari penerimaan sebagian (1 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#17180: Filter utk riwayat belanja, penerimaan stok, stok opname, dan riwayat stok spesi... (1 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#17189: Fix Checkbox DataView di header beda sendiri stylingnya (1 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#17192: handle columns, checkbox, sort, details (1 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#16907: Revisi 10/08/2026 (5 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#17216: penyesuaian stock opname (dari req management) (2 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#17268: handle terima produk diluar po (include - jml pesanan) (1 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#17269: handle disabled ppn utk receiving sebagian & error penerimaan 0 (0 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#17405: Tambah label 3 penerimaan terakhir di laporan pembelian (dashboard inventaris) (1 poin). % anchor OpenProject
-            \item [ISI narasi] Menyelesaikan Task \#17437: Modify Regex Input Nomor Telepon di Add New Distributor Modal (1 poin). % anchor OpenProject
+            \item Menyelesaikan Task \#15177 dan \#15410: \textit{alignment} \textit{endpoint}
+                  \textit{backend} untuk Riwayat Stok V2 dan Perpindahan Stok (status Pass
+                  Production).
+            \item Menyelesaikan Task \#16683 dan \#16428: penambahan item ke Distributor dan
+                  satuan terkecil pada Stok Opname (Pass Production).
+            \item Menyelesaikan Task \#16943, \#17189, dan \#17192: peningkatan \textit{DataView}
+                  (tombol kontrol, \textit{summary row}, \textit{checkbox}, kolom, pengurutan,
+                  dan detail).
+            \item Menyelesaikan Task \#16907 dan \#17216: Revisi 10/08/2026 dan penyesuaian Stok
+                  Opname sesuai permintaan manajemen.
+            \item Menyelesaikan Task \#17106, \#17137, dan \#17180: \textit{bugfix} penerimaan,
+                  pesanan, dan perpindahan; penerimaan baru dari penerimaan sebagian; serta
+                  filter cabang.
+            \item Menyelesaikan Task \#16429, \#16432, dan \#16359 pada sisi pengembangan
+                  (revisi Riwayat Stok, \textit{Quantity Picker}, dan revisi FE Stock Management);
+                  ketiganya masih dalam pengujian di \textit{staging}.
+            \item Menyelesaikan Task \#17268, \#17269, \#17405, dan \#17437 pada sisi
+                  pengembangan; keempatnya sudah di-\textit{deploy} ke \textit{staging}.
         \end{itemize}
     }
 
     \logevaluate{Capaian yang Belum Diselesaikan}{
         \begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
-            \item [ISI narasi] Task \#15406 (Refactor Stock Management V2) --- status OpenProject: IT - Completed - Not Deployed. % anchor OpenProject
-            \item [ISI narasi] Task \#16359 (Revisi FE Stock Manaagement) --- status OpenProject: QA - In Testing Staging. % anchor OpenProject
-            \item [ISI narasi] Task \#16429 ((Riawayat stok) stok masuk dan stok keluar dijadikan satu kolom jadi Pergerakan ...) --- status OpenProject: QA - In Testing Staging. % anchor OpenProject
-            \item [ISI narasi] Task \#16432 (Quantity Picker: Improve min/max handling, add onMinReached -> delete row) --- status OpenProject: QA - In Testing Staging. % anchor OpenProject
-            \item [ISI narasi] Task \#17268 (handle terima produk diluar po (include - jml pesanan)) --- status OpenProject: Staging Deployed. % anchor OpenProject
-            \item [ISI narasi] Task \#17269 (handle disabled ppn utk receiving sebagian & error penerimaan 0) --- status OpenProject: Staging Deployed. % anchor OpenProject
-            \item [ISI narasi] Task \#17405 (Tambah label 3 penerimaan terakhir di laporan pembelian (dashboard inventaris)) --- status OpenProject: Staging Deployed. % anchor OpenProject
-            \item [ISI narasi] Task \#17437 (Modify Regex Input Nomor Telepon di Add New Distributor Modal) --- status OpenProject: Staging Deployed. % anchor OpenProject
+            \item Task \#16100 (\textit{Align} Marketplace B2B) --- status OpenProject: IT -
+                  On Progress; masih berlanjut ke September.
+            \item Task \#15406 (Refactor Stock Management V2) --- status OpenProject: IT -
+                  Completed - Not Deployed.
+            \item Task \#16359 (revisi FE Stock Management), \#16429 (kolom Pergerakan Stok),
+                  dan \#16432 (\textit{Quantity Picker}) --- status OpenProject: QA - In Testing
+                  Staging.
+            \item Task \#17268, \#17269, \#17405, dan \#17437 --- status OpenProject: Staging
+                  Deployed, menunggu proses pengujian dan rilis ke \textit{production}.
         \end{itemize}
     }
 
     \logevaluate{Kendala}{
-        [ISI: kendala yang dihadapi bulan ini]
+        Perubahan alur penerimaan (penerimaan dengan pesanan, penerimaan sebagian, dan
+        penerimaan di luar PO) menimbulkan banyak kondisi khusus, seperti PPN dan termin
+        pembayaran yang harus dikunci setelah penerimaan pertama, kuantitas nol, dan selisih
+        kuantitas negatif. Selain itu, pada 20--21 Agustus datang banyak butir revisi dari
+        hasil pengujian dalam waktu bersamaan, sehingga pekerjaan melewati jam kerja normal.
+        Penambahan fitur pada \textit{DataView} juga sempat memunculkan \textit{race condition}
+        pada \textit{card item} dan ketidaksesuaian logika baris terpilih setelah kolom
+        \textit{checkbox} diganti.
     }
 
     \logevaluate{Solusi}{
-        [ISI: solusi yang diterapkan bulan ini]
+        Alur penerimaan disederhanakan dengan memakai satu halaman Tambah Pesanan untuk
+        penerimaan dengan pesanan, dan data penerimaan pertama dijadikan baca-saja pada
+        penerimaan lanjutan. Butir revisi dikerjakan satu per satu berdasarkan nomor daftar
+        revisi dan setiap perbaikan di-\textit{commit} terpisah agar mudah ditelusuri.
+        \textit{Race condition} pada \textit{card item} diperbaiki langsung pada komponennya,
+        dan logika baris terpilih disinkronkan dengan definisi kolom \textit{checkbox} yang
+        baru.
     }
 
 \end{logtable}

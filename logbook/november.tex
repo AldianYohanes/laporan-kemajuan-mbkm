@@ -1,0 +1,400 @@
+\renewcommand{\semester}{GANJIL}\renewcommand{\academicperiod}{2026-2027}
+\renewcommand{\reportmonth}{November}
+\renewcommand{\signaturedate}{[ISI: tanggal tanda tangan mentor]}
+\input{logbook/top.tex}
+\begin{logtable}
+
+    % =============================================================
+    % Minggu Ke-43 (2 November -- 6 November 2026)
+    % =============================================================
+
+    \logentry{1.}
+    {
+        Senin \linebreak 2 Nov 2026 \linebreak
+        08:15--17:21 \linebreak
+        WFO
+    }{
+        \begin{loglist}
+            \item Melanjutkan Task \#19585 (\textit{Fix security issue}): \textit{cookies auth} pada Stock Management
+            \item Melanjutkan Task \#19565 (\textit{Fix security issue}): \textit{cookies auth} pada FE
+        \end{loglist}
+    }{
+        \begin{logwork}
+            \item (\#19585) Menyesuaikan penanganan respons data pengguna pada riwayat stok, riwayat penjualan, dan riwayat kedaluwarsa
+            \item (\#19585) Menghapus pengiriman \textit{user id} pada layanan template racikan, stok opname, poin item cabang, penerimaan stok, dan riwayat pembelian
+            \item (\#19585) Menggabungkan \textit{branch} \texttt{auth-token-v2} pada repositori Stock Management FE
+        \end{logwork}
+    }
+
+    \logentry{2.}
+    {
+        Selasa \linebreak 3 Nov 2026 \linebreak
+        08:09--17:12 \linebreak
+        WFO
+    }{
+        \begin{loglist}
+            \item Melanjutkan Task \#19449 (\textit{Rework} Daftar Faskes BU): \textit{align} unggah logo faskes
+            \item Melanjutkan Task \#19243 (\textit{Rework} Daftar Faskes BU): \textit{align} halaman Faskes Setting
+        \end{loglist}
+    }{
+        \begin{logwork}
+            \item (\#19449) Menambahkan fitur unggah logo faskes pada formulir cabang (pilih berkas, \textit{crop}, lihat, dan ganti) melalui \textit{presigned URL}, beserta \textit{service}, \textit{hook}, dan \textit{schema} \textit{presigned URL} pada modul \textit{shared}
+            \item (\#19243) Menghubungkan formulir edit cabang ke \textit{endpoint} \texttt{PUT} dan formulir tambah cabang ke \textit{endpoint} \texttt{POST}, mengganti nama \textit{field} \texttt{online\_cron} menjadi \texttt{served\_in\_apotek\_online}, serta menambahkan \textit{switch} PKP
+            \item (\#19243) Menyesuaikan \textit{payload} \texttt{PATCH} dan \textit{field} \textit{nullable} pada Faskes Setting dengan Swagger, memperbaiki \textit{enum} penggabungan tab, memakai \textit{number input} untuk antrean, dan merapikan teks
+        \end{logwork}
+    }
+
+    \logentry{3.}
+    {
+        Rabu \linebreak 4 Nov 2026 \linebreak
+        08:10--17:12 \linebreak
+        WFO
+    }{
+        \begin{loglist}
+            \item Melanjutkan Task \#19243 (\textit{Rework} Daftar Faskes BU): \textit{align} halaman Faskes Setting
+            \item Melanjutkan Task \#19586 (\textit{Fix security issue}): \textit{cookies auth} Akun BU FE
+        \end{loglist}
+    }{
+        \begin{logwork}
+            \item (\#19243, \#19586) Pekerjaan berjalan, belum di-\textit{commit} karena belum selesai pada hari ini
+        \end{logwork}
+    }
+
+    \logentry{4.}
+    {
+        Kamis \linebreak 5 Nov 2026
+    }{IZIN/CUTI TIDAK DIBAYAR.}{}
+
+    \logentry{5.}
+    {
+        Jumat \linebreak 6 Nov 2026 \linebreak
+        08:16--17:19 \linebreak
+        WFO
+    }{
+        \begin{loglist}
+            \item Menyelesaikan Task \#19586 dan \#19565 (\textit{Fix security issue}): \textit{cookies auth} Akun BU FE dan FE
+            \item Mendapat Task \#19931: Perubahan Sistem Pilih Alamat BU
+        \end{loglist}
+    }{
+        \begin{logwork}
+            \item (\#19586, \#19565) Menambahkan \textit{interceptor} yang mengirim token pada \textit{header} \texttt{Authorization}, menyimpan token awal dari \textit{cookie}, dan menyediakan kolom input token untuk lingkungan \textit{localhost}
+            \item (\#19586, \#19565) Menghapus \textit{header} \texttt{User-ID} beserta argumen \texttt{userID} yang tidak lagi dipakai pada \textit{service} dan \textit{hook}
+        \end{logwork}
+    }
+
+    % =============================================================
+    % Minggu Ke-44 (9 November -- 13 November 2026)
+    % =============================================================
+
+    \logentry{6.}
+    {
+        Senin \linebreak 9 Nov 2026 \linebreak
+        08:07--17:09 \linebreak
+        WFO
+    }{
+        \begin{loglist}
+            \item Mendapat Task \#20262 dan \#20264: \textit{Rework} Register dan \textit{Rework} Login (FE)
+            \item Melanjutkan Task \#19931: Perubahan Sistem Pilih Alamat BU
+        \end{loglist}
+    }{
+        \begin{logwork}
+            \item (\#20262, \#20264, \#19931) Pekerjaan berjalan, belum di-\textit{commit} karena belum selesai pada hari ini
+        \end{logwork}
+    }
+
+    \logentry{7.}
+    {
+        Selasa \linebreak 10 Nov 2026
+    }{IZIN/CUTI TIDAK DIBAYAR.}{}
+
+    \logentry{8.}
+    {
+        Rabu \linebreak 11 Nov 2026 \linebreak
+        08:11--17:13 \linebreak
+        WFO
+    }{
+        \begin{loglist}
+            \item Melanjutkan Task \#20262 dan \#20264: \textit{Rework} Register dan \textit{Rework} Login (FE)
+            \item Melanjutkan Task \#19931: Perubahan Sistem Pilih Alamat BU
+        \end{loglist}
+    }{
+        \begin{logwork}
+            \item (\#20262, \#20264, \#19931) Pekerjaan berjalan, belum di-\textit{commit} karena belum selesai pada hari ini
+        \end{logwork}
+    }
+
+    \logentry{9.}
+    {
+        Kamis \linebreak 12 Nov 2026 \linebreak
+        08:30--17:32 \linebreak
+        WFO
+    }{
+        \begin{loglist}
+            \item Menyelesaikan Task \#20262 dan \#20264: halaman Register dan Login (sementara) pada SIM HealthyOne BU FE
+            \item Menambahkan halaman \textit{reset password} dan pengamanan halaman terhadap token
+            \item Merapikan struktur kode BU FE (penamaan berkas dan pemecahan komponen)
+        \end{loglist}
+    }{
+        \begin{logwork}
+            \item (\#20264) Membuat halaman Login dengan pengalihan dari beranda ke Login bila \textit{user id} tidak ada, serta komponen latar partikel interaktif pada modul \textit{shared}
+            \item (\#20262) Membuat halaman Register beserta \textit{schema} \textit{payload}
+            \item Membuat halaman \textit{reset password} (verifikasi, kata sandi baru, dan indikator kekuatan kata sandi)
+            \item Mengirim token pada \textit{header} \texttt{Authorization} dengan awalan \textit{Bearer}, mengganti \texttt{user\_id} dengan \textit{auth token store}, dan membuat Login memakai \textit{refresh token}
+            \item Membatasi pengalihan ke Login hanya pada \textit{localhost} di luar \textit{iframe} saat token tidak ada, serta memasang pengaman pada setiap halaman terhadap token yang hilang, kedaluwarsa, atau ditolak, disertai pemberitahuan ke Flutter ketika berjalan di dalam \textit{iframe}
+            \item Menambahkan \textit{faskes access store}, menampilkan \textit{user id} dan \textit{faskes id} pada bilah \textit{localhost}, serta menambahkan tombol kembali dan perilaku \textit{query} URL pada bilah tersebut
+            \item Merapikan struktur kode: mengganti nama komponen, \textit{hook}, dan \textit{helper} ke \textit{kebab-case}; memecah halaman Login dan Register, formulir cabang, Faskes Setting, dan Beranda menjadi komponen, \textit{hook}, dan \textit{util} yang lebih kecil
+            \item Memperbaiki nilai awal tanggal lahir pada Register serta nilai awal alamat pada formulir cabang agar \textit{build} produksi lolos pemeriksaan tipe
+        \end{logwork}
+    }
+
+    \logentry{10.}
+    {
+        Jumat \linebreak 13 Nov 2026
+    }{SAKIT.}{}
+
+    % =============================================================
+    % Minggu Ke-45 (16 November -- 20 November 2026)
+    % =============================================================
+
+    \logentry{11.}
+    {
+        Senin \linebreak 16 Nov 2026 \linebreak
+        07:59--17:26 \linebreak
+        WFO
+    }{
+        \begin{loglist}
+            \item Menyelesaikan Task \#20029: \textit{Chore} ganti nama \textit{endpoint} dari \textit{core} BE
+            \item Menyelaraskan \textit{endpoint} BU FE dengan API \textit{core} dan menyambungkan integrasi SATUSEHAT
+        \end{loglist}
+    }{
+        \begin{logwork}
+            \item (\#20029) Menyelaraskan \textit{path} cabang dengan API \textit{core} dan mencocokkan \textit{schema} alamat serta detail cabang dengan respons API
+            \item Mengirim token polos (tanpa awalan \textit{Bearer}) ke API \textit{healthcare-intelligence}
+            \item Mengirim kredensial SATUSEHAT ke API integrasi cabang dan menampilkan pesan \textit{error} dari \textit{backend}
+        \end{logwork}
+    }
+
+    \logentry{12.}
+    {
+        Selasa \linebreak 17 Nov 2026 \linebreak
+        11:34--17:15 \linebreak
+        WFO
+    }{
+        \begin{loglist}
+            \item (Izin 1/2 hari)
+            \item Menyelesaikan Task \#19931: Perubahan Sistem Pilih Alamat BU
+            \item Mengerjakan Task \#18639 dan \#18922: daftar cabang melalui \textit{iframe} React dan sinkronisasi judul \textit{navbar}
+        \end{loglist}
+    }{
+        \begin{logwork}
+            \item (\#19931) Mengubah cara pemilihan alamat cabang pada BU FE
+            \item (\#18639) Mengganti tampilan daftar cabang pada aplikasi \textit{healthcare-intelligence} menjadi \textit{iframe} halaman React, dan memperbarui \texttt{base.py} pada repositori \textit{Packages} dengan variabel \textit{environment} untuk BU FE
+            \item (\#18922) Menyinkronkan judul \textit{navbar} dan tombol kembali pada aplikasi Flutter dengan halaman React yang disematkan
+            \item Menyambungkan integrasi BPJS (mengisi kredensial dari API dan mengirimnya ke \textit{endpoint} integrasi cabang), serta membaca status integrasi SATUSEHAT, mengisi formulir, dan mengirim struktur cabang dengan \textit{timeout} yang lebih panjang
+            \item Memperbarui \texttt{.env.staging} untuk \textit{core} BE dan memperbaiki kesalahan penulisan
+        \end{logwork}
+    }
+
+    \logentry{13.}
+    {
+        Rabu \linebreak 18 Nov 2026 \linebreak
+        08:24--13:45 \linebreak
+        WFO
+    }{
+        \begin{loglist}
+            \item (Izin 1/2 hari)
+            \item Mendapat Task \#20066: Layar Dompetku Tidak Bisa Diakses
+            \item Memperbaiki pengalihan Toraja pada BU FE
+        \end{loglist}
+    }{
+        \begin{logwork}
+            \item Memperbaiki pengalihan (\textit{redirect}) Toraja yang kehilangan tanda garis miring (\texttt{/})
+            \item Menggabungkan \textit{branch} \texttt{master} ke \texttt{development} pada repositori BU FE
+        \end{logwork}
+    }
+
+    % belum di-ACC di SIPP
+    \logentry{14.}
+    {
+        Kamis \linebreak 19 Nov 2026
+    }{IZIN/CUTI TIDAK DIBAYAR.}{}
+
+    % belum di-ACC di SIPP
+    \logentry{15.}
+    {
+        Jumat \linebreak 20 Nov 2026
+    }{IZIN/CUTI TIDAK DIBAYAR.}{}
+
+    % =============================================================
+    % Minggu Ke-46 (23 November -- 27 November 2026)
+    % =============================================================
+
+    \logentry{16.}
+    {
+        Senin \linebreak 23 Nov 2026 \linebreak
+        08:21--17:29 \linebreak
+        WFO
+    }{
+        \begin{loglist}
+            \item Mendapat Task \#20205: Adjustment Daftar Faskes BU dev (FE)
+            \item Mendapat Task \#20215: (Core FE) Hero Page SIM HealthyOne
+        \end{loglist}
+    }{
+        \begin{logwork}
+            \item (\#20205) Menambahkan pengalih (\textit{toggle}) untuk tampilan daftar cabang berbasis \textit{iframe} pada aplikasi \textit{healthcare-intelligence}
+        \end{logwork}
+    }
+
+    \logentry{17.}
+    {
+        Selasa \linebreak 24 Nov 2026 \linebreak
+        08:18--17:20 \linebreak
+        WFO
+    }{
+        \begin{loglist}
+            \item Melanjutkan Task \#20032: (Core FE) \textit{Init Stack Module FE}
+            \item Melanjutkan Task \#20215: (Core FE) Hero Page SIM HealthyOne
+            \item Mendapat Task \#20217: BU - \textit{Error page} edit alamat
+        \end{loglist}
+    }{
+        \begin{logwork}
+            \item (\#20032) Membuat repositori \textit{core-fe} dengan Next 16, tema Mantine, kerangka aplikasi, dan \textit{provider}
+            \item (\#20032) Menyusun \textit{app shell} yang memuat \textit{remote} melalui \textit{Module Federation}, serta dokumen rancangan \textit{app shell} dan panduan \textit{remote} untuk tim lain
+            \item (\#20032) Membuat halaman Login (formulir token pengembangan) dan \textit{auth token store}
+            \item (\#20215) Membuat halaman Beranda individu dengan latar interaktif
+            \item Mengubah impor \textit{schema}, \textit{enum}, dan modul pada modul Badan Usaha BU FE agar langsung dari berkas masing-masing, tidak lewat \textit{barrel}
+        \end{logwork}
+    }
+
+    \logentry{18.}
+    {
+        Rabu \linebreak 25 Nov 2026 \linebreak
+        08:28--17:46 \linebreak
+        WFO
+    }{
+        \begin{loglist}
+            \item Menyelesaikan Task \#20032: (Core FE) \textit{Init Stack Module FE}
+            \item Melanjutkan Task \#20215 (Hero Page) dan \#20217 (\textit{Error page} edit alamat)
+        \end{loglist}
+    }{
+        \begin{logwork}
+            \item (\#20032, \#20215, \#20217) Pekerjaan berjalan, belum di-\textit{commit} pada hari ini
+        \end{logwork}
+    }
+
+    \logentry{19.}
+    {
+        Kamis \linebreak 26 Nov 2026 \linebreak
+        08:32--17:35 \linebreak
+        WFO
+    }{
+        \begin{loglist}
+            \item Menyelesaikan Task \#20217: BU - \textit{Error page} edit alamat
+            \item Menyelesaikan Task \#20205: Adjustment Daftar Faskes BU dev (FE)
+            \item Mendapat Task \#20265: \textit{Rework} Beranda HealthyOne (FE)
+        \end{loglist}
+    }{
+        \begin{logwork}
+            \item (\#20217) Mempertahankan panel alamat cabang tetap ter-\textit{mount} agar halaman tidak error saat panel edit dibuka kembali
+            \item (\#20205) Menyelaraskan Faskes Setting dengan API \textit{core} terbaru, serta menambahkan pengaturan stempel, pengguna \textit{refund}, dan mesin laboratorium
+            \item (\#20205) Menyembunyikan menu struktur organisasi dan lokasi (dialihkan ke halaman Toraja)
+            \item Memindahkan logika unggah berkas melalui \textit{presigned URL} menjadi \textit{hook} \texttt{useUploadFile} yang dapat dipakai ulang
+            \item Mengeluarkan berkas tes dari \textit{git} dan menggabungkan \textit{branch} \texttt{master} ke \texttt{development}
+        \end{logwork}
+    }
+
+    \logentry{20.}
+    {
+        Jumat \linebreak 27 Nov 2026 \linebreak
+        08:37--17:46 \linebreak
+        WFO
+    }{
+        \begin{loglist}
+            \item Mendapat Task \#20372: \textit{Scaffold}/arsitektur untuk \textit{Micro Front End}
+            \item Melanjutkan Task \#20265 (\textit{Rework} Beranda HealthyOne) dan \#20215 (Hero Page)
+        \end{loglist}
+    }{
+        \begin{logwork}
+            \item (\#20372, \#20265, \#20215) Pekerjaan berjalan, belum di-\textit{commit} karena belum selesai pada hari ini
+        \end{logwork}
+    }
+
+    % =============================================================
+    % Minggu Ke-47 (30 November 2026)
+    % =============================================================
+
+    % belum di-ACC di SIPP
+    \logentry{21.}
+    {
+        Senin \linebreak 30 Nov 2026
+    }{IZIN/CUTI TIDAK DIBAYAR.}{}
+
+    % =============================================================
+    \logevaluate{Analisis dan Pembahasan}{
+        Pada awal bulan, pekerjaan menutup perbaikan keamanan \textit{cookies auth}
+        (Task \#19565, \#19585, dan \#19586): \textit{user id} dihapus dari pemanggilan API
+        dan diganti \textit{interceptor} yang mengirim token pada \textit{header}
+        \texttt{Authorization}. Pada minggu yang sama, Task \#19449 dan \#19243 menyelesaikan
+        unggah logo faskes melalui \textit{presigned URL} dan penyesuaian halaman Faskes
+        Setting dengan Swagger.
+
+        Pada 12 November, halaman Login, Register, dan \textit{reset password} sementara
+        dibuat di BU FE (Task \#20262 dan \#20264) disertai pengamanan halaman terhadap
+        token dan perapian struktur kode. Pada 16--17 November, \textit{endpoint} BU FE
+        diselaraskan dengan API \textit{core} (Task \#20029), integrasi SATUSEHAT dan BPJS
+        disambungkan, pemilihan alamat cabang diubah (Task \#19931), serta daftar cabang
+        pada aplikasi \textit{healthcare-intelligence} dipindah ke \textit{iframe} React
+        dengan sinkronisasi judul \textit{navbar} (Task \#18639 dan \#18922).
+
+        Mulai 24 November, dibuat repositori \textit{core-fe} (Next 16 dan Mantine) sebagai
+        \textit{app shell} yang diuji memuat halaman BU FE melalui \textit{Module
+        Federation} (Task \#20032), disertai halaman Beranda (Task \#20215). Pada 26
+        November, Faskes Setting disesuaikan dengan API \textit{core} terbaru (Task
+        \#20205) dan \textit{error page} edit alamat diperbaiki (Task \#20217). Task
+        \#20372 untuk arsitektur \textit{Micro Front End} dimulai pada 27 November.
+        Beberapa hari tanpa \textit{commit} merupakan hari pekerjaan yang masih berjalan.
+    }
+
+    \logevaluate{Capaian yang Telah Diselesaikan}{
+        \begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
+            \item Menyelesaikan Task \#19565, \#19585, dan \#19586: perbaikan keamanan
+                  \textit{cookies auth} pada FE, Stock Management, dan Akun BU FE.
+            \item Menyelesaikan Task \#19449 dan \#19243: unggah logo faskes dan halaman
+                  Faskes Setting pada \textit{Rework} Daftar Faskes BU.
+            \item Menyelesaikan Task \#20262 dan \#20264: \textit{Rework} Register dan Login (FE).
+            \item Menyelesaikan Task \#19931 dan \#20029: perubahan sistem pilih alamat BU dan
+                  penggantian nama \textit{endpoint} dari \textit{core} BE.
+            \item Menyelesaikan Task \#20032: inisialisasi \textit{stack} modul \textit{core-fe}.
+            \item Menyelesaikan Task \#20205 dan \#20217: penyesuaian Daftar Faskes BU dan
+                  \textit{error page} edit alamat.
+        \end{itemize}
+    }
+
+    \logevaluate{Capaian yang Belum Diselesaikan}{
+        \begin{itemize}[noitemsep, topsep=2pt, leftmargin=12pt, label=\textbullet]
+            \item Task \#19964 (SIM HealthyOne Core FE) masih berjalan hingga awal Desember.
+            \item Task \#20215 (Hero Page SIM HealthyOne) dan \#20265 (\textit{Rework} Beranda
+                  HealthyOne) dilanjutkan pada Desember.
+            \item Task \#20372 (arsitektur \textit{Micro Front End}) baru dimulai pada akhir
+                  November dan dilanjutkan pada Desember.
+            \item Task \#20030 (integrasi Stock FE ke \textit{page title} Flutter) masih berjalan.
+        \end{itemize}
+    }
+
+    \logevaluate{Kendala}{
+        Perbedaan format token antar \textit{backend} (sebagian memakai awalan \textit{Bearer},
+        sebagian token polos) membuat pemanggilan API sempat gagal. Selain itu, sebagian
+        \textit{endpoint} \textit{core} yang baru disambungkan masih mengembalikan \textit{error}
+        dari sisi \textit{backend} sehingga pengujian belum dapat dilakukan penuh. Beberapa
+        hari pada bulan ini juga tidak dapat dikerjakan karena izin.
+    }
+
+    \logevaluate{Solusi}{
+        Format token disesuaikan per layanan: token polos untuk API
+        \textit{healthcare-intelligence} dan \textit{Bearer} untuk layanan lain. Pengujian
+        dilakukan terhadap \textit{endpoint} yang sudah berfungsi, sementara \textit{endpoint}
+        yang masih bermasalah dicatat untuk ditindaklanjuti bersama \textit{backend}.
+    }
+
+\end{logtable}
+\input{logbook/bottom.tex}
