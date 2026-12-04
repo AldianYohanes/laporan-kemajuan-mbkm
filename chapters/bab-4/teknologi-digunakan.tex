@@ -1,77 +1,69 @@
 \section{Teknologi yang Digunakan}
+\label{sec:teknologi-digunakan}
 
-Selama pelaksanaan magang, berbagai teknologi digunakan untuk mendukung proses
-pengembangan perangkat lunak, kolaborasi tim, serta aktivitas operasional
-sehari-hari. Teknologi-teknologi tersebut dapat dikelompokkan sebagai berikut:
+Teknologi yang digunakan selama magang dikelompokkan menurut fungsinya, disertai
+waktu mulai pemakaian. Uraian perkembangan keterampilan per fase dibahas pada
+Subbab~\ref{sec:keterampilan-kualifikasi}.
 
 \begin{enumerate}
       \item \textbf{Framework dan bahasa pemrograman}
 
             \begin{enumerate}[noitemsep, topsep=0pt]
-                  \item \textbf{Flutter (Dart)}
+                  \item \textbf{Flutter (Dart)}, sejak Januari 2026
 
-                        Flutter merupakan \textit{framework} UI yang dikembangkan oleh Google untuk
-                        membangun aplikasi \textit{multiplatform} menggunakan satu \textit{codebase}
-                        \cite{flutter_docs}. Pada periode awal magang (Januari--Februari 2026), Flutter
-                        digunakan dalam pengembangan dan pemeliharaan aplikasi \textit{mobile}
-                        HealthyOne dan Canvasser. Implementasi dilakukan menggunakan pendekatan
-                        \textit{Server-Driven UI} (SDUI), yaitu pendekatan di mana struktur antarmuka
-                        sebagian ditentukan dari sisi server melalui konfigurasi yang dikirimkan ke
-                        aplikasi \cite{airbnb_sd_ui}.
+                        Flutter merupakan \textit{framework} UI dari Google untuk membangun
+                        aplikasi \textit{multiplatform} dengan satu \textit{codebase}
+                        \cite{flutter_docs}. Flutter dipakai untuk pengembangan dan pemeliharaan
+                        aplikasi \textit{mobile} HealthyOne dan Canvasser (Januari--Februari 2026)
+                        dengan pendekatan \textit{Server-Driven UI} (SDUI), yaitu pendekatan yang
+                        menentukan sebagian struktur antarmuka dari sisi server melalui konfigurasi
+                        yang dikirim ke aplikasi \cite{airbnb_sd_ui}.
 
-                  \item \textbf{React (Next.js dan TypeScript)}
+                  \item \textbf{React (Next.js dan TypeScript)}, sejak pertengahan Februari 2026
 
-                        React merupakan \textit{library} JavaScript yang dikembangkan oleh Meta untuk
-                        membangun UI berbasis komponen \cite{react_docs}. Dalam implementasinya, React
-                        dipadukan dengan Next.js yang menyediakan fitur \textit{routing}, optimasi, dan
-                        mekanisme \textit{server-side rendering} \cite{nextjs_docs}, serta TypeScript
-                        yang memberikan dukungan sistem tipe statis untuk meningkatkan kualitas dan
-                        keterbacaan kode. Kombinasi teknologi ini digunakan mulai pertengahan Februari
-                        2026 sebagai \textit{tech stack} utama pada pengembangan ulang UI HealthyOne
-                        dan Canvasser.
+                        React adalah \textit{library} JavaScript dari Meta untuk membangun UI
+                        berbasis komponen \cite{react_docs}. React dipadukan dengan Next.js yang
+                        menyediakan \textit{routing}, optimasi, dan \textit{server-side rendering}
+                        \cite{nextjs_docs}, serta TypeScript yang menambahkan sistem tipe statis
+                        untuk kualitas dan keterbacaan kode. Kombinasi ini menjadi \textit{tech
+                              stack} utama pengembangan ulang UI HealthyOne dan Canvasser.
 
-                  \item \textbf{Toraja (Django/Python)}
+                  \item \textbf{Toraja (Django/Python)}, sejak pertengahan April 2026
 
-                        Toraja merupakan \textit{framework} internal perusahaan yang dibangun
-                        menggunakan Django dan Python. Django sendiri merupakan \textit{framework} web
-                        tingkat tinggi yang menerapkan prinsip pengembangan cepat dan desain yang
-                        terstruktur \cite{django_docs}. Pada periode pertengahan April 2026, Toraja
-                        digunakan untuk membuat dan menyesuaikan \textit{endpoint} API yang
-                        menghubungkan antarmuka React dengan database seiring dengan berkembangnya
-                        peran menjadi \textit{Full-Stack Developer}.
+                        Toraja adalah \textit{framework} internal perusahaan yang dibangun dengan
+                        Django dan Python. Django sendiri merupakan \textit{framework} web tingkat
+                        tinggi yang menekankan pengembangan cepat dan desain terstruktur
+                        \cite{django_docs}. Toraja dipakai untuk membuat dan menyesuaikan
+                        \textit{endpoint} API yang menghubungkan antarmuka React dengan database.
 
-                  \item \textbf{Next.js 16, Multi-Zones, dan Module Federation}
+                  \item \textbf{Next.js 16, Multi-Zones, dan Module Federation}, sejak Oktober 2026
 
-                        Mulai Oktober 2026, aplikasi baru SIM Badan Usaha dan aplikasi
-                        \textit{core} dibangun dengan Next.js 16 dan Mantine. Untuk menyatukan
-                        beberapa repositori \textit{front-end} dalam satu domain, dilakukan percobaan
-                        \textit{Module Federation} (November 2026) sebelum tim memilih fitur resmi
-                        Next.js, yaitu \textit{Multi-Zones}, pada 1 Desember 2026. Header dan menu
-                        bersama dibangun sebagai satu skrip dengan esbuild.
+                        Aplikasi baru SIM Badan Usaha dan aplikasi \textit{core} dibangun dengan
+                        Next.js 16 dan Mantine. Untuk menyatukan beberapa repositori
+                        \textit{front-end} dalam satu domain, \textit{Module Federation} dicoba pada
+                        November 2026 sebelum tim memilih fitur resmi Next.js, yaitu
+                        \textit{Multi-Zones}, pada 1 Desember 2026. Header dan menu bersama dibangun
+                        sebagai satu skrip dengan esbuild.
             \end{enumerate}
 
-      \item \textbf{\textit{Library} dan \textit{tools} pendukung}
+      \item \textbf{\textit{Library} dan pola arsitektur}
 
-            Pada pengembangan aplikasi berbasis React, digunakan beberapa \textit{library}
-            dan \textit{tool} pendukung. Mantine UI menyediakan komponen UI yang
-            \textit{reusable}, sedangkan Tailwind CSS digunakan untuk mempermudah proses
-            \textit{styling}. Selain itu, AG Grid digunakan sebagai dasar implementasi
-            komponen DataView yang mendukung pengelolaan data berbentuk tabel secara
-            interaktif \cite{aggrid_docs}. Pada sisi arsitektur aplikasi, digunakan lapisan
+            Pada aplikasi berbasis React, Mantine UI menyediakan komponen UI yang
+            \textit{reusable} dan Tailwind CSS mempermudah \textit{styling}. AG Grid menjadi
+            dasar komponen DataView untuk pengelolaan data tabel secara interaktif
+            \cite{aggrid_docs}. Dari sisi arsitektur, aplikasi memakai lapisan
             \textit{services}, \textit{hooks}, \textit{mapper}, \textit{helper}, dan
-            \textit{utils} untuk mendukung pengelolaan \textit{state} serta komunikasi API
-            dengan Toraja. Sejak Oktober 2026 ditambahkan Mantine Form dan \textit{zod}
-            untuk pengelolaan dan validasi formulir, SWR untuk pengambilan data, Leaflet
-            untuk pemilih lokasi pada peta, serta \textit{presigned URL} untuk unggah
-            berkas ke penyimpanan awan.
+            \textit{utils} untuk pengelolaan \textit{state} serta komunikasi API dengan
+            Toraja. Sejak Oktober 2026 ditambahkan Mantine Form dan \textit{zod} untuk
+            pengelolaan dan validasi formulir, SWR untuk pengambilan data, Leaflet untuk
+            pemilih lokasi pada peta, serta \textit{presigned URL} untuk unggah berkas ke
+            penyimpanan awan.
 
       \item \textbf{Perangkat kolaborasi dan produktivitas}
 
-            Selain teknologi pengembangan aplikasi, digunakan pula beberapa perangkat
-            pendukung untuk menunjang kolaborasi tim. OpenProject dimanfaatkan sebagai
-            sarana manajemen \textit{task} dan pencatatan KPI, sedangkan GitLab digunakan
-            sebagai media \textit{version control} serta proses \textit{merge request}.
-            Untuk mendukung aktivitas operasional perusahaan, digunakan Sistem Informasi
-            Pelaporan Perusahaan (SIPP) Pharos untuk presensi dan administrasi karyawan,
-            serta WhatsApp sebagai media komunikasi antar anggota tim.
+            OpenProject dipakai untuk manajemen \textit{task} dan pencatatan KPI, sedangkan
+            GitLab untuk \textit{version control} dan \textit{merge request}. Untuk
+            operasional perusahaan, digunakan Sistem Informasi Pelaporan Perusahaan (SIPP)
+            Pharos untuk presensi dan administrasi karyawan, serta WhatsApp sebagai media
+            komunikasi antaranggota tim.
 \end{enumerate}
